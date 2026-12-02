@@ -3,31 +3,31 @@
     {
       "key": "kospi",
       "label": "코스피",
-      "value": "5,284.58",
-      "change": "+63.41 (+1.21%)",
+      "value": "5,348.86",
+      "change": "+64.28 (+1.22%)",
       "up": true
     },
     {
       "key": "kosdaq",
       "label": "코스닥",
-      "value": "731.72",
-      "change": "-4.83 (-0.66%)",
+      "value": "732.2",
+      "change": "-4.35 (-0.59%)",
       "up": false
     },
     {
       "key": "usdkrw",
       "label": "원/달러 환율",
-      "value": "1,326.39",
-      "change": "+0.98 (+0.07%)",
-      "up": true
+      "value": "1,328.3",
+      "change": "-0.08 (-0.01%)",
+      "up": false
     },
     {
       "key": "nasdaq",
       "label": "나스닥",
-      "value": "24,724.64",
-      "change": "+245.44 (+1.00%)",
+      "value": "24,800.05",
+      "change": "+320.84 (+1.31%)",
       "up": true
     }
   ],
-  "updated_at": "2026-12-01T16:42:57.443Z"
+  "updated_at": "2026-12-02T14:10:00.795Z"
 }
