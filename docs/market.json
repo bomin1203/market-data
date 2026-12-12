@@ -11,23 +11,23 @@
       "key": "kosdaq",
       "label": "코스닥",
       "value": "707.88",
-      "change": "-16.75 (-2.31%)",
+      "change": "-25.90 (-3.53%)",
       "up": false
     },
     {
       "key": "usdkrw",
       "label": "원/달러 환율",
-      "value": "1,325.88",
-      "change": "-4.36 (-0.33%)",
+      "value": "1,324.97",
+      "change": "-5.27 (-0.40%)",
       "up": false
     },
     {
       "key": "nasdaq",
       "label": "나스닥",
-      "value": "23,334.34",
-      "change": "-729.04 (-3.03%)",
-      "up": false
+      "value": "23,587.96",
+      "change": "+253.62 (+1.09%)",
+      "up": true
     }
   ],
-  "updated_at": "2026-12-11T08:01:03.646Z"
+  "updated_at": "2026-12-12T01:25:23.198Z"
 }
