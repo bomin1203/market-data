@@ -2,65 +2,65 @@
   "stocks": {
     "000270.KS": {
       "ticker": "000270.KS",
-      "price": 97000,
-      "change": "+1.9%",
-      "change_pct": 1.89,
+      "price": 96300,
+      "change": "+1.2%",
+      "change_pct": 1.16,
       "up": true
     },
     "000660.KS": {
       "ticker": "000660.KS",
-      "price": 1230000,
-      "change": "+0.5%",
-      "change_pct": 0.49,
+      "price": 1225000,
+      "change": "+0.1%",
+      "change_pct": 0.08,
       "up": true
     },
     "005380.KS": {
       "ticker": "005380.KS",
-      "price": 274750,
-      "change": "+3.7%",
-      "change_pct": 3.68,
+      "price": 272500,
+      "change": "+2.8%",
+      "change_pct": 2.83,
       "up": true
     },
     "005930.KS": {
       "ticker": "005930.KS",
-      "price": 178200,
-      "change": "-0.4%",
-      "change_pct": -0.45,
+      "price": 178100,
+      "change": "-0.5%",
+      "change_pct": -0.5,
       "up": false
     },
     "005935.KS": {
       "ticker": "005935.KS",
-      "price": 151700,
-      "change": "-0.5%",
-      "change_pct": -0.52,
-      "up": false
+      "price": 152500,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
     },
     "006800.KS": {
       "ticker": "006800.KS",
-      "price": 24200,
-      "change": "-2.0%",
-      "change_pct": -2.02,
+      "price": 23950,
+      "change": "-3.0%",
+      "change_pct": -3.04,
       "up": false
     },
     "012330.KS": {
       "ticker": "012330.KS",
-      "price": 416000,
-      "change": "+6.7%",
-      "change_pct": 6.67,
+      "price": 412000,
+      "change": "+5.6%",
+      "change_pct": 5.64,
       "up": true
     },
     "012450.KS": {
       "ticker": "012450.KS",
-      "price": 640000,
-      "change": "+0.9%",
-      "change_pct": 0.95,
-      "up": true
+      "price": 627000,
+      "change": "-1.1%",
+      "change_pct": -1.1,
+      "up": false
     },
     "028260.KS": {
       "ticker": "028260.KS",
-      "price": 297000,
-      "change": "+1.4%",
-      "change_pct": 1.37,
+      "price": 295500,
+      "change": "+0.9%",
+      "change_pct": 0.85,
       "up": true
     },
     "032830.KS": {
@@ -72,73 +72,73 @@
     },
     "034020.KS": {
       "ticker": "034020.KS",
-      "price": 51400,
-      "change": "+5.3%",
-      "change_pct": 5.33,
+      "price": 50400,
+      "change": "+3.3%",
+      "change_pct": 3.28,
       "up": true
     },
     "035420.KS": {
       "ticker": "035420.KS",
-      "price": 150800,
+      "price": 150900,
       "change": "+1.1%",
-      "change_pct": 1.07,
+      "change_pct": 1.14,
       "up": true
     },
     "042660.KS": {
       "ticker": "042660.KS",
-      "price": 53600,
-      "change": "+3.9%",
-      "change_pct": 3.88,
+      "price": 53000,
+      "change": "+2.7%",
+      "change_pct": 2.71,
       "up": true
     },
     "055550.KS": {
       "ticker": "055550.KS",
-      "price": 83000,
-      "change": "+1.2%",
-      "change_pct": 1.22,
+      "price": 82600,
+      "change": "+0.7%",
+      "change_pct": 0.73,
       "up": true
     },
     "068270.KS": {
       "ticker": "068270.KS",
-      "price": 210500,
-      "change": "-1.4%",
-      "change_pct": -1.41,
+      "price": 211500,
+      "change": "-0.9%",
+      "change_pct": -0.94,
       "up": false
     },
     "105560.KS": {
       "ticker": "105560.KS",
-      "price": 138200,
-      "change": "+0.7%",
-      "change_pct": 0.66,
+      "price": 137500,
+      "change": "+0.1%",
+      "change_pct": 0.15,
       "up": true
     },
     "207940.KS": {
       "ticker": "207940.KS",
-      "price": 1377500,
+      "price": 1377000,
       "change": "-2.0%",
-      "change_pct": -1.96,
+      "change_pct": -1.99,
       "up": false
     },
     "329180.KS": {
       "ticker": "329180.KS",
-      "price": 278000,
-      "change": "+7.3%",
-      "change_pct": 7.34,
+      "price": 275000,
+      "change": "+6.2%",
+      "change_pct": 6.18,
       "up": true
     },
     "373220.KS": {
       "ticker": "373220.KS",
-      "price": 354500,
-      "change": "-1.1%",
-      "change_pct": -1.12,
+      "price": 352500,
+      "change": "-1.7%",
+      "change_pct": -1.67,
       "up": false
     },
     "402340.KS": {
       "ticker": "402340.KS",
-      "price": 724000,
-      "change": "+0.3%",
-      "change_pct": 0.28,
-      "up": true
+      "price": 712000,
+      "change": "-1.4%",
+      "change_pct": -1.39,
+      "up": false
     },
     "000810.KS": {
       "ticker": "000810.KS",
@@ -149,79 +149,79 @@
     },
     "005490.KS": {
       "ticker": "005490.KS",
-      "price": 275500,
-      "change": "+2.0%",
-      "change_pct": 2.04,
+      "price": 274000,
+      "change": "+1.5%",
+      "change_pct": 1.48,
       "up": true
     },
     "006400.KS": {
       "ticker": "006400.KS",
-      "price": 473000,
-      "change": "-0.3%",
-      "change_pct": -0.32,
+      "price": 470000,
+      "change": "-0.9%",
+      "change_pct": -0.95,
       "up": false
     },
     "009150.KS": {
       "ticker": "009150.KS",
-      "price": 983000,
-      "change": "+0.7%",
-      "change_pct": 0.72,
+      "price": 977000,
+      "change": "+0.1%",
+      "change_pct": 0.1,
       "up": true
     },
     "009540.KS": {
       "ticker": "009540.KS",
-      "price": 254500,
-      "change": "+5.4%",
-      "change_pct": 5.38,
+      "price": 252500,
+      "change": "+4.6%",
+      "change_pct": 4.55,
       "up": true
     },
     "010120.KS": {
       "ticker": "010120.KS",
-      "price": 156200,
-      "change": "+3.2%",
-      "change_pct": 3.24,
+      "price": 154900,
+      "change": "+2.4%",
+      "change_pct": 2.38,
       "up": true
     },
     "010130.KS": {
       "ticker": "010130.KS",
-      "price": 978000,
-      "change": "+0.4%",
-      "change_pct": 0.41,
+      "price": 977000,
+      "change": "+0.3%",
+      "change_pct": 0.31,
       "up": true
     },
     "010140.KS": {
       "ticker": "010140.KS",
-      "price": 15970,
-      "change": "+4.0%",
-      "change_pct": 3.97,
+      "price": 15920,
+      "change": "+3.6%",
+      "change_pct": 3.65,
       "up": true
     },
     "011200.KS": {
       "ticker": "011200.KS",
-      "price": 22650,
-      "change": "-1.1%",
-      "change_pct": -1.09,
+      "price": 22750,
+      "change": "-0.7%",
+      "change_pct": -0.66,
       "up": false
     },
     "015760.KS": {
       "ticker": "015760.KS",
-      "price": 26550,
-      "change": "-3.5%",
-      "change_pct": -3.45,
+      "price": 26150,
+      "change": "-4.9%",
+      "change_pct": -4.91,
       "up": false
     },
     "034730.KS": {
       "ticker": "034730.KS",
-      "price": 548000,
-      "change": "-2.1%",
-      "change_pct": -2.14,
+      "price": 531000,
+      "change": "-5.2%",
+      "change_pct": -5.18,
       "up": false
     },
     "035720.KS": {
       "ticker": "035720.KS",
-      "price": 29500,
-      "change": "+1.9%",
-      "change_pct": 1.9,
+      "price": 29250,
+      "change": "+1.0%",
+      "change_pct": 1.04,
       "up": true
     },
     "042700.KS": {
@@ -233,65 +233,65 @@
     },
     "051910.KS": {
       "ticker": "051910.KS",
-      "price": 269000,
-      "change": "+1.3%",
-      "change_pct": 1.32,
+      "price": 267000,
+      "change": "+0.6%",
+      "change_pct": 0.56,
       "up": true
     },
     "086790.KS": {
       "ticker": "086790.KS",
-      "price": 109800,
-      "change": "+2.7%",
-      "change_pct": 2.71,
+      "price": 109600,
+      "change": "+2.5%",
+      "change_pct": 2.53,
       "up": true
     },
     "267250.KS": {
       "ticker": "267250.KS",
-      "price": 147500,
-      "change": "-0.1%",
-      "change_pct": -0.14,
+      "price": 145100,
+      "change": "-1.8%",
+      "change_pct": -1.76,
       "up": false
     },
     "267260.KS": {
       "ticker": "267260.KS",
-      "price": 560000,
-      "change": "+1.6%",
-      "change_pct": 1.63,
-      "up": true
+      "price": 549000,
+      "change": "-0.4%",
+      "change_pct": -0.36,
+      "up": false
     },
     "272210.KS": {
       "ticker": "272210.KS",
-      "price": 67500,
-      "change": "+2.9%",
-      "change_pct": 2.9,
+      "price": 67000,
+      "change": "+2.1%",
+      "change_pct": 2.13,
       "up": true
     },
     "298040.KS": {
       "ticker": "298040.KS",
-      "price": 2222000,
-      "change": "+1.5%",
-      "change_pct": 1.51,
+      "price": 2189000,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "316140.KS": {
       "ticker": "316140.KS",
-      "price": 29150,
-      "change": "+1.0%",
-      "change_pct": 1.04,
+      "price": 28950,
+      "change": "+0.3%",
+      "change_pct": 0.35,
       "up": true
     },
     "000150.KS": {
       "ticker": "000150.KS",
-      "price": 683000,
-      "change": "+8.8%",
-      "change_pct": 8.76,
+      "price": 671000,
+      "change": "+6.8%",
+      "change_pct": 6.85,
       "up": true
     },
     "000720.KS": {
       "ticker": "000720.KS",
-      "price": 81800,
-      "change": "+6.6%",
-      "change_pct": 6.65,
+      "price": 80900,
+      "change": "+5.5%",
+      "change_pct": 5.48,
       "up": true
     },
     "003550.KS": {
@@ -303,100 +303,100 @@
     },
     "003670.KS": {
       "ticker": "003670.KS",
-      "price": 183800,
-      "change": "-0.2%",
-      "change_pct": -0.16,
+      "price": 183300,
+      "change": "-0.4%",
+      "change_pct": -0.43,
       "up": false
     },
     "0126Z0.KS": {
       "ticker": "0126Z0.KS",
-      "price": 357000,
-      "change": "+0.8%",
-      "change_pct": 0.85,
+      "price": 354500,
+      "change": "+0.1%",
+      "change_pct": 0.14,
       "up": true
     },
     "017670.KS": {
       "ticker": "017670.KS",
-      "price": 71900,
-      "change": "+0.0%",
-      "change_pct": 0,
+      "price": 72500,
+      "change": "+0.8%",
+      "change_pct": 0.83,
       "up": true
     },
     "024110.KS": {
       "ticker": "024110.KS",
-      "price": 17850,
-      "change": "+1.2%",
-      "change_pct": 1.25,
+      "price": 17770,
+      "change": "+0.8%",
+      "change_pct": 0.79,
       "up": true
     },
     "030200.KS": {
       "ticker": "030200.KS",
-      "price": 46150,
-      "change": "+1.0%",
-      "change_pct": 0.98,
+      "price": 45850,
+      "change": "+0.3%",
+      "change_pct": 0.33,
       "up": true
     },
     "033780.KS": {
       "ticker": "033780.KS",
-      "price": 161000,
-      "change": "+0.1%",
-      "change_pct": 0.12,
+      "price": 161400,
+      "change": "+0.4%",
+      "change_pct": 0.37,
       "up": true
     },
     "047050.KS": {
       "ticker": "047050.KS",
-      "price": 50200,
-      "change": "+1.0%",
-      "change_pct": 1.01,
+      "price": 49950,
+      "change": "+0.5%",
+      "change_pct": 0.5,
       "up": true
     },
     "047810.KS": {
       "ticker": "047810.KS",
-      "price": 96800,
-      "change": "-0.2%",
-      "change_pct": -0.21,
+      "price": 96400,
+      "change": "-0.6%",
+      "change_pct": -0.62,
       "up": false
     },
     "064350.KS": {
       "ticker": "064350.KS",
-      "price": 67900,
-      "change": "-1.0%",
-      "change_pct": -1.02,
+      "price": 67600,
+      "change": "-1.5%",
+      "change_pct": -1.46,
       "up": false
     },
     "066570.KS": {
       "ticker": "066570.KS",
-      "price": 161800,
-      "change": "+0.2%",
-      "change_pct": 0.19,
+      "price": 161700,
+      "change": "+0.1%",
+      "change_pct": 0.12,
       "up": true
     },
     "071050.KS": {
       "ticker": "071050.KS",
-      "price": 139600,
-      "change": "+2.0%",
-      "change_pct": 2.05,
+      "price": 138500,
+      "change": "+1.2%",
+      "change_pct": 1.24,
       "up": true
     },
     "079550.KS": {
       "ticker": "079550.KS",
-      "price": 393000,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 390000,
+      "change": "-0.8%",
+      "change_pct": -0.76,
+      "up": false
     },
     "086280.KS": {
       "ticker": "086280.KS",
-      "price": 222000,
-      "change": "+2.5%",
-      "change_pct": 2.54,
+      "price": 222500,
+      "change": "+2.8%",
+      "change_pct": 2.77,
       "up": true
     },
     "096770.KS": {
       "ticker": "096770.KS",
-      "price": 92600,
-      "change": "+1.1%",
-      "change_pct": 1.09,
+      "price": 92000,
+      "change": "+0.4%",
+      "change_pct": 0.44,
       "up": true
     },
     "138040.KS": {
@@ -408,23 +408,23 @@
     },
     "278470.KS": {
       "ticker": "278470.KS",
-      "price": 288500,
-      "change": "-3.4%",
-      "change_pct": -3.35,
+      "price": 284000,
+      "change": "-4.9%",
+      "change_pct": -4.86,
       "up": false
     },
     "352820.KS": {
       "ticker": "352820.KS",
-      "price": 171300,
-      "change": "-0.5%",
-      "change_pct": -0.46,
+      "price": 169800,
+      "change": "-1.3%",
+      "change_pct": -1.34,
       "up": false
     },
     "000880.KS": {
       "ticker": "000880.KS",
-      "price": 91200,
-      "change": "+0.4%",
-      "change_pct": 0.44,
+      "price": 90800,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "003230.KS": {
@@ -436,65 +436,65 @@
     },
     "003490.KS": {
       "ticker": "003490.KS",
-      "price": 29750,
-      "change": "+0.3%",
-      "change_pct": 0.34,
-      "up": true
+      "price": 29500,
+      "change": "-0.5%",
+      "change_pct": -0.51,
+      "up": false
     },
     "005387.KS": {
       "ticker": "005387.KS",
-      "price": 144500,
-      "change": "+2.0%",
-      "change_pct": 1.98,
+      "price": 145100,
+      "change": "+2.4%",
+      "change_pct": 2.4,
       "up": true
     },
     "005830.KS": {
       "ticker": "005830.KS",
-      "price": 166200,
-      "change": "+0.0%",
-      "change_pct": 0,
+      "price": 166900,
+      "change": "+0.4%",
+      "change_pct": 0.42,
       "up": true
     },
     "005940.KS": {
       "ticker": "005940.KS",
-      "price": 23800,
-      "change": "+0.6%",
-      "change_pct": 0.63,
-      "up": true
+      "price": 23600,
+      "change": "-0.2%",
+      "change_pct": -0.21,
+      "up": false
     },
     "006260.KS": {
       "ticker": "006260.KS",
-      "price": 224000,
+      "price": 222000,
+      "change": "-0.7%",
+      "change_pct": -0.67,
+      "up": false
+    },
+    "007660.KS": {
+      "ticker": "007660.KS",
+      "price": 77700,
+      "change": "-0.8%",
+      "change_pct": -0.77,
+      "up": false
+    },
+    "009830.KS": {
+      "ticker": "009830.KS",
+      "price": 22450,
       "change": "+0.2%",
       "change_pct": 0.22,
       "up": true
     },
-    "007660.KS": {
-      "ticker": "007660.KS",
-      "price": 78500,
-      "change": "+0.3%",
-      "change_pct": 0.26,
-      "up": true
-    },
-    "009830.KS": {
-      "ticker": "009830.KS",
-      "price": 22650,
-      "change": "+1.1%",
-      "change_pct": 1.12,
-      "up": true
-    },
     "010950.KS": {
       "ticker": "010950.KS",
-      "price": 93800,
-      "change": "+2.6%",
-      "change_pct": 2.63,
+      "price": 93200,
+      "change": "+2.0%",
+      "change_pct": 1.97,
       "up": true
     },
     "016360.KS": {
       "ticker": "016360.KS",
-      "price": 77900,
-      "change": "+1.6%",
-      "change_pct": 1.56,
+      "price": 77200,
+      "change": "+0.7%",
+      "change_pct": 0.65,
       "up": true
     },
     "018260.KS": {
@@ -506,219 +506,219 @@
     },
     "039490.KS": {
       "ticker": "039490.KS",
-      "price": 238000,
-      "change": "+2.4%",
-      "change_pct": 2.37,
+      "price": 236500,
+      "change": "+1.7%",
+      "change_pct": 1.72,
       "up": true
     },
     "090430.KS": {
       "ticker": "090430.KS",
-      "price": 136200,
-      "change": "-1.4%",
-      "change_pct": -1.38,
+      "price": 137000,
+      "change": "-0.8%",
+      "change_pct": -0.8,
       "up": false
     },
     "180640.KS": {
       "ticker": "180640.KS",
-      "price": 174500,
-      "change": "+2.5%",
-      "change_pct": 2.53,
+      "price": 173000,
+      "change": "+1.6%",
+      "change_pct": 1.65,
       "up": true
     },
     "259960.KS": {
       "ticker": "259960.KS",
-      "price": 196700,
-      "change": "-0.9%",
-      "change_pct": -0.91,
+      "price": 195300,
+      "change": "-1.6%",
+      "change_pct": -1.61,
       "up": false
     },
     "307950.KS": {
       "ticker": "307950.KS",
-      "price": 424000,
-      "change": "+2.9%",
-      "change_pct": 2.91,
+      "price": 416500,
+      "change": "+1.1%",
+      "change_pct": 1.09,
       "up": true
     },
     "323410.KS": {
       "ticker": "323410.KS",
-      "price": 21650,
-      "change": "+2.1%",
-      "change_pct": 2.12,
+      "price": 21400,
+      "change": "+0.9%",
+      "change_pct": 0.94,
       "up": true
     },
     "377300.KS": {
       "ticker": "377300.KS",
-      "price": 33650,
-      "change": "+1.7%",
-      "change_pct": 1.66,
+      "price": 33450,
+      "change": "+1.1%",
+      "change_pct": 1.06,
       "up": true
     },
     "443060.KS": {
       "ticker": "443060.KS",
-      "price": 198600,
-      "change": "-2.9%",
-      "change_pct": -2.89,
+      "price": 195000,
+      "change": "-4.6%",
+      "change_pct": -4.65,
       "up": false
     },
     "000100.KS": {
       "ticker": "000100.KS",
-      "price": 75200,
-      "change": "+0.4%",
-      "change_pct": 0.4,
-      "up": true
+      "price": 74800,
+      "change": "-0.1%",
+      "change_pct": -0.13,
+      "up": false
     },
     "001040.KS": {
       "ticker": "001040.KS",
-      "price": 120300,
-      "change": "-1.1%",
-      "change_pct": -1.07,
+      "price": 119200,
+      "change": "-2.0%",
+      "change_pct": -1.97,
       "up": false
     },
     "005385.KS": {
       "ticker": "005385.KS",
-      "price": 140500,
-      "change": "+2.4%",
-      "change_pct": 2.41,
+      "price": 138600,
+      "change": "+1.0%",
+      "change_pct": 1.02,
       "up": true
     },
     "011070.KS": {
       "ticker": "011070.KS",
-      "price": 324000,
-      "change": "+0.3%",
-      "change_pct": 0.31,
-      "up": true
+      "price": 322500,
+      "change": "-0.2%",
+      "change_pct": -0.15,
+      "up": false
     },
     "028050.KS": {
       "ticker": "028050.KS",
-      "price": 72100,
-      "change": "+5.4%",
-      "change_pct": 5.41,
+      "price": 71800,
+      "change": "+5.0%",
+      "change_pct": 4.97,
       "up": true
     },
     "029780.KS": {
       "ticker": "029780.KS",
-      "price": 42150,
-      "change": "+1.2%",
-      "change_pct": 1.2,
+      "price": 42650,
+      "change": "+2.4%",
+      "change_pct": 2.4,
       "up": true
     },
     "032640.KS": {
       "ticker": "032640.KS",
-      "price": 14660,
-      "change": "-0.9%",
-      "change_pct": -0.95,
-      "up": false
+      "price": 15010,
+      "change": "+1.4%",
+      "change_pct": 1.42,
+      "up": true
     },
     "034220.KS": {
       "ticker": "034220.KS",
-      "price": 7070,
-      "change": "+1.1%",
-      "change_pct": 1.14,
+      "price": 7060,
+      "change": "+1.0%",
+      "change_pct": 1,
       "up": true
     },
     "047040.KS": {
       "ticker": "047040.KS",
-      "price": 11490,
-      "change": "+2.2%",
-      "change_pct": 2.22,
+      "price": 11340,
+      "change": "+0.9%",
+      "change_pct": 0.89,
       "up": true
     },
     "052690.KS": {
       "ticker": "052690.KS",
-      "price": 81500,
-      "change": "+2.4%",
-      "change_pct": 2.39,
+      "price": 80400,
+      "change": "+1.0%",
+      "change_pct": 1.01,
       "up": true
     },
     "064400.KS": {
       "ticker": "064400.KS",
-      "price": 97600,
-      "change": "-0.9%",
-      "change_pct": -0.91,
+      "price": 97200,
+      "change": "-1.3%",
+      "change_pct": -1.32,
       "up": false
     },
     "078930.KS": {
       "ticker": "078930.KS",
-      "price": 71000,
-      "change": "-2.2%",
-      "change_pct": -2.2,
+      "price": 70200,
+      "change": "-3.3%",
+      "change_pct": -3.31,
       "up": false
     },
     "128940.KS": {
       "ticker": "128940.KS",
-      "price": 464500,
-      "change": "+0.4%",
-      "change_pct": 0.43,
-      "up": true
+      "price": 461000,
+      "change": "-0.3%",
+      "change_pct": -0.32,
+      "up": false
     },
     "138930.KS": {
       "ticker": "138930.KS",
-      "price": 13150,
-      "change": "+1.9%",
-      "change_pct": 1.94,
+      "price": 13050,
+      "change": "+1.2%",
+      "change_pct": 1.16,
       "up": true
     },
     "161390.KS": {
       "ticker": "161390.KS",
-      "price": 63600,
-      "change": "+1.0%",
-      "change_pct": 0.95,
+      "price": 64000,
+      "change": "+1.6%",
+      "change_pct": 1.59,
       "up": true
     },
     "175330.KS": {
       "ticker": "175330.KS",
-      "price": 23100,
-      "change": "+1.8%",
-      "change_pct": 1.76,
+      "price": 22900,
+      "change": "+0.9%",
+      "change_pct": 0.88,
       "up": true
     },
     "241560.KS": {
       "ticker": "241560.KS",
-      "price": 46250,
-      "change": "-0.8%",
-      "change_pct": -0.75,
+      "price": 46000,
+      "change": "-1.3%",
+      "change_pct": -1.29,
       "up": false
     },
     "267270.KS": {
       "ticker": "267270.KS",
-      "price": 86200,
-      "change": "-1.6%",
-      "change_pct": -1.6,
+      "price": 86000,
+      "change": "-1.8%",
+      "change_pct": -1.83,
       "up": false
     },
     "326030.KS": {
       "ticker": "326030.KS",
-      "price": 85500,
-      "change": "+0.1%",
-      "change_pct": 0.12,
+      "price": 85700,
+      "change": "+0.4%",
+      "change_pct": 0.35,
       "up": true
     },
     "454910.KS": {
       "ticker": "454910.KS",
-      "price": 56300,
-      "change": "-0.2%",
-      "change_pct": -0.18,
+      "price": 56100,
+      "change": "-0.5%",
+      "change_pct": -0.53,
       "up": false
     },
     "001440.KS": {
       "ticker": "001440.KS",
-      "price": 20750,
-      "change": "+1.5%",
-      "change_pct": 1.47,
+      "price": 20600,
+      "change": "+0.7%",
+      "change_pct": 0.73,
       "up": true
     },
     "002380.KS": {
       "ticker": "002380.KS",
-      "price": 447000,
-      "change": "-0.8%",
-      "change_pct": -0.78,
+      "price": 445500,
+      "change": "-1.1%",
+      "change_pct": -1.11,
       "up": false
     },
     "004020.KS": {
       "ticker": "004020.KS",
-      "price": 29800,
-      "change": "+1.2%",
-      "change_pct": 1.19,
+      "price": 29700,
+      "change": "+0.8%",
+      "change_pct": 0.85,
       "up": true
     },
     "018880.KS": {
@@ -730,9 +730,9 @@
     },
     "021240.KS": {
       "ticker": "021240.KS",
-      "price": 97500,
-      "change": "+0.5%",
-      "change_pct": 0.52,
+      "price": 97000,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "022100.KS": {
@@ -744,128 +744,128 @@
     },
     "035250.KS": {
       "ticker": "035250.KS",
-      "price": 13360,
-      "change": "+0.3%",
-      "change_pct": 0.3,
-      "up": true
+      "price": 13260,
+      "change": "-0.5%",
+      "change_pct": -0.45,
+      "up": false
     },
     "036570.KS": {
       "ticker": "036570.KS",
-      "price": 177500,
-      "change": "+0.4%",
-      "change_pct": 0.4,
+      "price": 178000,
+      "change": "+0.7%",
+      "change_pct": 0.68,
       "up": true
     },
     "051900.KS": {
       "ticker": "051900.KS",
-      "price": 237000,
-      "change": "-2.7%",
-      "change_pct": -2.67,
+      "price": 238500,
+      "change": "-2.1%",
+      "change_pct": -2.05,
       "up": false
     },
     "062040.KS": {
       "ticker": "062040.KS",
-      "price": 142000,
-      "change": "+0.5%",
-      "change_pct": 0.5,
+      "price": 141400,
+      "change": "+0.1%",
+      "change_pct": 0.07,
       "up": true
     },
     "066970.KS": {
       "ticker": "066970.KS",
-      "price": 73200,
-      "change": "+0.1%",
-      "change_pct": 0.14,
-      "up": true
+      "price": 72800,
+      "change": "-0.4%",
+      "change_pct": -0.41,
+      "up": false
     },
     "082740.KS": {
       "ticker": "082740.KS",
-      "price": 30250,
-      "change": "+2.9%",
-      "change_pct": 2.89,
+      "price": 29900,
+      "change": "+1.7%",
+      "change_pct": 1.7,
       "up": true
     },
     "088350.KS": {
       "ticker": "088350.KS",
-      "price": 3865,
-      "change": "-0.1%",
-      "change_pct": -0.13,
+      "price": 3845,
+      "change": "-0.6%",
+      "change_pct": -0.65,
       "up": false
     },
     "088980.KS": {
       "ticker": "088980.KS",
-      "price": 9490,
-      "change": "-1.0%",
-      "change_pct": -1.04,
+      "price": 9500,
+      "change": "-0.9%",
+      "change_pct": -0.94,
       "up": false
     },
     "103590.KS": {
       "ticker": "103590.KS",
-      "price": 63300,
-      "change": "-2.0%",
-      "change_pct": -2.01,
+      "price": 62600,
+      "change": "-3.1%",
+      "change_pct": -3.1,
       "up": false
     },
     "251270.KS": {
       "ticker": "251270.KS",
-      "price": 30450,
-      "change": "-0.2%",
-      "change_pct": -0.16,
-      "up": false
+      "price": 30600,
+      "change": "+0.3%",
+      "change_pct": 0.33,
+      "up": true
     },
     "271560.KS": {
       "ticker": "271560.KS",
-      "price": 116300,
-      "change": "-0.3%",
-      "change_pct": -0.26,
+      "price": 115900,
+      "change": "-0.6%",
+      "change_pct": -0.6,
       "up": false
     },
     "353200.KS": {
       "ticker": "353200.KS",
-      "price": 85650,
-      "change": "+0.1%",
-      "change_pct": 0.06,
-      "up": true
+      "price": 84900,
+      "change": "-0.8%",
+      "change_pct": -0.82,
+      "up": false
     },
     "450080.KS": {
       "ticker": "450080.KS",
-      "price": 31450,
-      "change": "+0.6%",
-      "change_pct": 0.64,
+      "price": 31300,
+      "change": "+0.2%",
+      "change_pct": 0.16,
       "up": true
     },
     "489790.KS": {
       "ticker": "489790.KS",
-      "price": 47150,
-      "change": "-0.9%",
-      "change_pct": -0.95,
+      "price": 46250,
+      "change": "-2.8%",
+      "change_pct": -2.84,
       "up": false
     },
     "000990.KS": {
       "ticker": "000990.KS",
-      "price": 79200,
-      "change": "-1.6%",
-      "change_pct": -1.61,
+      "price": 78600,
+      "change": "-2.4%",
+      "change_pct": -2.36,
       "up": false
     },
     "001720.KS": {
       "ticker": "001720.KS",
-      "price": 126800,
-      "change": "-3.7%",
-      "change_pct": -3.72,
+      "price": 127100,
+      "change": "-3.5%",
+      "change_pct": -3.49,
       "up": false
     },
     "004170.KS": {
       "ticker": "004170.KS",
-      "price": 252500,
-      "change": "+0.2%",
-      "change_pct": 0.2,
+      "price": 253000,
+      "change": "+0.4%",
+      "change_pct": 0.4,
       "up": true
     },
     "004990.KS": {
       "ticker": "004990.KS",
-      "price": 24800,
-      "change": "-1.6%",
-      "change_pct": -1.59,
+      "price": 24850,
+      "change": "-1.4%",
+      "change_pct": -1.39,
       "up": false
     },
     "009970.KS": {
@@ -877,9 +877,9 @@
     },
     "010060.KS": {
       "ticker": "010060.KS",
-      "price": 188100,
-      "change": "-2.0%",
-      "change_pct": -2.03,
+      "price": 184100,
+      "change": "-4.1%",
+      "change_pct": -4.11,
       "up": false
     },
     "011170.KS": {
@@ -891,17 +891,17 @@
     },
     "011780.KS": {
       "ticker": "011780.KS",
-      "price": 101600,
-      "change": "+0.0%",
-      "change_pct": 0,
+      "price": 102200,
+      "change": "+0.6%",
+      "change_pct": 0.59,
       "up": true
     },
     "011790.KS": {
       "ticker": "011790.KS",
-      "price": 68900,
-      "change": "+0.1%",
-      "change_pct": 0.15,
-      "up": true
+      "price": 68100,
+      "change": "-1.0%",
+      "change_pct": -1.02,
+      "up": false
     },
     "012510.KS": {
       "ticker": "012510.KS",
@@ -912,185 +912,185 @@
     },
     "012750.KS": {
       "ticker": "012750.KS",
-      "price": 100000,
-      "change": "-1.5%",
-      "change_pct": -1.48,
+      "price": 99700,
+      "change": "-1.8%",
+      "change_pct": -1.77,
       "up": false
     },
     "014680.KS": {
       "ticker": "014680.KS",
-      "price": 192200,
-      "change": "-0.5%",
-      "change_pct": -0.52,
+      "price": 191000,
+      "change": "-1.1%",
+      "change_pct": -1.14,
       "up": false
     },
     "017800.KS": {
       "ticker": "017800.KS",
-      "price": 69100,
-      "change": "+0.7%",
-      "change_pct": 0.73,
-      "up": true
-    },
-    "023530.KS": {
-      "ticker": "023530.KS",
-      "price": 70900,
-      "change": "-0.4%",
-      "change_pct": -0.42,
-      "up": false
-    },
-    "031210.KS": {
-      "ticker": "031210.KS",
-      "price": 35950,
-      "change": "+2.1%",
-      "change_pct": 2.13,
-      "up": true
-    },
-    "036460.KS": {
-      "ticker": "036460.KS",
-      "price": 35200,
-      "change": "-2.9%",
-      "change_pct": -2.9,
-      "up": false
-    },
-    "097950.KS": {
-      "ticker": "097950.KS",
-      "price": 182700,
+      "price": 68900,
       "change": "+0.4%",
       "change_pct": 0.44,
       "up": true
     },
+    "023530.KS": {
+      "ticker": "023530.KS",
+      "price": 70600,
+      "change": "-0.8%",
+      "change_pct": -0.84,
+      "up": false
+    },
+    "031210.KS": {
+      "ticker": "031210.KS",
+      "price": 35850,
+      "change": "+1.8%",
+      "change_pct": 1.85,
+      "up": true
+    },
+    "036460.KS": {
+      "ticker": "036460.KS",
+      "price": 35050,
+      "change": "-3.3%",
+      "change_pct": -3.31,
+      "up": false
+    },
+    "097950.KS": {
+      "ticker": "097950.KS",
+      "price": 181000,
+      "change": "-0.5%",
+      "change_pct": -0.49,
+      "up": false
+    },
     "111770.KS": {
       "ticker": "111770.KS",
-      "price": 65200,
-      "change": "+2.2%",
-      "change_pct": 2.19,
+      "price": 64900,
+      "change": "+1.7%",
+      "change_pct": 1.72,
       "up": true
     },
     "302440.KS": {
       "ticker": "302440.KS",
-      "price": 37250,
-      "change": "-0.3%",
-      "change_pct": -0.27,
+      "price": 36950,
+      "change": "-1.1%",
+      "change_pct": -1.07,
       "up": false
     },
     "439260.KS": {
       "ticker": "439260.KS",
-      "price": 39950,
-      "change": "+1.4%",
-      "change_pct": 1.4,
+      "price": 40400,
+      "change": "+2.5%",
+      "change_pct": 2.54,
       "up": true
     },
     "000120.KS": {
       "ticker": "000120.KS",
-      "price": 66500,
-      "change": "-1.3%",
-      "change_pct": -1.34,
+      "price": 66300,
+      "change": "-1.6%",
+      "change_pct": -1.63,
       "up": false
     },
     "001450.KS": {
       "ticker": "001450.KS",
-      "price": 44250,
-      "change": "-0.6%",
-      "change_pct": -0.56,
+      "price": 43700,
+      "change": "-1.8%",
+      "change_pct": -1.8,
       "up": false
     },
     "005850.KS": {
       "ticker": "005850.KS",
-      "price": 50900,
-      "change": "-0.6%",
-      "change_pct": -0.59,
+      "price": 50100,
+      "change": "-2.1%",
+      "change_pct": -2.15,
       "up": false
     },
     "006360.KS": {
       "ticker": "006360.KS",
-      "price": 30150,
-      "change": "+2.7%",
-      "change_pct": 2.73,
+      "price": 29700,
+      "change": "+1.2%",
+      "change_pct": 1.19,
       "up": true
     },
     "00680K.KS": {
       "ticker": "00680K.KS",
-      "price": 8230,
-      "change": "-2.5%",
-      "change_pct": -2.49,
+      "price": 8030,
+      "change": "-4.9%",
+      "change_pct": -4.86,
       "up": false
     },
     "008930.KS": {
       "ticker": "008930.KS",
-      "price": 62700,
+      "price": 62500,
+      "change": "-0.2%",
+      "change_pct": -0.16,
+      "up": false
+    },
+    "009420.KS": {
+      "ticker": "009420.KS",
+      "price": 61900,
       "change": "+0.2%",
       "change_pct": 0.16,
       "up": true
     },
-    "009420.KS": {
-      "ticker": "009420.KS",
-      "price": 61800,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
-    },
     "026960.KS": {
       "ticker": "026960.KS",
-      "price": 25600,
-      "change": "+0.4%",
-      "change_pct": 0.39,
-      "up": true
+      "price": 25400,
+      "change": "-0.4%",
+      "change_pct": -0.39,
+      "up": false
     },
     "028670.KS": {
       "ticker": "028670.KS",
-      "price": 5090,
-      "change": "-0.2%",
-      "change_pct": -0.2,
+      "price": 5060,
+      "change": "-0.8%",
+      "change_pct": -0.78,
       "up": false
     },
     "051600.KS": {
       "ticker": "051600.KS",
-      "price": 37050,
-      "change": "+1.9%",
-      "change_pct": 1.93,
+      "price": 36700,
+      "change": "+1.0%",
+      "change_pct": 0.96,
       "up": true
     },
     "071970.KS": {
       "ticker": "071970.KS",
-      "price": 40900,
-      "change": "+3.0%",
-      "change_pct": 3.02,
+      "price": 40100,
+      "change": "+1.0%",
+      "change_pct": 1.01,
       "up": true
     },
     "085620.KS": {
       "ticker": "085620.KS",
-      "price": 20900,
-      "change": "-8.7%",
-      "change_pct": -8.73,
+      "price": 21050,
+      "change": "-8.1%",
+      "change_pct": -8.08,
       "up": false
     },
     "103140.KS": {
       "ticker": "103140.KS",
-      "price": 52700,
-      "change": "+1.5%",
-      "change_pct": 1.54,
+      "price": 52400,
+      "change": "+1.0%",
+      "change_pct": 0.96,
       "up": true
     },
     "112610.KS": {
       "ticker": "112610.KS",
-      "price": 41700,
-      "change": "-1.2%",
-      "change_pct": -1.18,
+      "price": 41800,
+      "change": "-0.9%",
+      "change_pct": -0.95,
       "up": false
     },
     "139130.KS": {
       "ticker": "139130.KS",
-      "price": 15070,
-      "change": "+1.2%",
-      "change_pct": 1.21,
+      "price": 14950,
+      "change": "+0.4%",
+      "change_pct": 0.4,
       "up": true
     },
     "139480.KS": {
       "ticker": "139480.KS",
-      "price": 68800,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 68600,
+      "change": "-0.3%",
+      "change_pct": -0.29,
+      "up": false
     },
     "279570.KS": {
       "ticker": "279570.KS",
@@ -1101,51 +1101,51 @@
     },
     "336260.KS": {
       "ticker": "336260.KS",
-      "price": 29500,
-      "change": "+2.1%",
-      "change_pct": 2.08,
+      "price": 29550,
+      "change": "+2.2%",
+      "change_pct": 2.25,
       "up": true
     },
     "375500.KS": {
       "ticker": "375500.KS",
-      "price": 48300,
-      "change": "+2.3%",
-      "change_pct": 2.33,
+      "price": 48000,
+      "change": "+1.7%",
+      "change_pct": 1.69,
       "up": true
     },
     "457190.KS": {
       "ticker": "457190.KS",
-      "price": 86900,
-      "change": "-2.5%",
-      "change_pct": -2.47,
+      "price": 86600,
+      "change": "-2.8%",
+      "change_pct": -2.81,
       "up": false
     },
     "000240.KS": {
       "ticker": "000240.KS",
-      "price": 21900,
-      "change": "+0.2%",
-      "change_pct": 0.23,
+      "price": 22000,
+      "change": "+0.7%",
+      "change_pct": 0.69,
       "up": true
     },
     "001430.KS": {
       "ticker": "001430.KS",
-      "price": 37850,
-      "change": "+2.0%",
-      "change_pct": 2.02,
+      "price": 37900,
+      "change": "+2.2%",
+      "change_pct": 2.16,
       "up": true
     },
     "002790.KS": {
       "ticker": "002790.KS",
-      "price": 27950,
-      "change": "-2.8%",
-      "change_pct": -2.78,
+      "price": 28050,
+      "change": "-2.4%",
+      "change_pct": -2.43,
       "up": false
     },
     "003690.KS": {
       "ticker": "003690.KS",
-      "price": 12020,
-      "change": "-0.7%",
-      "change_pct": -0.74,
+      "price": 11970,
+      "change": "-1.2%",
+      "change_pct": -1.16,
       "up": false
     },
     "004370.KS": {
@@ -1157,114 +1157,114 @@
     },
     "004800.KS": {
       "ticker": "004800.KS",
-      "price": 147200,
-      "change": "-1.6%",
-      "change_pct": -1.6,
+      "price": 145900,
+      "change": "-2.5%",
+      "change_pct": -2.47,
       "up": false
     },
     "005440.KS": {
       "ticker": "005440.KS",
-      "price": 11730,
-      "change": "-0.6%",
-      "change_pct": -0.59,
+      "price": 11500,
+      "change": "-2.5%",
+      "change_pct": -2.54,
       "up": false
     },
     "007340.KS": {
       "ticker": "007340.KS",
-      "price": 45650,
-      "change": "+1.4%",
-      "change_pct": 1.44,
+      "price": 45450,
+      "change": "+1.0%",
+      "change_pct": 1,
       "up": true
     },
     "011210.KS": {
       "ticker": "011210.KS",
-      "price": 51200,
-      "change": "+3.1%",
-      "change_pct": 3.12,
+      "price": 51300,
+      "change": "+3.3%",
+      "change_pct": 3.32,
       "up": true
     },
     "017960.KS": {
       "ticker": "017960.KS",
-      "price": 13820,
-      "change": "+8.6%",
-      "change_pct": 8.65,
+      "price": 13660,
+      "change": "+7.4%",
+      "change_pct": 7.39,
       "up": true
     },
     "018670.KS": {
       "ticker": "018670.KS",
-      "price": 203500,
-      "change": "+0.2%",
-      "change_pct": 0.25,
-      "up": true
-    },
-    "020150.KS": {
-      "ticker": "020150.KS",
-      "price": 47500,
-      "change": "-3.6%",
-      "change_pct": -3.55,
-      "up": false
-    },
-    "023590.KS": {
-      "ticker": "023590.KS",
-      "price": 39400,
-      "change": "+6.8%",
-      "change_pct": 6.78,
-      "up": true
-    },
-    "030000.KS": {
-      "ticker": "030000.KS",
-      "price": 19490,
-      "change": "+1.1%",
-      "change_pct": 1.09,
-      "up": true
-    },
-    "081660.KS": {
-      "ticker": "081660.KS",
-      "price": 29400,
-      "change": "+0.3%",
-      "change_pct": 0.34,
-      "up": true
-    },
-    "097230.KS": {
-      "ticker": "097230.KS",
-      "price": 12190,
-      "change": "+2.1%",
-      "change_pct": 2.09,
-      "up": true
-    },
-    "192820.KS": {
-      "ticker": "192820.KS",
-      "price": 349000,
+      "price": 201000,
       "change": "-1.0%",
       "change_pct": -0.99,
       "up": false
     },
+    "020150.KS": {
+      "ticker": "020150.KS",
+      "price": 47850,
+      "change": "-2.8%",
+      "change_pct": -2.84,
+      "up": false
+    },
+    "023590.KS": {
+      "ticker": "023590.KS",
+      "price": 38900,
+      "change": "+5.4%",
+      "change_pct": 5.42,
+      "up": true
+    },
+    "030000.KS": {
+      "ticker": "030000.KS",
+      "price": 19380,
+      "change": "+0.5%",
+      "change_pct": 0.52,
+      "up": true
+    },
+    "081660.KS": {
+      "ticker": "081660.KS",
+      "price": 29350,
+      "change": "+0.2%",
+      "change_pct": 0.17,
+      "up": true
+    },
+    "097230.KS": {
+      "ticker": "097230.KS",
+      "price": 11930,
+      "change": "-0.1%",
+      "change_pct": -0.08,
+      "up": false
+    },
+    "192820.KS": {
+      "ticker": "192820.KS",
+      "price": 348000,
+      "change": "-1.3%",
+      "change_pct": -1.28,
+      "up": false
+    },
     "204320.KS": {
       "ticker": "204320.KS",
-      "price": 41050,
-      "change": "-0.2%",
-      "change_pct": -0.24,
+      "price": 40800,
+      "change": "-0.9%",
+      "change_pct": -0.85,
       "up": false
     },
     "282330.KS": {
       "ticker": "282330.KS",
-      "price": 136700,
-      "change": "-1.7%",
-      "change_pct": -1.73,
+      "price": 135400,
+      "change": "-2.7%",
+      "change_pct": -2.66,
       "up": false
     },
     "383220.KS": {
       "ticker": "383220.KS",
-      "price": 57700,
-      "change": "-0.2%",
-      "change_pct": -0.17,
+      "price": 57200,
+      "change": "-1.0%",
+      "change_pct": -1.04,
       "up": false
     },
     "000155.KS": {
       "ticker": "000155.KS",
-      "price": 246000,
-      "change": "+10.3%",
-      "change_pct": 10.31,
+      "price": 242000,
+      "change": "+8.5%",
+      "change_pct": 8.52,
       "up": true
     },
     "000500.KS": {
@@ -1276,10 +1276,10 @@
     },
     "001120.KS": {
       "ticker": "001120.KS",
-      "price": 32700,
-      "change": "+0.2%",
-      "change_pct": 0.15,
-      "up": true
+      "price": 32500,
+      "change": "-0.5%",
+      "change_pct": -0.46,
+      "up": false
     },
     "003530.KS": {
       "ticker": "003530.KS",
@@ -1297,16 +1297,16 @@
     },
     "006040.KS": {
       "ticker": "006040.KS",
-      "price": 35900,
-      "change": "-0.4%",
-      "change_pct": -0.42,
+      "price": 35200,
+      "change": "-2.4%",
+      "change_pct": -2.36,
       "up": false
     },
     "006280.KS": {
       "ticker": "006280.KS",
-      "price": 121950,
-      "change": "-0.0%",
-      "change_pct": -0.04,
+      "price": 121500,
+      "change": "-0.4%",
+      "change_pct": -0.41,
       "up": false
     },
     "007070.KS": {
@@ -1325,23 +1325,23 @@
     },
     "032350.KS": {
       "ticker": "032350.KS",
-      "price": 8000,
-      "change": "+0.3%",
-      "change_pct": 0.25,
+      "price": 7990,
+      "change": "+0.1%",
+      "change_pct": 0.13,
       "up": true
     },
     "069620.KS": {
       "ticker": "069620.KS",
-      "price": 94100,
-      "change": "-0.3%",
-      "change_pct": -0.32,
-      "up": false
+      "price": 94500,
+      "change": "+0.1%",
+      "change_pct": 0.11,
+      "up": true
     },
     "069960.KS": {
       "ticker": "069960.KS",
-      "price": 77200,
-      "change": "-2.3%",
-      "change_pct": -2.28,
+      "price": 76500,
+      "change": "-3.2%",
+      "change_pct": -3.16,
       "up": false
     },
     "073240.KS": {
@@ -1360,107 +1360,107 @@
     },
     "161890.KS": {
       "ticker": "161890.KS",
-      "price": 136700,
-      "change": "-1.4%",
-      "change_pct": -1.44,
+      "price": 136000,
+      "change": "-1.9%",
+      "change_pct": -1.95,
       "up": false
     },
     "361610.KS": {
       "ticker": "361610.KS",
-      "price": 10850,
-      "change": "+1.0%",
-      "change_pct": 1.02,
+      "price": 10870,
+      "change": "+1.2%",
+      "change_pct": 1.21,
       "up": true
     },
     "395400.KS": {
       "ticker": "395400.KS",
-      "price": 5110,
-      "change": "-1.7%",
-      "change_pct": -1.73,
-      "up": false
+      "price": 5200,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
     },
     "462870.KS": {
       "ticker": "462870.KS",
-      "price": 28050,
-      "change": "-0.7%",
-      "change_pct": -0.71,
+      "price": 27850,
+      "change": "-1.4%",
+      "change_pct": -1.42,
       "up": false
     },
     "475150.KS": {
       "ticker": "475150.KS",
-      "price": 33100,
-      "change": "+1.7%",
-      "change_pct": 1.69,
+      "price": 32900,
+      "change": "+1.1%",
+      "change_pct": 1.08,
       "up": true
     },
     "483650.KS": {
       "ticker": "483650.KS",
-      "price": 143000,
-      "change": "+1.4%",
-      "change_pct": 1.42,
+      "price": 141100,
+      "change": "+0.1%",
+      "change_pct": 0.07,
       "up": true
     },
     "000210.KS": {
       "ticker": "000210.KS",
-      "price": 44800,
-      "change": "+0.1%",
-      "change_pct": 0.11,
-      "up": true
+      "price": 43850,
+      "change": "-2.0%",
+      "change_pct": -2.01,
+      "up": false
     },
     "001800.KS": {
       "ticker": "001800.KS",
-      "price": 24000,
-      "change": "-1.6%",
-      "change_pct": -1.64,
+      "price": 23950,
+      "change": "-1.8%",
+      "change_pct": -1.84,
       "up": false
     },
     "003090.KS": {
       "ticker": "003090.KS",
-      "price": 16690,
-      "change": "+0.5%",
-      "change_pct": 0.48,
+      "price": 16870,
+      "change": "+1.6%",
+      "change_pct": 1.57,
       "up": true
     },
     "003240.KS": {
       "ticker": "003240.KS",
-      "price": 963000,
-      "change": "-1.8%",
-      "change_pct": -1.83,
+      "price": 950000,
+      "change": "-3.2%",
+      "change_pct": -3.16,
       "up": false
     },
     "003570.KS": {
       "ticker": "003570.KS",
-      "price": 29250,
-      "change": "-2.5%",
-      "change_pct": -2.5,
+      "price": 28700,
+      "change": "-4.3%",
+      "change_pct": -4.33,
       "up": false
     },
     "005070.KS": {
       "ticker": "005070.KS",
-      "price": 35650,
-      "change": "-0.8%",
-      "change_pct": -0.83,
+      "price": 35600,
+      "change": "-1.0%",
+      "change_pct": -0.97,
       "up": false
     },
     "007310.KS": {
       "ticker": "007310.KS",
-      "price": 304000,
-      "change": "-0.7%",
-      "change_pct": -0.65,
+      "price": 302500,
+      "change": "-1.1%",
+      "change_pct": -1.14,
       "up": false
     },
     "007810.KS": {
       "ticker": "007810.KS",
-      "price": 75400,
-      "change": "-2.5%",
-      "change_pct": -2.46,
+      "price": 75900,
+      "change": "-1.8%",
+      "change_pct": -1.81,
       "up": false
     },
     "012630.KS": {
       "ticker": "012630.KS",
-      "price": 22050,
-      "change": "-2.4%",
-      "change_pct": -2.43,
+      "price": 21300,
+      "change": "-5.8%",
+      "change_pct": -5.75,
       "up": false
     },
     "020560.KS": {
@@ -1479,16 +1479,16 @@
     },
     "034230.KS": {
       "ticker": "034230.KS",
-      "price": 8960,
-      "change": "-1.0%",
-      "change_pct": -0.99,
+      "price": 8930,
+      "change": "-1.3%",
+      "change_pct": -1.33,
       "up": false
     },
     "077970.KS": {
       "ticker": "077970.KS",
-      "price": 15410,
-      "change": "-1.0%",
-      "change_pct": -1.03,
+      "price": 15260,
+      "change": "-2.0%",
+      "change_pct": -1.99,
       "up": false
     },
     "082640.KS": {
@@ -1500,128 +1500,128 @@
     },
     "100090.KS": {
       "ticker": "100090.KS",
-      "price": 9580,
-      "change": "+0.6%",
-      "change_pct": 0.63,
+      "price": 9530,
+      "change": "+0.1%",
+      "change_pct": 0.11,
       "up": true
     },
     "229640.KS": {
       "ticker": "229640.KS",
-      "price": 40850,
-      "change": "-1.0%",
-      "change_pct": -0.97,
+      "price": 40700,
+      "change": "-1.3%",
+      "change_pct": -1.33,
       "up": false
     },
     "294870.KS": {
       "ticker": "294870.KS",
-      "price": 25900,
-      "change": "+0.4%",
-      "change_pct": 0.39,
-      "up": true
+      "price": 25350,
+      "change": "-1.7%",
+      "change_pct": -1.74,
+      "up": false
     },
     "298020.KS": {
       "ticker": "298020.KS",
-      "price": 263500,
-      "change": "+0.6%",
-      "change_pct": 0.57,
-      "up": true
+      "price": 260000,
+      "change": "-0.8%",
+      "change_pct": -0.76,
+      "up": false
     },
     "322000.KS": {
       "ticker": "322000.KS",
-      "price": 83200,
-      "change": "-2.9%",
-      "change_pct": -2.92,
+      "price": 82900,
+      "change": "-3.3%",
+      "change_pct": -3.27,
       "up": false
     },
     "330590.KS": {
       "ticker": "330590.KS",
-      "price": 3285,
-      "change": "-1.1%",
-      "change_pct": -1.05,
+      "price": 3210,
+      "change": "-3.3%",
+      "change_pct": -3.31,
       "up": false
     },
     "000080.KS": {
       "ticker": "000080.KS",
-      "price": 16250,
-      "change": "-0.4%",
-      "change_pct": -0.37,
+      "price": 15930,
+      "change": "-2.3%",
+      "change_pct": -2.33,
       "up": false
     },
     "000670.KS": {
       "ticker": "000670.KS",
-      "price": 28900,
-      "change": "+0.7%",
-      "change_pct": 0.7,
+      "price": 29050,
+      "change": "+1.2%",
+      "change_pct": 1.22,
       "up": true
     },
     "000815.KS": {
       "ticker": "000815.KS",
-      "price": 372000,
-      "change": "-0.8%",
-      "change_pct": -0.8,
+      "price": 370500,
+      "change": "-1.2%",
+      "change_pct": -1.2,
       "up": false
     },
     "001510.KS": {
       "ticker": "001510.KS",
-      "price": 1792,
-      "change": "-0.6%",
-      "change_pct": -0.61,
+      "price": 1790,
+      "change": "-0.7%",
+      "change_pct": -0.72,
       "up": false
     },
     "001740.KS": {
       "ticker": "001740.KS",
-      "price": 5670,
-      "change": "+0.2%",
-      "change_pct": 0.18,
-      "up": true
+      "price": 5610,
+      "change": "-0.9%",
+      "change_pct": -0.88,
+      "up": false
     },
     "003160.KS": {
       "ticker": "003160.KS",
-      "price": 31050,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 30600,
+      "change": "-1.4%",
+      "change_pct": -1.45,
+      "up": false
     },
     "004000.KS": {
       "ticker": "004000.KS",
-      "price": 31650,
-      "change": "+0.3%",
-      "change_pct": 0.32,
-      "up": true
+      "price": 31450,
+      "change": "-0.3%",
+      "change_pct": -0.32,
+      "up": false
     },
     "005300.KS": {
       "ticker": "005300.KS",
-      "price": 101900,
-      "change": "+0.2%",
-      "change_pct": 0.2,
-      "up": true
+      "price": 101300,
+      "change": "-0.4%",
+      "change_pct": -0.39,
+      "up": false
     },
     "006120.KS": {
       "ticker": "006120.KS",
-      "price": 74300,
-      "change": "+4.2%",
-      "change_pct": 4.21,
+      "price": 73900,
+      "change": "+3.6%",
+      "change_pct": 3.65,
       "up": true
     },
     "036530.KS": {
       "ticker": "036530.KS",
-      "price": 38750,
-      "change": "-5.9%",
-      "change_pct": -5.95,
+      "price": 39250,
+      "change": "-4.7%",
+      "change_pct": -4.73,
       "up": false
     },
     "051915.KS": {
       "ticker": "051915.KS",
-      "price": 118200,
-      "change": "+0.4%",
-      "change_pct": 0.42,
+      "price": 117700,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "071320.KS": {
       "ticker": "071320.KS",
-      "price": 65400,
-      "change": "+0.6%",
-      "change_pct": 0.62,
+      "price": 65600,
+      "change": "+0.9%",
+      "change_pct": 0.92,
       "up": true
     },
     "089860.KS": {
@@ -1633,9 +1633,9 @@
     },
     "100840.KS": {
       "ticker": "100840.KS",
-      "price": 27750,
-      "change": "+4.9%",
-      "change_pct": 4.91,
+      "price": 26950,
+      "change": "+1.9%",
+      "change_pct": 1.89,
       "up": true
     },
     "181710.KS": {
@@ -1647,86 +1647,86 @@
     },
     "185750.KS": {
       "ticker": "185750.KS",
-      "price": 63900,
-      "change": "-0.5%",
-      "change_pct": -0.47,
-      "up": false
+      "price": 64700,
+      "change": "+0.8%",
+      "change_pct": 0.78,
+      "up": true
     },
     "192080.KS": {
       "ticker": "192080.KS",
-      "price": 63300,
-      "change": "+5.3%",
-      "change_pct": 5.32,
+      "price": 63000,
+      "change": "+4.8%",
+      "change_pct": 4.83,
       "up": true
     },
     "300720.KS": {
       "ticker": "300720.KS",
-      "price": 15650,
-      "change": "-0.1%",
-      "change_pct": -0.06,
+      "price": 15440,
+      "change": "-1.4%",
+      "change_pct": -1.4,
       "up": false
     },
     "415640.KS": {
       "ticker": "415640.KS",
-      "price": 10010,
-      "change": "-1.8%",
-      "change_pct": -1.77,
+      "price": 10060,
+      "change": "-1.3%",
+      "change_pct": -1.28,
       "up": false
     },
     "484870.KS": {
       "ticker": "484870.KS",
-      "price": 14670,
-      "change": "-0.1%",
-      "change_pct": -0.14,
+      "price": 14150,
+      "change": "-3.7%",
+      "change_pct": -3.68,
       "up": false
     },
     "00088K.KS": {
       "ticker": "00088K.KS",
-      "price": 26750,
-      "change": "+0.8%",
-      "change_pct": 0.75,
-      "up": true
+      "price": 26500,
+      "change": "-0.2%",
+      "change_pct": -0.19,
+      "up": false
     },
     "003470.KS": {
       "ticker": "003470.KS",
-      "price": 4125,
-      "change": "+0.1%",
-      "change_pct": 0.12,
-      "up": true
+      "price": 4055,
+      "change": "-1.6%",
+      "change_pct": -1.58,
+      "up": false
     },
     "005690.KS": {
       "ticker": "005690.KS",
-      "price": 9590,
-      "change": "+1.7%",
-      "change_pct": 1.7,
+      "price": 9480,
+      "change": "+0.5%",
+      "change_pct": 0.53,
       "up": true
     },
     "009240.KS": {
       "ticker": "009240.KS",
-      "price": 35100,
-      "change": "+22.9%",
-      "change_pct": 22.94,
+      "price": 34800,
+      "change": "+21.9%",
+      "change_pct": 21.89,
       "up": true
     },
     "009450.KS": {
       "ticker": "009450.KS",
-      "price": 63700,
-      "change": "-0.8%",
-      "change_pct": -0.78,
+      "price": 63200,
+      "change": "-1.6%",
+      "change_pct": -1.56,
       "up": false
     },
     "010780.KS": {
       "ticker": "010780.KS",
-      "price": 12990,
-      "change": "-2.6%",
-      "change_pct": -2.62,
+      "price": 12850,
+      "change": "-3.7%",
+      "change_pct": -3.67,
       "up": false
     },
     "030190.KS": {
       "ticker": "030190.KS",
-      "price": 18030,
-      "change": "-0.1%",
-      "change_pct": -0.06,
+      "price": 17790,
+      "change": "-1.4%",
+      "change_pct": -1.39,
       "up": false
     },
     "057050.KS": {
@@ -1745,303 +1745,303 @@
     },
     "075580.KS": {
       "ticker": "075580.KS",
-      "price": 6970,
-      "change": "+0.7%",
-      "change_pct": 0.72,
+      "price": 7050,
+      "change": "+1.9%",
+      "change_pct": 1.88,
       "up": true
     },
     "137310.KS": {
       "ticker": "137310.KS",
-      "price": 6350,
-      "change": "+1.9%",
-      "change_pct": 1.93,
+      "price": 6340,
+      "change": "+1.8%",
+      "change_pct": 1.77,
       "up": true
     },
     "192400.KS": {
       "ticker": "192400.KS",
-      "price": 26000,
-      "change": "-0.8%",
-      "change_pct": -0.76,
+      "price": 25950,
+      "change": "-1.0%",
+      "change_pct": -0.95,
       "up": false
     },
     "195870.KS": {
       "ticker": "195870.KS",
-      "price": 49150,
-      "change": "+1.5%",
-      "change_pct": 1.55,
-      "up": true
+      "price": 48350,
+      "change": "-0.1%",
+      "change_pct": -0.1,
+      "up": false
     },
     "249420.KS": {
       "ticker": "249420.KS",
-      "price": 13400,
-      "change": "+2.6%",
-      "change_pct": 2.6,
+      "price": 13390,
+      "change": "+2.5%",
+      "change_pct": 2.53,
       "up": true
     },
     "280360.KS": {
       "ticker": "280360.KS",
-      "price": 138200,
-      "change": "-4.2%",
-      "change_pct": -4.16,
+      "price": 138300,
+      "change": "-4.1%",
+      "change_pct": -4.09,
       "up": false
     },
     "281820.KS": {
       "ticker": "281820.KS",
-      "price": 111700,
-      "change": "-2.0%",
-      "change_pct": -2.02,
+      "price": 112100,
+      "change": "-1.7%",
+      "change_pct": -1.67,
       "up": false
     },
     "285130.KS": {
       "ticker": "285130.KS",
-      "price": 45050,
-      "change": "-0.7%",
-      "change_pct": -0.66,
+      "price": 44600,
+      "change": "-1.7%",
+      "change_pct": -1.65,
       "up": false
     },
     "298050.KS": {
       "ticker": "298050.KS",
-      "price": 185000,
-      "change": "-0.9%",
-      "change_pct": -0.91,
+      "price": 182300,
+      "change": "-2.4%",
+      "change_pct": -2.36,
       "up": false
     },
     "365550.KS": {
       "ticker": "365550.KS",
-      "price": 2500,
-      "change": "-2.9%",
-      "change_pct": -2.91,
+      "price": 2450,
+      "change": "-4.9%",
+      "change_pct": -4.85,
       "up": false
     },
     "499790.KS": {
       "ticker": "499790.KS",
-      "price": 28650,
-      "change": "-1.2%",
-      "change_pct": -1.21,
+      "price": 28400,
+      "change": "-2.1%",
+      "change_pct": -2.07,
       "up": false
     },
     "000370.KS": {
       "ticker": "000370.KS",
-      "price": 7420,
-      "change": "+2.1%",
-      "change_pct": 2.06,
+      "price": 7310,
+      "change": "+0.6%",
+      "change_pct": 0.55,
       "up": true
     },
     "001270.KS": {
       "ticker": "001270.KS",
-      "price": 47850,
-      "change": "-0.2%",
-      "change_pct": -0.21,
+      "price": 47800,
+      "change": "-0.3%",
+      "change_pct": -0.31,
       "up": false
     },
     "003030.KS": {
       "ticker": "003030.KS",
-      "price": 117300,
-      "change": "+0.5%",
-      "change_pct": 0.51,
-      "up": true
+      "price": 115000,
+      "change": "-1.5%",
+      "change_pct": -1.46,
+      "up": false
     },
     "003850.KS": {
       "ticker": "003850.KS",
-      "price": 8890,
-      "change": "+0.3%",
-      "change_pct": 0.34,
+      "price": 8900,
+      "change": "+0.5%",
+      "change_pct": 0.45,
       "up": true
     },
     "004490.KS": {
       "ticker": "004490.KS",
-      "price": 48050,
-      "change": "+2.2%",
-      "change_pct": 2.23,
+      "price": 47900,
+      "change": "+1.9%",
+      "change_pct": 1.91,
       "up": true
     },
     "005090.KS": {
       "ticker": "005090.KS",
-      "price": 30800,
-      "change": "-1.0%",
-      "change_pct": -0.96,
+      "price": 30450,
+      "change": "-2.1%",
+      "change_pct": -2.09,
       "up": false
     },
     "006650.KS": {
       "ticker": "006650.KS",
-      "price": 87000,
-      "change": "-2.9%",
-      "change_pct": -2.9,
+      "price": 85900,
+      "change": "-4.1%",
+      "change_pct": -4.13,
       "up": false
     },
     "007700.KS": {
       "ticker": "007700.KS",
-      "price": 17420,
-      "change": "+1.2%",
-      "change_pct": 1.16,
+      "price": 17440,
+      "change": "+1.3%",
+      "change_pct": 1.28,
       "up": true
     },
     "025540.KS": {
       "ticker": "025540.KS",
-      "price": 57500,
-      "change": "-0.5%",
-      "change_pct": -0.52,
+      "price": 56500,
+      "change": "-2.2%",
+      "change_pct": -2.25,
       "up": false
     },
     "033240.KS": {
       "ticker": "033240.KS",
-      "price": 23500,
-      "change": "+9.3%",
-      "change_pct": 9.3,
+      "price": 23400,
+      "change": "+8.8%",
+      "change_pct": 8.84,
       "up": true
     },
     "064960.KS": {
       "ticker": "064960.KS",
-      "price": 25650,
-      "change": "-0.6%",
-      "change_pct": -0.58,
+      "price": 25550,
+      "change": "-1.0%",
+      "change_pct": -0.97,
       "up": false
     },
     "066575.KS": {
       "ticker": "066575.KS",
-      "price": 57800,
-      "change": "-0.5%",
-      "change_pct": -0.52,
+      "price": 57400,
+      "change": "-1.2%",
+      "change_pct": -1.2,
       "up": false
     },
     "079160.KS": {
       "ticker": "079160.KS",
-      "price": 4860,
-      "change": "+2.1%",
-      "change_pct": 2.1,
+      "price": 4900,
+      "change": "+2.9%",
+      "change_pct": 2.94,
       "up": true
     },
     "079900.KS": {
       "ticker": "079900.KS",
-      "price": 38900,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 38800,
+      "change": "-0.3%",
+      "change_pct": -0.26,
+      "up": false
     },
     "108320.KS": {
       "ticker": "108320.KS",
-      "price": 23700,
-      "change": "-0.2%",
-      "change_pct": -0.21,
+      "price": 23400,
+      "change": "-1.5%",
+      "change_pct": -1.47,
       "up": false
     },
     "214320.KS": {
       "ticker": "214320.KS",
-      "price": 16960,
-      "change": "+1.0%",
-      "change_pct": 0.95,
-      "up": true
+      "price": 16660,
+      "change": "-0.8%",
+      "change_pct": -0.83,
+      "up": false
     },
     "248070.KS": {
       "ticker": "248070.KS",
-      "price": 10490,
-      "change": "+1.3%",
-      "change_pct": 1.25,
+      "price": 10570,
+      "change": "+2.0%",
+      "change_pct": 2.03,
       "up": true
     },
     "317450.KS": {
       "ticker": "317450.KS",
-      "price": 42500,
-      "change": "-0.8%",
-      "change_pct": -0.82,
+      "price": 42400,
+      "change": "-1.1%",
+      "change_pct": -1.05,
       "up": false
     },
     "451800.KS": {
       "ticker": "451800.KS",
-      "price": 4370,
-      "change": "-3.1%",
-      "change_pct": -3.1,
+      "price": 4410,
+      "change": "-2.2%",
+      "change_pct": -2.22,
       "up": false
     },
     "456040.KS": {
       "ticker": "456040.KS",
-      "price": 54900,
-      "change": "-0.5%",
-      "change_pct": -0.54,
+      "price": 54500,
+      "change": "-1.3%",
+      "change_pct": -1.27,
       "up": false
     },
     "00104K.KS": {
       "ticker": "00104K.KS",
-      "price": 120700,
-      "change": "-1.8%",
-      "change_pct": -1.79,
+      "price": 120600,
+      "change": "-1.9%",
+      "change_pct": -1.87,
       "up": false
     },
     "001060.KS": {
       "ticker": "001060.KS",
-      "price": 24750,
-      "change": "+1.4%",
-      "change_pct": 1.43,
+      "price": 24800,
+      "change": "+1.6%",
+      "change_pct": 1.64,
       "up": true
     },
     "001500.KS": {
       "ticker": "001500.KS",
-      "price": 7400,
-      "change": "-1.1%",
-      "change_pct": -1.07,
+      "price": 7350,
+      "change": "-1.7%",
+      "change_pct": -1.74,
       "up": false
     },
     "001680.KS": {
       "ticker": "001680.KS",
-      "price": 16110,
-      "change": "+0.7%",
-      "change_pct": 0.69,
-      "up": true
+      "price": 15990,
+      "change": "-0.1%",
+      "change_pct": -0.06,
+      "up": false
     },
     "002020.KS": {
       "ticker": "002020.KS",
-      "price": 19250,
-      "change": "-1.7%",
-      "change_pct": -1.69,
+      "price": 19390,
+      "change": "-1.0%",
+      "change_pct": -0.97,
       "up": false
     },
     "002350.KS": {
       "ticker": "002350.KS",
-      "price": 5230,
-      "change": "-0.6%",
-      "change_pct": -0.57,
+      "price": 5190,
+      "change": "-1.3%",
+      "change_pct": -1.33,
       "up": false
     },
     "003280.KS": {
       "ticker": "003280.KS",
-      "price": 1467,
-      "change": "-0.1%",
-      "change_pct": -0.07,
+      "price": 1465,
+      "change": "-0.2%",
+      "change_pct": -0.2,
       "up": false
     },
     "003545.KS": {
       "ticker": "003545.KS",
-      "price": 19270,
-      "change": "+0.0%",
-      "change_pct": 0,
+      "price": 19380,
+      "change": "+0.6%",
+      "change_pct": 0.57,
       "up": true
     },
     "003620.KS": {
       "ticker": "003620.KS",
-      "price": 2065,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 2045,
+      "change": "-1.0%",
+      "change_pct": -0.97,
+      "up": false
     },
     "005180.KS": {
       "ticker": "005180.KS",
-      "price": 81100,
-      "change": "-0.9%",
-      "change_pct": -0.86,
+      "price": 80600,
+      "change": "-1.5%",
+      "change_pct": -1.47,
       "up": false
     },
     "005880.KS": {
       "ticker": "005880.KS",
-      "price": 1943,
-      "change": "-0.8%",
-      "change_pct": -0.77,
+      "price": 1957,
+      "change": "-0.1%",
+      "change_pct": -0.05,
       "up": false
     },
     "0120G0.KS": {
       "ticker": "0120G0.KS",
-      "price": 48900,
-      "change": "-2.8%",
-      "change_pct": -2.78,
+      "price": 48300,
+      "change": "-4.0%",
+      "change_pct": -3.98,
       "up": false
     },
     "014820.KS": {
@@ -2053,65 +2053,65 @@
     },
     "017940.KS": {
       "ticker": "017940.KS",
-      "price": 74300,
-      "change": "+0.1%",
-      "change_pct": 0.13,
-      "up": true
+      "price": 73100,
+      "change": "-1.5%",
+      "change_pct": -1.48,
+      "up": false
     },
     "069260.KS": {
       "ticker": "069260.KS",
-      "price": 10710,
-      "change": "+2.4%",
-      "change_pct": 2.39,
-      "up": true
+      "price": 10430,
+      "change": "-0.3%",
+      "change_pct": -0.29,
+      "up": false
     },
     "090460.KS": {
       "ticker": "090460.KS",
-      "price": 16350,
-      "change": "-0.8%",
-      "change_pct": -0.85,
+      "price": 16330,
+      "change": "-1.0%",
+      "change_pct": -0.97,
       "up": false
     },
     "093370.KS": {
       "ticker": "093370.KS",
-      "price": 9550,
-      "change": "-0.8%",
-      "change_pct": -0.83,
+      "price": 9510,
+      "change": "-1.2%",
+      "change_pct": -1.25,
       "up": false
     },
     "114090.KS": {
       "ticker": "114090.KS",
-      "price": 6800,
-      "change": "+1.9%",
-      "change_pct": 1.95,
+      "price": 6710,
+      "change": "+0.6%",
+      "change_pct": 0.6,
       "up": true
     },
     "130660.KS": {
       "ticker": "130660.KS",
-      "price": 9770,
-      "change": "+2.8%",
-      "change_pct": 2.84,
+      "price": 9600,
+      "change": "+1.1%",
+      "change_pct": 1.05,
       "up": true
     },
     "293940.KS": {
       "ticker": "293940.KS",
-      "price": 5610,
-      "change": "-1.1%",
-      "change_pct": -1.06,
+      "price": 5540,
+      "change": "-2.3%",
+      "change_pct": -2.29,
       "up": false
     },
     "000400.KS": {
       "ticker": "000400.KS",
-      "price": 2650,
-      "change": "+0.0%",
-      "change_pct": 0,
+      "price": 2670,
+      "change": "+0.8%",
+      "change_pct": 0.75,
       "up": true
     },
     "000640.KS": {
       "ticker": "000640.KS",
-      "price": 107500,
-      "change": "+0.5%",
-      "change_pct": 0.47,
+      "price": 109000,
+      "change": "+1.9%",
+      "change_pct": 1.87,
       "up": true
     },
     "001570.KS": {
@@ -2123,31 +2123,31 @@
     },
     "002840.KS": {
       "ticker": "002840.KS",
-      "price": 140000,
-      "change": "-0.7%",
-      "change_pct": -0.71,
+      "price": 138900,
+      "change": "-1.5%",
+      "change_pct": -1.49,
       "up": false
     },
     "002960.KS": {
       "ticker": "002960.KS",
-      "price": 429500,
-      "change": "+0.4%",
-      "change_pct": 0.35,
+      "price": 428000,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "004690.KS": {
       "ticker": "004690.KS",
-      "price": 148800,
-      "change": "+1.2%",
-      "change_pct": 1.22,
-      "up": true
+      "price": 146900,
+      "change": "-0.1%",
+      "change_pct": -0.07,
+      "up": false
     },
     "005250.KS": {
       "ticker": "005250.KS",
-      "price": 9410,
-      "change": "+0.5%",
-      "change_pct": 0.53,
-      "up": true
+      "price": 9350,
+      "change": "-0.1%",
+      "change_pct": -0.11,
+      "up": false
     },
     "006380.KS": {
       "ticker": "006380.KS",
@@ -2158,51 +2158,51 @@
     },
     "011930.KS": {
       "ticker": "011930.KS",
-      "price": 11330,
-      "change": "-0.8%",
-      "change_pct": -0.79,
+      "price": 11120,
+      "change": "-2.6%",
+      "change_pct": -2.63,
       "up": false
     },
     "039130.KS": {
       "ticker": "039130.KS",
-      "price": 28950,
-      "change": "+0.2%",
-      "change_pct": 0.17,
-      "up": true
+      "price": 28400,
+      "change": "-1.7%",
+      "change_pct": -1.73,
+      "up": false
     },
     "058650.KS": {
       "ticker": "058650.KS",
-      "price": 131200,
-      "change": "-2.0%",
-      "change_pct": -2.02,
+      "price": 130700,
+      "change": "-2.4%",
+      "change_pct": -2.39,
       "up": false
     },
     "093050.KS": {
       "ticker": "093050.KS",
-      "price": 24250,
-      "change": "+0.6%",
-      "change_pct": 0.62,
-      "up": true
+      "price": 23800,
+      "change": "-1.2%",
+      "change_pct": -1.24,
+      "up": false
     },
     "094800.KS": {
       "ticker": "094800.KS",
-      "price": 6910,
-      "change": "-0.7%",
-      "change_pct": -0.72,
+      "price": 6850,
+      "change": "-1.6%",
+      "change_pct": -1.58,
       "up": false
     },
     "105840.KS": {
       "ticker": "105840.KS",
-      "price": 9950,
-      "change": "+9.0%",
-      "change_pct": 8.98,
+      "price": 9740,
+      "change": "+6.7%",
+      "change_pct": 6.68,
       "up": true
     },
     "178920.KS": {
       "ticker": "178920.KS",
-      "price": 14280,
-      "change": "-0.1%",
-      "change_pct": -0.07,
+      "price": 14120,
+      "change": "-1.2%",
+      "change_pct": -1.19,
       "up": false
     },
     "268280.KS": {
@@ -2214,107 +2214,107 @@
     },
     "271940.KS": {
       "ticker": "271940.KS",
-      "price": 10040,
-      "change": "-2.5%",
-      "change_pct": -2.52,
+      "price": 10150,
+      "change": "-1.5%",
+      "change_pct": -1.46,
       "up": false
     },
     "336370.KS": {
       "ticker": "336370.KS",
-      "price": 6590,
-      "change": "-4.1%",
-      "change_pct": -4.08,
+      "price": 6630,
+      "change": "-3.5%",
+      "change_pct": -3.49,
       "up": false
     },
     "381970.KS": {
       "ticker": "381970.KS",
-      "price": 4615,
-      "change": "-1.5%",
-      "change_pct": -1.49,
+      "price": 4585,
+      "change": "-2.1%",
+      "change_pct": -2.13,
       "up": false
     },
     "383800.KS": {
       "ticker": "383800.KS",
-      "price": 7340,
-      "change": "-0.8%",
-      "change_pct": -0.81,
-      "up": false
+      "price": 7410,
+      "change": "+0.1%",
+      "change_pct": 0.14,
+      "up": true
     },
     "000070.KS": {
       "ticker": "000070.KS",
-      "price": 58500,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 58400,
+      "change": "-0.2%",
+      "change_pct": -0.17,
+      "up": false
     },
     "001820.KS": {
       "ticker": "001820.KS",
-      "price": 95700,
-      "change": "+2.5%",
-      "change_pct": 2.46,
+      "price": 95000,
+      "change": "+1.7%",
+      "change_pct": 1.71,
       "up": true
     },
     "002030.KS": {
       "ticker": "002030.KS",
-      "price": 173000,
-      "change": "+0.3%",
-      "change_pct": 0.29,
+      "price": 172900,
+      "change": "+0.2%",
+      "change_pct": 0.23,
       "up": true
     },
     "002240.KS": {
       "ticker": "002240.KS",
-      "price": 15890,
-      "change": "-1.4%",
-      "change_pct": -1.43,
+      "price": 15860,
+      "change": "-1.6%",
+      "change_pct": -1.61,
       "up": false
     },
     "003000.KS": {
       "ticker": "003000.KS",
-      "price": 3970,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 3920,
+      "change": "-1.3%",
+      "change_pct": -1.26,
+      "up": false
     },
     "003300.KS": {
       "ticker": "003300.KS",
-      "price": 16890,
-      "change": "-4.7%",
-      "change_pct": -4.68,
+      "price": 16860,
+      "change": "-4.9%",
+      "change_pct": -4.85,
       "up": false
     },
     "005389.KS": {
       "ticker": "005389.KS",
-      "price": 139800,
-      "change": "+2.3%",
-      "change_pct": 2.34,
+      "price": 138000,
+      "change": "+1.0%",
+      "change_pct": 1.02,
       "up": true
     },
     "005420.KS": {
       "ticker": "005420.KS",
-      "price": 8170,
-      "change": "-0.4%",
-      "change_pct": -0.37,
-      "up": false
+      "price": 8230,
+      "change": "+0.4%",
+      "change_pct": 0.37,
+      "up": true
     },
     "008730.KS": {
       "ticker": "008730.KS",
-      "price": 9250,
-      "change": "-0.8%",
-      "change_pct": -0.75,
+      "price": 9220,
+      "change": "-1.1%",
+      "change_pct": -1.07,
       "up": false
     },
     "009410.KS": {
       "ticker": "009410.KS",
-      "price": 1199,
-      "change": "+0.4%",
-      "change_pct": 0.42,
+      "price": 1212,
+      "change": "+1.5%",
+      "change_pct": 1.51,
       "up": true
     },
     "014830.KS": {
       "ticker": "014830.KS",
-      "price": 52700,
-      "change": "-1.7%",
-      "change_pct": -1.68,
+      "price": 51800,
+      "change": "-3.4%",
+      "change_pct": -3.36,
       "up": false
     },
     "016380.KS": {
@@ -2326,142 +2326,142 @@
     },
     "016610.KS": {
       "ticker": "016610.KS",
-      "price": 8760,
-      "change": "-2.6%",
-      "change_pct": -2.56,
+      "price": 8710,
+      "change": "-3.1%",
+      "change_pct": -3.11,
       "up": false
     },
     "019170.KS": {
       "ticker": "019170.KS",
-      "price": 8230,
-      "change": "+2.5%",
-      "change_pct": 2.49,
+      "price": 8270,
+      "change": "+3.0%",
+      "change_pct": 2.99,
       "up": true
     },
     "020000.KS": {
       "ticker": "020000.KS",
-      "price": 16720,
-      "change": "-1.4%",
-      "change_pct": -1.36,
+      "price": 16940,
+      "change": "-0.1%",
+      "change_pct": -0.06,
       "up": false
     },
     "029530.KS": {
       "ticker": "029530.KS",
-      "price": 45800,
-      "change": "-0.3%",
-      "change_pct": -0.33,
+      "price": 45400,
+      "change": "-1.2%",
+      "change_pct": -1.2,
       "up": false
     },
     "217590.KS": {
       "ticker": "217590.KS",
-      "price": 9460,
-      "change": "+1.9%",
-      "change_pct": 1.94,
+      "price": 9390,
+      "change": "+1.2%",
+      "change_pct": 1.19,
       "up": true
     },
     "284740.KS": {
       "ticker": "284740.KS",
-      "price": 22800,
-      "change": "-0.9%",
-      "change_pct": -0.87,
+      "price": 22750,
+      "change": "-1.1%",
+      "change_pct": -1.09,
       "up": false
     },
     "377740.KS": {
       "ticker": "377740.KS",
-      "price": 4335,
-      "change": "+0.7%",
-      "change_pct": 0.7,
+      "price": 4355,
+      "change": "+1.2%",
+      "change_pct": 1.16,
       "up": true
     },
     "950210.KS": {
       "ticker": "950210.KS",
-      "price": 4015,
-      "change": "+2.2%",
-      "change_pct": 2.16,
+      "price": 3955,
+      "change": "+0.6%",
+      "change_pct": 0.64,
       "up": true
     },
     "001200.KS": {
       "ticker": "001200.KS",
-      "price": 3610,
-      "change": "+0.3%",
-      "change_pct": 0.28,
+      "price": 3635,
+      "change": "+1.0%",
+      "change_pct": 0.97,
       "up": true
     },
     "005810.KS": {
       "ticker": "005810.KS",
-      "price": 34050,
-      "change": "-0.3%",
-      "change_pct": -0.29,
-      "up": false
+      "price": 34150,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
     },
     "005945.KS": {
       "ticker": "005945.KS",
-      "price": 20300,
-      "change": "+1.0%",
-      "change_pct": 1,
+      "price": 20150,
+      "change": "+0.2%",
+      "change_pct": 0.25,
       "up": true
     },
     "006110.KS": {
       "ticker": "006110.KS",
-      "price": 55700,
-      "change": "-4.1%",
-      "change_pct": -4.13,
+      "price": 57600,
+      "change": "-0.9%",
+      "change_pct": -0.86,
       "up": false
     },
     "006220.KS": {
       "ticker": "006220.KS",
-      "price": 8510,
-      "change": "-0.1%",
-      "change_pct": -0.12,
-      "up": false
+      "price": 8540,
+      "change": "+0.2%",
+      "change_pct": 0.23,
+      "up": true
     },
     "006340.KS": {
       "ticker": "006340.KS",
-      "price": 11100,
-      "change": "+0.9%",
-      "change_pct": 0.91,
+      "price": 11030,
+      "change": "+0.3%",
+      "change_pct": 0.27,
       "up": true
     },
     "009155.KS": {
       "ticker": "009155.KS",
-      "price": 349000,
-      "change": "+0.7%",
-      "change_pct": 0.72,
-      "up": true
+      "price": 345000,
+      "change": "-0.4%",
+      "change_pct": -0.43,
+      "up": false
     },
     "009900.KS": {
       "ticker": "009900.KS",
-      "price": 6950,
-      "change": "+0.1%",
-      "change_pct": 0.14,
-      "up": true
+      "price": 6830,
+      "change": "-1.6%",
+      "change_pct": -1.59,
+      "up": false
     },
     "016590.KS": {
       "ticker": "016590.KS",
-      "price": 9490,
-      "change": "-4.9%",
-      "change_pct": -4.91,
+      "price": 9700,
+      "change": "-2.8%",
+      "change_pct": -2.81,
       "up": false
     },
     "034310.KS": {
       "ticker": "034310.KS",
-      "price": 11760,
-      "change": "-2.6%",
-      "change_pct": -2.65,
+      "price": 11790,
+      "change": "-2.4%",
+      "change_pct": -2.4,
       "up": false
     },
     "090435.KS": {
       "ticker": "090435.KS",
-      "price": 38300,
-      "change": "-0.9%",
-      "change_pct": -0.91,
+      "price": 38100,
+      "change": "-1.4%",
+      "change_pct": -1.42,
       "up": false
     },
     "105630.KS": {
       "ticker": "105630.KS",
-      "price": 7630,
-      "change": "-0.4%",
-      "change_pct": -0.39,
+      "price": 7600,
+      "change": "-0.8%",
+      "change_pct": -0.78,
       "up": false
     },
     "138490.KS": {
@@ -2473,107 +2473,107 @@
     },
     "145720.KS": {
       "ticker": "145720.KS",
-      "price": 44800,
-      "change": "-1.8%",
-      "change_pct": -1.75,
+      "price": 44400,
+      "change": "-2.6%",
+      "change_pct": -2.63,
       "up": false
     },
     "145990.KS": {
       "ticker": "145990.KS",
-      "price": 43600,
-      "change": "+0.5%",
-      "change_pct": 0.46,
+      "price": 44000,
+      "change": "+1.4%",
+      "change_pct": 1.38,
       "up": true
     },
     "192650.KS": {
       "ticker": "192650.KS",
-      "price": 6420,
-      "change": "-0.2%",
-      "change_pct": -0.16,
+      "price": 6380,
+      "change": "-0.8%",
+      "change_pct": -0.78,
       "up": false
     },
     "448730.KS": {
       "ticker": "448730.KS",
-      "price": 4600,
-      "change": "+0.0%",
-      "change_pct": 0,
+      "price": 4610,
+      "change": "+0.2%",
+      "change_pct": 0.22,
       "up": true
     },
     "452260.KS": {
       "ticker": "452260.KS",
-      "price": 2050,
-      "change": "-0.2%",
-      "change_pct": -0.24,
+      "price": 2030,
+      "change": "-1.2%",
+      "change_pct": -1.22,
       "up": false
     },
     "453340.KS": {
       "ticker": "453340.KS",
-      "price": 19670,
-      "change": "-1.9%",
-      "change_pct": -1.9,
+      "price": 19220,
+      "change": "-4.1%",
+      "change_pct": -4.14,
       "up": false
     },
     "460860.KS": {
       "ticker": "460860.KS",
-      "price": 9150,
-      "change": "-0.9%",
-      "change_pct": -0.87,
+      "price": 9160,
+      "change": "-0.8%",
+      "change_pct": -0.76,
       "up": false
     },
     "001530.KS": {
       "ticker": "001530.KS",
-      "price": 25300,
-      "change": "-1.4%",
-      "change_pct": -1.36,
+      "price": 24900,
+      "change": "-2.9%",
+      "change_pct": -2.92,
       "up": false
     },
     "004700.KS": {
       "ticker": "004700.KS",
-      "price": 67300,
-      "change": "-2.5%",
-      "change_pct": -2.46,
+      "price": 67800,
+      "change": "-1.7%",
+      "change_pct": -1.74,
       "up": false
     },
     "005610.KS": {
       "ticker": "005610.KS",
-      "price": 39750,
-      "change": "-5.5%",
-      "change_pct": -5.47,
+      "price": 39600,
+      "change": "-5.8%",
+      "change_pct": -5.83,
       "up": false
     },
     "008060.KS": {
       "ticker": "008060.KS",
-      "price": 13020,
-      "change": "-0.8%",
-      "change_pct": -0.84,
+      "price": 13050,
+      "change": "-0.6%",
+      "change_pct": -0.61,
       "up": false
     },
     "009290.KS": {
       "ticker": "009290.KS",
-      "price": 6810,
-      "change": "+0.9%",
-      "change_pct": 0.89,
-      "up": true
+      "price": 6720,
+      "change": "-0.4%",
+      "change_pct": -0.44,
+      "up": false
     },
     "010690.KS": {
       "ticker": "010690.KS",
-      "price": 7010,
-      "change": "-0.4%",
-      "change_pct": -0.43,
-      "up": false
+      "price": 7040,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
     },
     "015360.KS": {
       "ticker": "015360.KS",
-      "price": 13110,
-      "change": "+0.1%",
-      "change_pct": 0.08,
+      "price": 13150,
+      "change": "+0.4%",
+      "change_pct": 0.38,
       "up": true
     },
     "016800.KS": {
       "ticker": "016800.KS",
-      "price": 26550,
-      "change": "-8.4%",
-      "change_pct": -8.45,
+      "price": 25650,
+      "change": "-11.6%",
+      "change_pct": -11.55,
       "up": false
     },
     "017810.KS": {
@@ -2585,58 +2585,58 @@
     },
     "027410.KS": {
       "ticker": "027410.KS",
-      "price": 4330,
-      "change": "-2.3%",
-      "change_pct": -2.26,
+      "price": 4320,
+      "change": "-2.5%",
+      "change_pct": -2.48,
       "up": false
     },
     "029460.KS": {
       "ticker": "029460.KS",
-      "price": 57000,
-      "change": "-2.4%",
-      "change_pct": -2.4,
+      "price": 56700,
+      "change": "-2.9%",
+      "change_pct": -2.91,
       "up": false
     },
     "031430.KS": {
       "ticker": "031430.KS",
-      "price": 9550,
-      "change": "-0.1%",
-      "change_pct": -0.1,
+      "price": 9540,
+      "change": "-0.2%",
+      "change_pct": -0.21,
       "up": false
     },
     "034830.KS": {
       "ticker": "034830.KS",
-      "price": 972,
-      "change": "+0.1%",
-      "change_pct": 0.1,
+      "price": 977,
+      "change": "+0.6%",
+      "change_pct": 0.62,
       "up": true
     },
     "072710.KS": {
       "ticker": "072710.KS",
-      "price": 91100,
-      "change": "+0.2%",
-      "change_pct": 0.22,
+      "price": 91000,
+      "change": "+0.1%",
+      "change_pct": 0.11,
       "up": true
     },
     "089590.KS": {
       "ticker": "089590.KS",
-      "price": 10260,
-      "change": "-1.1%",
-      "change_pct": -1.06,
+      "price": 10280,
+      "change": "-0.9%",
+      "change_pct": -0.87,
       "up": false
     },
     "126720.KS": {
       "ticker": "126720.KS",
-      "price": 19390,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 19370,
+      "change": "-0.1%",
+      "change_pct": -0.1,
+      "up": false
     },
     "161000.KS": {
       "ticker": "161000.KS",
-      "price": 9280,
-      "change": "-1.1%",
-      "change_pct": -1.07,
+      "price": 9220,
+      "change": "-1.7%",
+      "change_pct": -1.71,
       "up": false
     },
     "183190.KS": {
@@ -2648,149 +2648,149 @@
     },
     "306200.KS": {
       "ticker": "306200.KS",
-      "price": 114800,
-      "change": "-0.8%",
-      "change_pct": -0.78,
-      "up": false
+      "price": 115800,
+      "change": "+0.1%",
+      "change_pct": 0.09,
+      "up": true
     },
     "357120.KS": {
       "ticker": "357120.KS",
-      "price": 2980,
-      "change": "-2.5%",
-      "change_pct": -2.45,
+      "price": 3000,
+      "change": "-1.8%",
+      "change_pct": -1.8,
       "up": false
     },
     "000157.KS": {
       "ticker": "000157.KS",
-      "price": 210500,
-      "change": "+19.6%",
-      "change_pct": 19.6,
+      "price": 216500,
+      "change": "+23.0%",
+      "change_pct": 23.01,
       "up": true
     },
     "001390.KS": {
       "ticker": "001390.KS",
-      "price": 3410,
-      "change": "-0.6%",
-      "change_pct": -0.58,
+      "price": 3390,
+      "change": "-1.2%",
+      "change_pct": -1.17,
       "up": false
     },
     "001940.KS": {
       "ticker": "001940.KS",
-      "price": 27050,
-      "change": "-6.1%",
-      "change_pct": -6.08,
+      "price": 26950,
+      "change": "-6.4%",
+      "change_pct": -6.42,
       "up": false
     },
     "002310.KS": {
       "ticker": "002310.KS",
-      "price": 6290,
-      "change": "+0.3%",
-      "change_pct": 0.32,
+      "price": 6280,
+      "change": "+0.2%",
+      "change_pct": 0.16,
       "up": true
     },
     "002810.KS": {
       "ticker": "002810.KS",
-      "price": 22200,
-      "change": "+5.2%",
-      "change_pct": 5.21,
+      "price": 22350,
+      "change": "+5.9%",
+      "change_pct": 5.92,
       "up": true
     },
     "005720.KS": {
       "ticker": "005720.KS",
-      "price": 6480,
-      "change": "-3.1%",
-      "change_pct": -3.14,
+      "price": 6410,
+      "change": "-4.2%",
+      "change_pct": -4.19,
       "up": false
     },
     "012030.KS": {
       "ticker": "012030.KS",
-      "price": 2055,
-      "change": "-4.0%",
-      "change_pct": -3.97,
+      "price": 2060,
+      "change": "-3.7%",
+      "change_pct": -3.74,
       "up": false
     },
     "015860.KS": {
       "ticker": "015860.KS",
-      "price": 7270,
-      "change": "-1.8%",
-      "change_pct": -1.76,
+      "price": 7240,
+      "change": "-2.2%",
+      "change_pct": -2.16,
       "up": false
     },
     "018250.KS": {
       "ticker": "018250.KS",
-      "price": 10320,
-      "change": "-0.8%",
-      "change_pct": -0.77,
+      "price": 10300,
+      "change": "-1.0%",
+      "change_pct": -0.96,
       "up": false
     },
     "025860.KS": {
       "ticker": "025860.KS",
-      "price": 5690,
-      "change": "-0.2%",
-      "change_pct": -0.18,
+      "price": 5670,
+      "change": "-0.5%",
+      "change_pct": -0.53,
       "up": false
     },
     "026890.KS": {
       "ticker": "026890.KS",
-      "price": 7170,
-      "change": "-1.8%",
-      "change_pct": -1.78,
+      "price": 7100,
+      "change": "-2.7%",
+      "change_pct": -2.74,
       "up": false
     },
     "037270.KS": {
       "ticker": "037270.KS",
-      "price": 3120,
-      "change": "+0.6%",
-      "change_pct": 0.65,
+      "price": 3105,
+      "change": "+0.2%",
+      "change_pct": 0.16,
       "up": true
     },
     "060980.KS": {
       "ticker": "060980.KS",
-      "price": 34150,
-      "change": "-4.7%",
-      "change_pct": -4.74,
+      "price": 33500,
+      "change": "-6.6%",
+      "change_pct": -6.56,
       "up": false
     },
     "084010.KS": {
       "ticker": "084010.KS",
-      "price": 8220,
-      "change": "-0.5%",
-      "change_pct": -0.48,
+      "price": 8250,
+      "change": "-0.1%",
+      "change_pct": -0.12,
       "up": false
     },
     "091810.KS": {
       "ticker": "091810.KS",
-      "price": 2885,
-      "change": "-3.2%",
-      "change_pct": -3.19,
+      "price": 2855,
+      "change": "-4.2%",
+      "change_pct": -4.19,
       "up": false
     },
     "097520.KS": {
       "ticker": "097520.KS",
-      "price": 17240,
-      "change": "-2.1%",
-      "change_pct": -2.1,
+      "price": 16860,
+      "change": "-4.3%",
+      "change_pct": -4.26,
       "up": false
     },
     "170900.KS": {
       "ticker": "170900.KS",
-      "price": 36400,
-      "change": "+2.7%",
-      "change_pct": 2.68,
+      "price": 35450,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "200880.KS": {
       "ticker": "200880.KS",
-      "price": 10190,
-      "change": "-2.8%",
-      "change_pct": -2.77,
+      "price": 10100,
+      "change": "-3.6%",
+      "change_pct": -3.63,
       "up": false
     },
     "344820.KS": {
       "ticker": "344820.KS",
-      "price": 20700,
-      "change": "-3.7%",
-      "change_pct": -3.72,
+      "price": 20000,
+      "change": "-7.0%",
+      "change_pct": -6.98,
       "up": false
     },
     "417310.KS": {
@@ -2802,66 +2802,66 @@
     },
     "000650.KS": {
       "ticker": "000650.KS",
-      "price": 229000,
-      "change": "+0.2%",
-      "change_pct": 0.22,
+      "price": 228500,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "001230.KS": {
       "ticker": "001230.KS",
-      "price": 1850,
-      "change": "-0.9%",
-      "change_pct": -0.86,
-      "up": false
-    },
-    "002710.KS": {
-      "ticker": "002710.KS",
-      "price": 10760,
-      "change": "-0.2%",
-      "change_pct": -0.19,
-      "up": false
-    },
-    "006405.KS": {
-      "ticker": "006405.KS",
-      "price": 197400,
+      "price": 1867,
       "change": "+0.1%",
       "change_pct": 0.05,
       "up": true
     },
+    "002710.KS": {
+      "ticker": "002710.KS",
+      "price": 10880,
+      "change": "+0.9%",
+      "change_pct": 0.93,
+      "up": true
+    },
+    "006405.KS": {
+      "ticker": "006405.KS",
+      "price": 194400,
+      "change": "-1.5%",
+      "change_pct": -1.47,
+      "up": false
+    },
     "007690.KS": {
       "ticker": "007690.KS",
-      "price": 30350,
-      "change": "-0.2%",
-      "change_pct": -0.16,
+      "price": 30200,
+      "change": "-0.7%",
+      "change_pct": -0.66,
       "up": false
     },
     "010820.KS": {
       "ticker": "010820.KS",
-      "price": 4320,
-      "change": "-0.1%",
-      "change_pct": -0.12,
+      "price": 4285,
+      "change": "-0.9%",
+      "change_pct": -0.92,
       "up": false
     },
     "011760.KS": {
       "ticker": "011760.KS",
-      "price": 22550,
-      "change": "+1.8%",
-      "change_pct": 1.81,
+      "price": 22500,
+      "change": "+1.6%",
+      "change_pct": 1.58,
       "up": true
     },
     "017390.KS": {
       "ticker": "017390.KS",
-      "price": 58800,
-      "change": "-1.7%",
-      "change_pct": -1.67,
+      "price": 58500,
+      "change": "-2.2%",
+      "change_pct": -2.17,
       "up": false
     },
     "017860.KS": {
       "ticker": "017860.KS",
-      "price": 8250,
-      "change": "+0.2%",
-      "change_pct": 0.24,
-      "up": true
+      "price": 8220,
+      "change": "-0.1%",
+      "change_pct": -0.12,
+      "up": false
     },
     "084690.KS": {
       "ticker": "084690.KS",
@@ -2872,107 +2872,107 @@
     },
     "092200.KS": {
       "ticker": "092200.KS",
-      "price": 5830,
-      "change": "-2.3%",
-      "change_pct": -2.35,
+      "price": 5800,
+      "change": "-2.8%",
+      "change_pct": -2.85,
       "up": false
     },
     "092230.KS": {
       "ticker": "092230.KS",
-      "price": 90100,
-      "change": "-3.1%",
-      "change_pct": -3.12,
+      "price": 89500,
+      "change": "-3.8%",
+      "change_pct": -3.76,
       "up": false
     },
     "104700.KS": {
       "ticker": "104700.KS",
-      "price": 11060,
-      "change": "-3.4%",
-      "change_pct": -3.41,
+      "price": 11000,
+      "change": "-3.9%",
+      "change_pct": -3.93,
       "up": false
     },
     "123890.KS": {
       "ticker": "123890.KS",
-      "price": 2090,
-      "change": "-0.5%",
-      "change_pct": -0.48,
+      "price": 2080,
+      "change": "-1.0%",
+      "change_pct": -0.95,
       "up": false
     },
     "126560.KS": {
       "ticker": "126560.KS",
-      "price": 3270,
-      "change": "-0.9%",
-      "change_pct": -0.91,
+      "price": 3260,
+      "change": "-1.2%",
+      "change_pct": -1.21,
       "up": false
     },
     "128820.KS": {
       "ticker": "128820.KS",
-      "price": 4165,
-      "change": "-1.2%",
-      "change_pct": -1.19,
+      "price": 4120,
+      "change": "-2.3%",
+      "change_pct": -2.25,
       "up": false
     },
     "194370.KS": {
       "ticker": "194370.KS",
-      "price": 11360,
-      "change": "-0.3%",
-      "change_pct": -0.26,
-      "up": false
+      "price": 11540,
+      "change": "+1.3%",
+      "change_pct": 1.32,
+      "up": true
     },
     "272450.KS": {
       "ticker": "272450.KS",
-      "price": 8080,
-      "change": "-2.5%",
-      "change_pct": -2.53,
+      "price": 8130,
+      "change": "-1.9%",
+      "change_pct": -1.93,
       "up": false
     },
     "286940.KS": {
       "ticker": "286940.KS",
-      "price": 19430,
-      "change": "-2.6%",
-      "change_pct": -2.61,
+      "price": 19590,
+      "change": "-1.8%",
+      "change_pct": -1.8,
       "up": false
     },
     "403550.KS": {
       "ticker": "403550.KS",
-      "price": 9490,
-      "change": "-3.5%",
-      "change_pct": -3.46,
+      "price": 9460,
+      "change": "-3.8%",
+      "change_pct": -3.76,
       "up": false
     },
     "000320.KS": {
       "ticker": "000320.KS",
-      "price": 15210,
-      "change": "+0.1%",
-      "change_pct": 0.07,
-      "up": true
+      "price": 15190,
+      "change": "-0.1%",
+      "change_pct": -0.07,
+      "up": false
     },
     "000540.KS": {
       "ticker": "000540.KS",
-      "price": 3035,
-      "change": "-3.2%",
-      "change_pct": -3.19,
+      "price": 3045,
+      "change": "-2.9%",
+      "change_pct": -2.87,
       "up": false
     },
     "001460.KS": {
       "ticker": "001460.KS",
-      "price": 37125,
-      "change": "-2.2%",
-      "change_pct": -2.17,
+      "price": 36850,
+      "change": "-2.9%",
+      "change_pct": -2.9,
       "up": false
     },
     "001750.KS": {
       "ticker": "001750.KS",
-      "price": 19400,
-      "change": "-0.4%",
-      "change_pct": -0.36,
+      "price": 19460,
+      "change": "-0.1%",
+      "change_pct": -0.05,
       "up": false
     },
     "003120.KS": {
       "ticker": "003120.KS",
-      "price": 21450,
-      "change": "-1.8%",
-      "change_pct": -1.83,
+      "price": 21400,
+      "change": "-2.1%",
+      "change_pct": -2.06,
       "up": false
     },
     "003520.KS": {
@@ -2984,65 +2984,65 @@
     },
     "003920.KS": {
       "ticker": "003920.KS",
-      "price": 42850,
-      "change": "-2.5%",
-      "change_pct": -2.5,
+      "price": 42400,
+      "change": "-3.5%",
+      "change_pct": -3.53,
       "up": false
     },
     "003960.KS": {
       "ticker": "003960.KS",
-      "price": 23400,
-      "change": "-2.5%",
-      "change_pct": -2.5,
+      "price": 23350,
+      "change": "-2.7%",
+      "change_pct": -2.71,
       "up": false
     },
     "005680.KS": {
       "ticker": "005680.KS",
-      "price": 12830,
-      "change": "-0.7%",
-      "change_pct": -0.7,
+      "price": 12850,
+      "change": "-0.5%",
+      "change_pct": -0.54,
       "up": false
     },
     "006805.KS": {
       "ticker": "006805.KS",
-      "price": 8930,
-      "change": "-0.7%",
-      "change_pct": -0.67,
+      "price": 8890,
+      "change": "-1.1%",
+      "change_pct": -1.11,
       "up": false
     },
     "009160.KS": {
       "ticker": "009160.KS",
-      "price": 5730,
-      "change": "-1.0%",
-      "change_pct": -1.04,
+      "price": 5770,
+      "change": "-0.3%",
+      "change_pct": -0.35,
       "up": false
     },
     "011500.KS": {
       "ticker": "011500.KS",
-      "price": 13340,
-      "change": "-0.9%",
-      "change_pct": -0.89,
+      "price": 13270,
+      "change": "-1.4%",
+      "change_pct": -1.41,
       "up": false
     },
     "024720.KS": {
       "ticker": "024720.KS",
-      "price": 10370,
-      "change": "-0.4%",
-      "change_pct": -0.38,
+      "price": 10330,
+      "change": "-0.8%",
+      "change_pct": -0.77,
       "up": false
     },
     "033270.KS": {
       "ticker": "033270.KS",
-      "price": 17230,
-      "change": "+0.8%",
-      "change_pct": 0.76,
+      "price": 17280,
+      "change": "+1.1%",
+      "change_pct": 1.05,
       "up": true
     },
     "034120.KS": {
       "ticker": "034120.KS",
-      "price": 13490,
-      "change": "-0.1%",
-      "change_pct": -0.07,
+      "price": 13450,
+      "change": "-0.4%",
+      "change_pct": -0.37,
       "up": false
     },
     "037710.KS": {
@@ -3054,30 +3054,30 @@
     },
     "078520.KS": {
       "ticker": "078520.KS",
-      "price": 8410,
-      "change": "+0.1%",
-      "change_pct": 0.12,
-      "up": true
+      "price": 8340,
+      "change": "-0.7%",
+      "change_pct": -0.71,
+      "up": false
     },
     "092790.KS": {
       "ticker": "092790.KS",
-      "price": 9130,
-      "change": "+4.0%",
-      "change_pct": 3.99,
+      "price": 9160,
+      "change": "+4.3%",
+      "change_pct": 4.33,
       "up": true
     },
     "096760.KS": {
       "ticker": "096760.KS",
-      "price": 3860,
-      "change": "-0.8%",
-      "change_pct": -0.77,
+      "price": 3850,
+      "change": "-1.0%",
+      "change_pct": -1.03,
       "up": false
     },
     "475560.KS": {
       "ticker": "475560.KS",
-      "price": 13480,
-      "change": "+1.0%",
-      "change_pct": 1.05,
+      "price": 13580,
+      "change": "+1.8%",
+      "change_pct": 1.8,
       "up": true
     },
     "000490.KS": {
@@ -3089,9 +3089,9 @@
     },
     "001340.KS": {
       "ticker": "001340.KS",
-      "price": 4680,
-      "change": "-0.4%",
-      "change_pct": -0.43,
+      "price": 4675,
+      "change": "-0.5%",
+      "change_pct": -0.53,
       "up": false
     },
     "002320.KS": {
@@ -3103,16 +3103,16 @@
     },
     "002900.KS": {
       "ticker": "002900.KS",
-      "price": 6640,
-      "change": "-0.9%",
-      "change_pct": -0.9,
-      "up": false
+      "price": 6790,
+      "change": "+1.3%",
+      "change_pct": 1.34,
+      "up": true
     },
     "003070.KS": {
       "ticker": "003070.KS",
-      "price": 7990,
-      "change": "+0.3%",
-      "change_pct": 0.25,
+      "price": 8040,
+      "change": "+0.9%",
+      "change_pct": 0.88,
       "up": true
     },
     "003200.KS": {
@@ -3124,9 +3124,9 @@
     },
     "004310.KS": {
       "ticker": "004310.KS",
-      "price": 7520,
-      "change": "-1.8%",
-      "change_pct": -1.83,
+      "price": 7500,
+      "change": "-2.1%",
+      "change_pct": -2.09,
       "up": false
     },
     "004360.KS": {
@@ -3138,51 +3138,51 @@
     },
     "005010.KS": {
       "ticker": "005010.KS",
-      "price": 2990,
-      "change": "+1.9%",
-      "change_pct": 1.87,
+      "price": 3000,
+      "change": "+2.2%",
+      "change_pct": 2.21,
       "up": true
     },
     "007160.KS": {
       "ticker": "007160.KS",
-      "price": 39600,
-      "change": "-1.2%",
-      "change_pct": -1.25,
+      "price": 39500,
+      "change": "-1.5%",
+      "change_pct": -1.5,
       "up": false
     },
     "009680.KS": {
       "ticker": "009680.KS",
-      "price": 10550,
-      "change": "-0.3%",
-      "change_pct": -0.28,
+      "price": 10490,
+      "change": "-0.9%",
+      "change_pct": -0.85,
       "up": false
     },
     "035510.KS": {
       "ticker": "035510.KS",
-      "price": 16530,
-      "change": "+0.9%",
-      "change_pct": 0.92,
-      "up": true
+      "price": 16370,
+      "change": "-0.1%",
+      "change_pct": -0.06,
+      "up": false
     },
     "053690.KS": {
       "ticker": "053690.KS",
-      "price": 17760,
-      "change": "+3.7%",
-      "change_pct": 3.68,
+      "price": 17650,
+      "change": "+3.0%",
+      "change_pct": 3.04,
       "up": true
     },
     "088260.KS": {
       "ticker": "088260.KS",
-      "price": 2575,
-      "change": "-1.3%",
-      "change_pct": -1.34,
+      "price": 2580,
+      "change": "-1.1%",
+      "change_pct": -1.15,
       "up": false
     },
     "092220.KS": {
       "ticker": "092220.KS",
-      "price": 2430,
-      "change": "+2.7%",
-      "change_pct": 2.75,
+      "price": 2445,
+      "change": "+3.4%",
+      "change_pct": 3.38,
       "up": true
     },
     "117580.KS": {
@@ -3194,16 +3194,16 @@
     },
     "241590.KS": {
       "ticker": "241590.KS",
-      "price": 1628,
-      "change": "-1.7%",
-      "change_pct": -1.69,
+      "price": 1608,
+      "change": "-2.9%",
+      "change_pct": -2.9,
       "up": false
     },
     "334890.KS": {
       "ticker": "334890.KS",
-      "price": 2745,
-      "change": "+0.2%",
-      "change_pct": 0.18,
+      "price": 2755,
+      "change": "+0.5%",
+      "change_pct": 0.55,
       "up": true
     },
     "348950.KS": {
@@ -3229,16 +3229,16 @@
     },
     "000390.KS": {
       "ticker": "000390.KS",
-      "price": 5950,
-      "change": "+0.2%",
-      "change_pct": 0.17,
-      "up": true
+      "price": 5920,
+      "change": "-0.3%",
+      "change_pct": -0.34,
+      "up": false
     },
     "001130.KS": {
       "ticker": "001130.KS",
-      "price": 10220,
-      "change": "-1.2%",
-      "change_pct": -1.16,
+      "price": 10170,
+      "change": "-1.6%",
+      "change_pct": -1.64,
       "up": false
     },
     "001790.KS": {
@@ -3250,51 +3250,51 @@
     },
     "0030R0.KS": {
       "ticker": "0030R0.KS",
-      "price": 2925,
-      "change": "+0.9%",
-      "change_pct": 0.86,
+      "price": 2945,
+      "change": "+1.6%",
+      "change_pct": 1.55,
       "up": true
     },
     "003547.KS": {
       "ticker": "003547.KS",
-      "price": 18450,
-      "change": "-0.1%",
-      "change_pct": -0.11,
-      "up": false
+      "price": 18480,
+      "change": "+0.1%",
+      "change_pct": 0.05,
+      "up": true
     },
     "004560.KS": {
       "ticker": "004560.KS",
-      "price": 10840,
-      "change": "-1.5%",
-      "change_pct": -1.45,
+      "price": 10720,
+      "change": "-2.5%",
+      "change_pct": -2.55,
       "up": false
     },
     "009470.KS": {
       "ticker": "009470.KS",
-      "price": 28150,
-      "change": "-0.4%",
-      "change_pct": -0.35,
+      "price": 28200,
+      "change": "-0.2%",
+      "change_pct": -0.18,
       "up": false
     },
     "013580.KS": {
       "ticker": "013580.KS",
-      "price": 26600,
-      "change": "+0.9%",
-      "change_pct": 0.95,
-      "up": true
+      "price": 26300,
+      "change": "-0.2%",
+      "change_pct": -0.19,
+      "up": false
     },
     "02826K.KS": {
       "ticker": "02826K.KS",
-      "price": 193400,
-      "change": "+1.2%",
-      "change_pct": 1.2,
+      "price": 193500,
+      "change": "+1.3%",
+      "change_pct": 1.26,
       "up": true
     },
     "030210.KS": {
       "ticker": "030210.KS",
-      "price": 4150,
-      "change": "+1.0%",
-      "change_pct": 0.97,
+      "price": 4135,
+      "change": "+0.6%",
+      "change_pct": 0.61,
       "up": true
     },
     "033920.KS": {
@@ -3306,170 +3306,170 @@
     },
     "035150.KS": {
       "ticker": "035150.KS",
-      "price": 8630,
-      "change": "-4.1%",
-      "change_pct": -4.11,
+      "price": 8520,
+      "change": "-5.3%",
+      "change_pct": -5.33,
       "up": false
     },
     "058430.KS": {
       "ticker": "058430.KS",
-      "price": 3880,
-      "change": "+0.4%",
-      "change_pct": 0.39,
+      "price": 3970,
+      "change": "+2.7%",
+      "change_pct": 2.72,
       "up": true
     },
     "108670.KS": {
       "ticker": "108670.KS",
-      "price": 23450,
-      "change": "-1.9%",
-      "change_pct": -1.88,
+      "price": 23200,
+      "change": "-2.9%",
+      "change_pct": -2.93,
       "up": false
     },
     "136490.KS": {
       "ticker": "136490.KS",
-      "price": 7900,
-      "change": "+0.1%",
-      "change_pct": 0.13,
-      "up": true
-    },
-    "244920.KS": {
-      "ticker": "244920.KS",
-      "price": 14200,
-      "change": "+1.3%",
-      "change_pct": 1.28,
-      "up": true
-    },
-    "377190.KS": {
-      "ticker": "377190.KS",
-      "price": 1735,
-      "change": "+1.8%",
-      "change_pct": 1.82,
-      "up": true
-    },
-    "404990.KS": {
-      "ticker": "404990.KS",
-      "price": 3795,
-      "change": "+2.4%",
-      "change_pct": 2.43,
-      "up": true
-    },
-    "432320.KS": {
-      "ticker": "432320.KS",
-      "price": 1242,
-      "change": "+0.1%",
-      "change_pct": 0.08,
-      "up": true
-    },
-    "000430.KS": {
-      "ticker": "000430.KS",
-      "price": 4240,
-      "change": "+0.7%",
-      "change_pct": 0.71,
-      "up": true
-    },
-    "000680.KS": {
-      "ticker": "000680.KS",
-      "price": 2320,
-      "change": "-1.9%",
-      "change_pct": -1.9,
-      "up": false
-    },
-    "001630.KS": {
-      "ticker": "001630.KS",
-      "price": 36150,
-      "change": "-1.2%",
-      "change_pct": -1.23,
-      "up": false
-    },
-    "003220.KS": {
-      "ticker": "003220.KS",
-      "price": 7770,
-      "change": "+0.1%",
-      "change_pct": 0.13,
-      "up": true
-    },
-    "003720.KS": {
-      "ticker": "003720.KS",
-      "price": 3560,
-      "change": "+0.8%",
-      "change_pct": 0.85,
-      "up": true
-    },
-    "004980.KS": {
-      "ticker": "004980.KS",
-      "price": 6930,
-      "change": "-0.6%",
-      "change_pct": -0.57,
-      "up": false
-    },
-    "005500.KS": {
-      "ticker": "005500.KS",
-      "price": 20750,
-      "change": "+0.5%",
-      "change_pct": 0.48,
-      "up": true
-    },
-    "005960.KS": {
-      "ticker": "005960.KS",
-      "price": 6280,
+      "price": 7890,
       "change": "+0.0%",
       "change_pct": 0,
       "up": true
     },
+    "244920.KS": {
+      "ticker": "244920.KS",
+      "price": 14080,
+      "change": "+0.4%",
+      "change_pct": 0.43,
+      "up": true
+    },
+    "377190.KS": {
+      "ticker": "377190.KS",
+      "price": 1738,
+      "change": "+2.0%",
+      "change_pct": 2,
+      "up": true
+    },
+    "404990.KS": {
+      "ticker": "404990.KS",
+      "price": 3805,
+      "change": "+2.7%",
+      "change_pct": 2.7,
+      "up": true
+    },
+    "432320.KS": {
+      "ticker": "432320.KS",
+      "price": 1262,
+      "change": "+1.7%",
+      "change_pct": 1.69,
+      "up": true
+    },
+    "000430.KS": {
+      "ticker": "000430.KS",
+      "price": 4285,
+      "change": "+1.8%",
+      "change_pct": 1.78,
+      "up": true
+    },
+    "000680.KS": {
+      "ticker": "000680.KS",
+      "price": 2300,
+      "change": "-2.7%",
+      "change_pct": -2.75,
+      "up": false
+    },
+    "001630.KS": {
+      "ticker": "001630.KS",
+      "price": 36100,
+      "change": "-1.4%",
+      "change_pct": -1.37,
+      "up": false
+    },
+    "003220.KS": {
+      "ticker": "003220.KS",
+      "price": 7760,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
+    },
+    "003720.KS": {
+      "ticker": "003720.KS",
+      "price": 3540,
+      "change": "+0.3%",
+      "change_pct": 0.28,
+      "up": true
+    },
+    "004980.KS": {
+      "ticker": "004980.KS",
+      "price": 6910,
+      "change": "-0.9%",
+      "change_pct": -0.86,
+      "up": false
+    },
+    "005500.KS": {
+      "ticker": "005500.KS",
+      "price": 20950,
+      "change": "+1.5%",
+      "change_pct": 1.45,
+      "up": true
+    },
+    "005960.KS": {
+      "ticker": "005960.KS",
+      "price": 6200,
+      "change": "-1.3%",
+      "change_pct": -1.27,
+      "up": false
+    },
     "007570.KS": {
       "ticker": "007570.KS",
-      "price": 6280,
-      "change": "-2.3%",
-      "change_pct": -2.33,
+      "price": 6250,
+      "change": "-2.8%",
+      "change_pct": -2.8,
       "up": false
     },
     "007860.KS": {
       "ticker": "007860.KS",
-      "price": 6860,
-      "change": "-1.4%",
-      "change_pct": -1.44,
+      "price": 6850,
+      "change": "-1.6%",
+      "change_pct": -1.58,
       "up": false
     },
     "008490.KS": {
       "ticker": "008490.KS",
-      "price": 15670,
-      "change": "-1.7%",
-      "change_pct": -1.69,
+      "price": 15770,
+      "change": "-1.1%",
+      "change_pct": -1.07,
       "up": false
     },
     "011690.KS": {
       "ticker": "011690.KS",
-      "price": 2580,
-      "change": "+0.8%",
-      "change_pct": 0.78,
-      "up": true
+      "price": 2525,
+      "change": "-1.4%",
+      "change_pct": -1.37,
+      "up": false
     },
     "013890.KS": {
       "ticker": "013890.KS",
-      "price": 6160,
-      "change": "-0.6%",
-      "change_pct": -0.65,
-      "up": false
+      "price": 6200,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
     },
     "016880.KS": {
       "ticker": "016880.KS",
-      "price": 1587,
-      "change": "-5.3%",
-      "change_pct": -5.31,
+      "price": 1584,
+      "change": "-5.5%",
+      "change_pct": -5.49,
       "up": false
     },
     "028100.KS": {
       "ticker": "028100.KS",
-      "price": 19480,
-      "change": "+0.2%",
-      "change_pct": 0.15,
-      "up": true
+      "price": 19420,
+      "change": "-0.2%",
+      "change_pct": -0.15,
+      "up": false
     },
     "044450.KS": {
       "ticker": "044450.KS",
-      "price": 10460,
-      "change": "-0.9%",
-      "change_pct": -0.85,
+      "price": 10370,
+      "change": "-1.7%",
+      "change_pct": -1.71,
       "up": false
     },
     "053210.KS": {
@@ -3481,37 +3481,37 @@
     },
     "122900.KS": {
       "ticker": "122900.KS",
-      "price": 8360,
-      "change": "+0.4%",
-      "change_pct": 0.36,
-      "up": true
-    },
-    "134380.KS": {
-      "ticker": "134380.KS",
-      "price": 12500,
+      "price": 8370,
       "change": "+0.5%",
       "change_pct": 0.48,
       "up": true
     },
+    "134380.KS": {
+      "ticker": "134380.KS",
+      "price": 12510,
+      "change": "+0.6%",
+      "change_pct": 0.56,
+      "up": true
+    },
     "210980.KS": {
       "ticker": "210980.KS",
-      "price": 1921,
-      "change": "+1.6%",
-      "change_pct": 1.59,
+      "price": 1915,
+      "change": "+1.3%",
+      "change_pct": 1.27,
       "up": true
     },
     "000140.KS": {
       "ticker": "000140.KS",
-      "price": 7580,
-      "change": "-1.6%",
-      "change_pct": -1.56,
+      "price": 7570,
+      "change": "-1.7%",
+      "change_pct": -1.69,
       "up": false
     },
     "000480.KS": {
       "ticker": "000480.KS",
-      "price": 4095,
-      "change": "-2.0%",
-      "change_pct": -2.03,
+      "price": 4085,
+      "change": "-2.3%",
+      "change_pct": -2.27,
       "up": false
     },
     "000520.KS": {
@@ -3523,30 +3523,30 @@
     },
     "001250.KS": {
       "ticker": "001250.KS",
-      "price": 2730,
-      "change": "-0.2%",
-      "change_pct": -0.18,
+      "price": 2670,
+      "change": "-2.4%",
+      "change_pct": -2.38,
       "up": false
     },
     "002150.KS": {
       "ticker": "002150.KS",
-      "price": 5050,
-      "change": "-0.2%",
-      "change_pct": -0.2,
+      "price": 5000,
+      "change": "-1.2%",
+      "change_pct": -1.19,
       "up": false
     },
     "003460.KS": {
       "ticker": "003460.KS",
-      "price": 2975,
-      "change": "+0.3%",
-      "change_pct": 0.34,
+      "price": 2985,
+      "change": "+0.7%",
+      "change_pct": 0.67,
       "up": true
     },
     "003555.KS": {
       "ticker": "003555.KS",
-      "price": 61900,
-      "change": "+0.8%",
-      "change_pct": 0.81,
+      "price": 62000,
+      "change": "+1.0%",
+      "change_pct": 0.98,
       "up": true
     },
     "003610.KS": {
@@ -3558,30 +3558,30 @@
     },
     "004090.KS": {
       "ticker": "004090.KS",
-      "price": 9240,
-      "change": "+0.1%",
-      "change_pct": 0.11,
+      "price": 9290,
+      "change": "+0.7%",
+      "change_pct": 0.65,
       "up": true
     },
     "010580.KS": {
       "ticker": "010580.KS",
-      "price": 2540,
-      "change": "-1.7%",
-      "change_pct": -1.74,
+      "price": 2535,
+      "change": "-1.9%",
+      "change_pct": -1.93,
       "up": false
     },
     "010955.KS": {
       "ticker": "010955.KS",
-      "price": 60600,
-      "change": "+1.2%",
-      "change_pct": 1.17,
-      "up": true
+      "price": 59700,
+      "change": "-0.3%",
+      "change_pct": -0.33,
+      "up": false
     },
     "025000.KS": {
       "ticker": "025000.KS",
-      "price": 54100,
-      "change": "-0.6%",
-      "change_pct": -0.55,
+      "price": 54000,
+      "change": "-0.7%",
+      "change_pct": -0.74,
       "up": false
     },
     "033530.KS": {
@@ -3593,79 +3593,79 @@
     },
     "039570.KS": {
       "ticker": "039570.KS",
-      "price": 7270,
-      "change": "-2.2%",
-      "change_pct": -2.15,
+      "price": 7210,
+      "change": "-3.0%",
+      "change_pct": -2.96,
       "up": false
     },
     "051905.KS": {
       "ticker": "051905.KS",
-      "price": 93200,
-      "change": "-0.9%",
-      "change_pct": -0.85,
+      "price": 90600,
+      "change": "-3.6%",
+      "change_pct": -3.62,
       "up": false
     },
     "084680.KS": {
       "ticker": "084680.KS",
-      "price": 2227,
-      "change": "-0.1%",
-      "change_pct": -0.13,
+      "price": 2200,
+      "change": "-1.3%",
+      "change_pct": -1.35,
       "up": false
     },
     "095570.KS": {
       "ticker": "095570.KS",
-      "price": 4265,
-      "change": "+0.4%",
-      "change_pct": 0.35,
+      "price": 4250,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "226320.KS": {
       "ticker": "226320.KS",
-      "price": 11730,
-      "change": "+0.1%",
-      "change_pct": 0.09,
-      "up": true
+      "price": 11570,
+      "change": "-1.3%",
+      "change_pct": -1.28,
+      "up": false
     },
     "298690.KS": {
       "ticker": "298690.KS",
-      "price": 2095,
-      "change": "-4.8%",
-      "change_pct": -4.77,
+      "price": 2100,
+      "change": "-4.5%",
+      "change_pct": -4.55,
       "up": false
     },
     "487570.KS": {
       "ticker": "487570.KS",
-      "price": 51000,
-      "change": "-0.6%",
-      "change_pct": -0.58,
+      "price": 51200,
+      "change": "-0.2%",
+      "change_pct": -0.19,
       "up": false
     },
     "000860.KS": {
       "ticker": "000860.KS",
-      "price": 13590,
-      "change": "-0.7%",
-      "change_pct": -0.66,
+      "price": 13530,
+      "change": "-1.1%",
+      "change_pct": -1.1,
       "up": false
     },
     "001045.KS": {
       "ticker": "001045.KS",
-      "price": 59700,
-      "change": "-0.5%",
-      "change_pct": -0.5,
+      "price": 59100,
+      "change": "-1.5%",
+      "change_pct": -1.5,
       "up": false
     },
     "001080.KS": {
       "ticker": "001080.KS",
-      "price": 5140,
-      "change": "-0.4%",
-      "change_pct": -0.39,
+      "price": 5100,
+      "change": "-1.2%",
+      "change_pct": -1.16,
       "up": false
     },
     "001520.KS": {
       "ticker": "001520.KS",
-      "price": 988,
-      "change": "-1.0%",
-      "change_pct": -1,
+      "price": 984,
+      "change": "-1.4%",
+      "change_pct": -1.4,
       "up": false
     },
     "001780.KS": {
@@ -3677,86 +3677,86 @@
     },
     "002990.KS": {
       "ticker": "002990.KS",
-      "price": 10270,
-      "change": "+0.3%",
-      "change_pct": 0.29,
-      "up": true
+      "price": 10180,
+      "change": "-0.6%",
+      "change_pct": -0.59,
+      "up": false
     },
     "003350.KS": {
       "ticker": "003350.KS",
-      "price": 13190,
-      "change": "-1.9%",
-      "change_pct": -1.93,
+      "price": 13110,
+      "change": "-2.5%",
+      "change_pct": -2.53,
       "up": false
     },
     "003650.KS": {
       "ticker": "003650.KS",
-      "price": 103300,
-      "change": "-1.1%",
-      "change_pct": -1.15,
+      "price": 101300,
+      "change": "-3.1%",
+      "change_pct": -3.06,
       "up": false
     },
     "004380.KS": {
       "ticker": "004380.KS",
-      "price": 7730,
-      "change": "-1.2%",
-      "change_pct": -1.15,
+      "price": 7760,
+      "change": "-0.8%",
+      "change_pct": -0.77,
       "up": false
     },
     "004430.KS": {
       "ticker": "004430.KS",
-      "price": 10270,
-      "change": "-0.4%",
-      "change_pct": -0.39,
+      "price": 10170,
+      "change": "-1.4%",
+      "change_pct": -1.36,
       "up": false
     },
     "004960.KS": {
       "ticker": "004960.KS",
-      "price": 11960,
-      "change": "-0.3%",
-      "change_pct": -0.33,
+      "price": 11850,
+      "change": "-1.3%",
+      "change_pct": -1.25,
       "up": false
     },
     "005950.KS": {
       "ticker": "005950.KS",
-      "price": 8890,
-      "change": "-0.3%",
-      "change_pct": -0.34,
+      "price": 8760,
+      "change": "-1.8%",
+      "change_pct": -1.79,
       "up": false
     },
     "009070.KS": {
       "ticker": "009070.KS",
-      "price": 3585,
-      "change": "+0.1%",
-      "change_pct": 0.14,
-      "up": true
-    },
-    "016450.KS": {
-      "ticker": "016450.KS",
-      "price": 4285,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
-    },
-    "081000.KS": {
-      "ticker": "081000.KS",
-      "price": 8450,
+      "price": 3610,
       "change": "+0.8%",
       "change_pct": 0.84,
       "up": true
     },
+    "016450.KS": {
+      "ticker": "016450.KS",
+      "price": 4240,
+      "change": "-1.1%",
+      "change_pct": -1.05,
+      "up": false
+    },
+    "081000.KS": {
+      "ticker": "081000.KS",
+      "price": 8320,
+      "change": "-0.7%",
+      "change_pct": -0.72,
+      "up": false
+    },
     "102260.KS": {
       "ticker": "102260.KS",
-      "price": 3490,
-      "change": "-0.6%",
-      "change_pct": -0.57,
+      "price": 3470,
+      "change": "-1.1%",
+      "change_pct": -1.14,
       "up": false
     },
     "213500.KS": {
       "ticker": "213500.KS",
-      "price": 6450,
-      "change": "-1.2%",
-      "change_pct": -1.23,
+      "price": 6440,
+      "change": "-1.4%",
+      "change_pct": -1.38,
       "up": false
     },
     "234080.KS": {
@@ -3768,79 +3768,79 @@
     },
     "271980.KS": {
       "ticker": "271980.KS",
-      "price": 9000,
-      "change": "+1.1%",
-      "change_pct": 1.12,
+      "price": 9010,
+      "change": "+1.2%",
+      "change_pct": 1.24,
       "up": true
     },
     "339770.KS": {
       "ticker": "339770.KS",
-      "price": 3975,
-      "change": "+0.5%",
-      "change_pct": 0.51,
+      "price": 3970,
+      "change": "+0.4%",
+      "change_pct": 0.38,
       "up": true
     },
     "000700.KS": {
       "ticker": "000700.KS",
-      "price": 12835,
-      "change": "+0.0%",
-      "change_pct": 0.04,
+      "price": 12840,
+      "change": "+0.1%",
+      "change_pct": 0.08,
       "up": true
     },
     "001360.KS": {
       "ticker": "001360.KS",
-      "price": 1235,
-      "change": "+2.5%",
-      "change_pct": 2.49,
+      "price": 1230,
+      "change": "+2.1%",
+      "change_pct": 2.07,
       "up": true
     },
     "002100.KS": {
       "ticker": "002100.KS",
-      "price": 8820,
-      "change": "-0.1%",
-      "change_pct": -0.11,
-      "up": false
+      "price": 8880,
+      "change": "+0.6%",
+      "change_pct": 0.57,
+      "up": true
     },
     "003830.KS": {
       "ticker": "003830.KS",
-      "price": 105100,
-      "change": "+0.9%",
-      "change_pct": 0.86,
-      "up": true
+      "price": 104000,
+      "change": "-0.2%",
+      "change_pct": -0.19,
+      "up": false
     },
     "005430.KS": {
       "ticker": "005430.KS",
-      "price": 107000,
-      "change": "+9.3%",
-      "change_pct": 9.3,
+      "price": 110200,
+      "change": "+12.6%",
+      "change_pct": 12.56,
       "up": true
     },
     "006060.KS": {
       "ticker": "006060.KS",
-      "price": 2070,
-      "change": "-1.7%",
-      "change_pct": -1.66,
+      "price": 2065,
+      "change": "-1.9%",
+      "change_pct": -1.9,
       "up": false
     },
     "008350.KS": {
       "ticker": "008350.KS",
-      "price": 1072,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 1063,
+      "change": "-0.8%",
+      "change_pct": -0.84,
+      "up": false
     },
     "008970.KS": {
       "ticker": "008970.KS",
-      "price": 1481,
-      "change": "+5.0%",
-      "change_pct": 5.04,
+      "price": 1464,
+      "change": "+3.8%",
+      "change_pct": 3.83,
       "up": true
     },
     "011785.KS": {
       "ticker": "011785.KS",
-      "price": 40000,
-      "change": "+0.1%",
-      "change_pct": 0.13,
+      "price": 40150,
+      "change": "+0.5%",
+      "change_pct": 0.5,
       "up": true
     },
     "012200.KS": {
@@ -3852,16 +3852,16 @@
     },
     "015230.KS": {
       "ticker": "015230.KS",
-      "price": 5600,
-      "change": "-0.5%",
-      "change_pct": -0.53,
+      "price": 5540,
+      "change": "-1.6%",
+      "change_pct": -1.6,
       "up": false
     },
     "016580.KS": {
       "ticker": "016580.KS",
-      "price": 10950,
-      "change": "+0.4%",
-      "change_pct": 0.37,
+      "price": 11000,
+      "change": "+0.8%",
+      "change_pct": 0.82,
       "up": true
     },
     "031440.KS": {
@@ -3873,58 +3873,58 @@
     },
     "037560.KS": {
       "ticker": "037560.KS",
-      "price": 1326,
-      "change": "+0.8%",
-      "change_pct": 0.76,
+      "price": 1337,
+      "change": "+1.6%",
+      "change_pct": 1.6,
       "up": true
     },
     "071840.KS": {
       "ticker": "071840.KS",
-      "price": 5240,
-      "change": "+0.2%",
-      "change_pct": 0.19,
+      "price": 5250,
+      "change": "+0.4%",
+      "change_pct": 0.38,
       "up": true
     },
     "101530.KS": {
       "ticker": "101530.KS",
-      "price": 4545,
-      "change": "-2.3%",
-      "change_pct": -2.26,
+      "price": 4450,
+      "change": "-4.3%",
+      "change_pct": -4.3,
       "up": false
     },
     "102460.KS": {
       "ticker": "102460.KS",
-      "price": 8940,
-      "change": "-0.4%",
-      "change_pct": -0.45,
+      "price": 8960,
+      "change": "-0.2%",
+      "change_pct": -0.22,
       "up": false
     },
     "272550.KS": {
       "ticker": "272550.KS",
-      "price": 9710,
-      "change": "-0.7%",
-      "change_pct": -0.72,
+      "price": 9760,
+      "change": "-0.2%",
+      "change_pct": -0.2,
       "up": false
     },
     "400760.KS": {
       "ticker": "400760.KS",
-      "price": 2335,
-      "change": "+0.0%",
-      "change_pct": 0,
+      "price": 2345,
+      "change": "+0.4%",
+      "change_pct": 0.43,
       "up": true
     },
     "460850.KS": {
       "ticker": "460850.KS",
-      "price": 4425,
-      "change": "+0.7%",
-      "change_pct": 0.68,
+      "price": 4400,
+      "change": "+0.1%",
+      "change_pct": 0.11,
       "up": true
     },
     "000020.KS": {
       "ticker": "000020.KS",
-      "price": 5130,
-      "change": "+0.6%",
-      "change_pct": 0.59,
+      "price": 5110,
+      "change": "+0.2%",
+      "change_pct": 0.2,
       "up": true
     },
     "000300.KS": {
@@ -3943,73 +3943,73 @@
     },
     "002780.KS": {
       "ticker": "002780.KS",
-      "price": 5100,
-      "change": "+2.1%",
-      "change_pct": 2.1,
+      "price": 5090,
+      "change": "+1.9%",
+      "change_pct": 1.9,
       "up": true
     },
     "00279K.KS": {
       "ticker": "00279K.KS",
-      "price": 22000,
-      "change": "-1.3%",
-      "change_pct": -1.35,
+      "price": 22200,
+      "change": "-0.4%",
+      "change_pct": -0.45,
       "up": false
     },
     "011700.KS": {
       "ticker": "011700.KS",
-      "price": 2265,
-      "change": "+3.4%",
-      "change_pct": 3.42,
+      "price": 2240,
+      "change": "+2.3%",
+      "change_pct": 2.28,
       "up": true
     },
     "012610.KS": {
       "ticker": "012610.KS",
-      "price": 2830,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 2815,
+      "change": "-0.5%",
+      "change_pct": -0.53,
+      "up": false
     },
     "021820.KS": {
       "ticker": "021820.KS",
-      "price": 10340,
-      "change": "-0.3%",
-      "change_pct": -0.29,
+      "price": 10330,
+      "change": "-0.4%",
+      "change_pct": -0.39,
       "up": false
     },
     "025620.KS": {
       "ticker": "025620.KS",
-      "price": 4070,
-      "change": "-2.5%",
-      "change_pct": -2.51,
+      "price": 4170,
+      "change": "-0.1%",
+      "change_pct": -0.12,
       "up": false
     },
     "025820.KS": {
       "ticker": "025820.KS",
-      "price": 3390,
-      "change": "+1.0%",
-      "change_pct": 1.04,
+      "price": 3405,
+      "change": "+1.5%",
+      "change_pct": 1.49,
       "up": true
     },
     "078000.KS": {
       "ticker": "078000.KS",
-      "price": 13900,
-      "change": "-0.1%",
-      "change_pct": -0.14,
-      "up": false
+      "price": 13920,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
     },
     "089470.KS": {
       "ticker": "089470.KS",
-      "price": 3310,
-      "change": "-2.2%",
-      "change_pct": -2.22,
+      "price": 3380,
+      "change": "-0.1%",
+      "change_pct": -0.15,
       "up": false
     },
     "090350.KS": {
       "ticker": "090350.KS",
-      "price": 7980,
-      "change": "+0.3%",
-      "change_pct": 0.25,
-      "up": true
+      "price": 7940,
+      "change": "-0.3%",
+      "change_pct": -0.25,
+      "up": false
     },
     "097955.KS": {
       "ticker": "097955.KS",
@@ -4020,108 +4020,108 @@
     },
     "100250.KS": {
       "ticker": "100250.KS",
-      "price": 3300,
-      "change": "+2.2%",
-      "change_pct": 2.17,
+      "price": 3290,
+      "change": "+1.9%",
+      "change_pct": 1.86,
       "up": true
     },
     "214390.KS": {
       "ticker": "214390.KS",
-      "price": 5010,
-      "change": "-0.8%",
-      "change_pct": -0.79,
+      "price": 5000,
+      "change": "-1.0%",
+      "change_pct": -0.99,
       "up": false
     },
     "214420.KS": {
       "ticker": "214420.KS",
-      "price": 4325,
-      "change": "-0.5%",
-      "change_pct": -0.46,
+      "price": 4310,
+      "change": "-0.8%",
+      "change_pct": -0.81,
       "up": false
     },
     "293480.KS": {
       "ticker": "293480.KS",
-      "price": 8260,
-      "change": "-0.1%",
-      "change_pct": -0.12,
+      "price": 8220,
+      "change": "-0.6%",
+      "change_pct": -0.6,
       "up": false
     },
     "317400.KS": {
       "ticker": "317400.KS",
-      "price": 6900,
-      "change": "-0.6%",
-      "change_pct": -0.58,
+      "price": 6830,
+      "change": "-1.6%",
+      "change_pct": -1.59,
       "up": false
     },
     "462520.KS": {
       "ticker": "462520.KS",
-      "price": 10850,
-      "change": "+0.5%",
-      "change_pct": 0.46,
+      "price": 10810,
+      "change": "+0.1%",
+      "change_pct": 0.09,
       "up": true
     },
     "000970.KS": {
       "ticker": "000970.KS",
-      "price": 6460,
-      "change": "-0.3%",
-      "change_pct": -0.31,
+      "price": 6420,
+      "change": "-0.9%",
+      "change_pct": -0.93,
       "up": false
     },
     "001290.KS": {
       "ticker": "001290.KS",
-      "price": 4090,
-      "change": "+1.7%",
-      "change_pct": 1.74,
+      "price": 4070,
+      "change": "+1.2%",
+      "change_pct": 1.24,
       "up": true
     },
     "002390.KS": {
       "ticker": "002390.KS",
-      "price": 7880,
-      "change": "+0.8%",
-      "change_pct": 0.77,
+      "price": 7900,
+      "change": "+1.0%",
+      "change_pct": 1.02,
       "up": true
     },
     "003480.KS": {
       "ticker": "003480.KS",
-      "price": 4665,
-      "change": "-0.7%",
-      "change_pct": -0.74,
-      "up": false
-    },
-    "004710.KS": {
-      "ticker": "004710.KS",
-      "price": 6100,
-      "change": "-1.8%",
-      "change_pct": -1.77,
-      "up": false
-    },
-    "004970.KS": {
-      "ticker": "004970.KS",
-      "price": 8390,
-      "change": "+0.1%",
-      "change_pct": 0.12,
-      "up": true
-    },
-    "005800.KS": {
-      "ticker": "005800.KS",
-      "price": 14500,
-      "change": "+0.2%",
-      "change_pct": 0.21,
-      "up": true
-    },
-    "007540.KS": {
-      "ticker": "007540.KS",
-      "price": 46300,
+      "price": 4680,
       "change": "-0.4%",
       "change_pct": -0.43,
       "up": false
     },
+    "004710.KS": {
+      "ticker": "004710.KS",
+      "price": 6060,
+      "change": "-2.4%",
+      "change_pct": -2.42,
+      "up": false
+    },
+    "004970.KS": {
+      "ticker": "004970.KS",
+      "price": 8360,
+      "change": "-0.2%",
+      "change_pct": -0.24,
+      "up": false
+    },
+    "005800.KS": {
+      "ticker": "005800.KS",
+      "price": 14440,
+      "change": "-0.2%",
+      "change_pct": -0.21,
+      "up": false
+    },
+    "007540.KS": {
+      "ticker": "007540.KS",
+      "price": 46550,
+      "change": "+0.1%",
+      "change_pct": 0.11,
+      "up": true
+    },
     "008040.KS": {
       "ticker": "008040.KS",
-      "price": 6480,
-      "change": "+0.2%",
-      "change_pct": 0.15,
-      "up": true
+      "price": 6420,
+      "change": "-0.8%",
+      "change_pct": -0.77,
+      "up": false
     },
     "008110.KS": {
       "ticker": "008110.KS",
@@ -4132,52 +4132,52 @@
     },
     "009270.KS": {
       "ticker": "009270.KS",
-      "price": 994,
-      "change": "+1.2%",
-      "change_pct": 1.22,
+      "price": 992,
+      "change": "+1.0%",
+      "change_pct": 1.02,
       "up": true
     },
     "009580.KS": {
       "ticker": "009580.KS",
-      "price": 1790,
-      "change": "-0.4%",
-      "change_pct": -0.44,
+      "price": 1782,
+      "change": "-0.9%",
+      "change_pct": -0.89,
       "up": false
     },
     "014280.KS": {
       "ticker": "014280.KS",
-      "price": 4175,
-      "change": "+1.8%",
-      "change_pct": 1.83,
+      "price": 4165,
+      "change": "+1.6%",
+      "change_pct": 1.59,
       "up": true
     },
     "018470.KS": {
       "ticker": "018470.KS",
-      "price": 4825,
-      "change": "-0.7%",
-      "change_pct": -0.72,
-      "up": false
+      "price": 4860,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
     },
     "019180.KS": {
       "ticker": "019180.KS",
-      "price": 4220,
-      "change": "+1.1%",
-      "change_pct": 1.08,
+      "price": 4195,
+      "change": "+0.5%",
+      "change_pct": 0.48,
       "up": true
     },
     "044820.KS": {
       "ticker": "044820.KS",
-      "price": 28950,
-      "change": "+0.5%",
-      "change_pct": 0.52,
-      "up": true
+      "price": 28500,
+      "change": "-1.0%",
+      "change_pct": -1.04,
+      "up": false
     },
     "079430.KS": {
       "ticker": "079430.KS",
-      "price": 5020,
-      "change": "+0.5%",
-      "change_pct": 0.5,
-      "up": true
+      "price": 4980,
+      "change": "-0.3%",
+      "change_pct": -0.3,
+      "up": false
     },
     "107590.KS": {
       "ticker": "107590.KS",
@@ -4188,30 +4188,30 @@
     },
     "210540.KS": {
       "ticker": "210540.KS",
-      "price": 9790,
-      "change": "+0.9%",
-      "change_pct": 0.93,
+      "price": 9820,
+      "change": "+1.2%",
+      "change_pct": 1.24,
       "up": true
     },
     "363280.KS": {
       "ticker": "363280.KS",
-      "price": 1849,
-      "change": "+1.7%",
-      "change_pct": 1.71,
+      "price": 1850,
+      "change": "+1.8%",
+      "change_pct": 1.76,
       "up": true
     },
     "002620.KS": {
       "ticker": "002620.KS",
-      "price": 7090,
-      "change": "-0.6%",
-      "change_pct": -0.56,
+      "price": 7040,
+      "change": "-1.3%",
+      "change_pct": -1.26,
       "up": false
     },
     "004140.KS": {
       "ticker": "004140.KS",
-      "price": 1500,
-      "change": "+0.8%",
-      "change_pct": 0.81,
+      "price": 1491,
+      "change": "+0.2%",
+      "change_pct": 0.2,
       "up": true
     },
     "004150.KS": {
@@ -4230,23 +4230,23 @@
     },
     "010100.KS": {
       "ticker": "010100.KS",
-      "price": 3375,
-      "change": "+2.0%",
-      "change_pct": 1.96,
+      "price": 3345,
+      "change": "+1.1%",
+      "change_pct": 1.06,
       "up": true
     },
     "012320.KS": {
       "ticker": "012320.KS",
-      "price": 40850,
-      "change": "-0.2%",
-      "change_pct": -0.24,
+      "price": 40750,
+      "change": "-0.5%",
+      "change_pct": -0.49,
       "up": false
     },
     "013520.KS": {
       "ticker": "013520.KS",
-      "price": 1853,
-      "change": "-1.1%",
-      "change_pct": -1.12,
+      "price": 1839,
+      "change": "-1.9%",
+      "change_pct": -1.87,
       "up": false
     },
     "013570.KS": {
@@ -4258,9 +4258,9 @@
     },
     "015890.KS": {
       "ticker": "015890.KS",
-      "price": 4525,
-      "change": "+0.6%",
-      "change_pct": 0.56,
+      "price": 4500,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "016710.KS": {
@@ -4272,86 +4272,86 @@
     },
     "019680.KS": {
       "ticker": "019680.KS",
-      "price": 1465,
-      "change": "+0.4%",
-      "change_pct": 0.41,
+      "price": 1475,
+      "change": "+1.1%",
+      "change_pct": 1.1,
       "up": true
     },
     "024090.KS": {
       "ticker": "024090.KS",
-      "price": 13170,
-      "change": "+5.6%",
-      "change_pct": 5.61,
+      "price": 13180,
+      "change": "+5.7%",
+      "change_pct": 5.69,
       "up": true
     },
     "027970.KS": {
       "ticker": "027970.KS",
-      "price": 1738,
-      "change": "+0.1%",
-      "change_pct": 0.06,
-      "up": true
-    },
-    "03473K.KS": {
-      "ticker": "03473K.KS",
-      "price": 379500,
-      "change": "+0.8%",
-      "change_pct": 0.8,
-      "up": true
-    },
-    "035000.KS": {
-      "ticker": "035000.KS",
-      "price": 6430,
-      "change": "-0.2%",
-      "change_pct": -0.16,
-      "up": false
-    },
-    "070960.KS": {
-      "ticker": "070960.KS",
-      "price": 1797,
-      "change": "+3.3%",
-      "change_pct": 3.34,
-      "up": true
-    },
-    "077500.KS": {
-      "ticker": "077500.KS",
-      "price": 14010,
-      "change": "+1.7%",
-      "change_pct": 1.67,
-      "up": true
-    },
-    "094280.KS": {
-      "ticker": "094280.KS",
-      "price": 11450,
-      "change": "-0.2%",
-      "change_pct": -0.17,
-      "up": false
-    },
-    "095720.KS": {
-      "ticker": "095720.KS",
-      "price": 1238,
+      "price": 1751,
       "change": "+0.8%",
       "change_pct": 0.81,
       "up": true
     },
+    "03473K.KS": {
+      "ticker": "03473K.KS",
+      "price": 375500,
+      "change": "-0.3%",
+      "change_pct": -0.27,
+      "up": false
+    },
+    "035000.KS": {
+      "ticker": "035000.KS",
+      "price": 6440,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
+    },
+    "070960.KS": {
+      "ticker": "070960.KS",
+      "price": 1776,
+      "change": "+2.1%",
+      "change_pct": 2.13,
+      "up": true
+    },
+    "077500.KS": {
+      "ticker": "077500.KS",
+      "price": 13930,
+      "change": "+1.1%",
+      "change_pct": 1.09,
+      "up": true
+    },
+    "094280.KS": {
+      "ticker": "094280.KS",
+      "price": 11420,
+      "change": "-0.4%",
+      "change_pct": -0.44,
+      "up": false
+    },
+    "095720.KS": {
+      "ticker": "095720.KS",
+      "price": 1229,
+      "change": "+0.1%",
+      "change_pct": 0.08,
+      "up": true
+    },
     "298000.KS": {
       "ticker": "298000.KS",
-      "price": 31000,
-      "change": "-1.7%",
-      "change_pct": -1.74,
+      "price": 30900,
+      "change": "-2.1%",
+      "change_pct": -2.06,
       "up": false
     },
     "002460.KS": {
       "ticker": "002460.KS",
-      "price": 11310,
-      "change": "-2.1%",
-      "change_pct": -2.08,
+      "price": 11270,
+      "change": "-2.4%",
+      "change_pct": -2.42,
       "up": false
     },
     "004080.KS": {
       "ticker": "004080.KS",
-      "price": 13820,
-      "change": "+0.2%",
-      "change_pct": 0.22,
+      "price": 13830,
+      "change": "+0.3%",
+      "change_pct": 0.29,
       "up": true
     },
     "007210.KS": {
@@ -4363,108 +4363,108 @@
     },
     "008700.KS": {
       "ticker": "008700.KS",
-      "price": 1323,
-      "change": "+0.9%",
-      "change_pct": 0.92,
+      "price": 1319,
+      "change": "+0.6%",
+      "change_pct": 0.61,
       "up": true
     },
     "010660.KS": {
       "ticker": "010660.KS",
-      "price": 4170,
-      "change": "+3.1%",
-      "change_pct": 3.09,
+      "price": 4175,
+      "change": "+3.2%",
+      "change_pct": 3.21,
       "up": true
     },
     "011280.KS": {
       "ticker": "011280.KS",
-      "price": 1075,
-      "change": "-2.3%",
-      "change_pct": -2.27,
+      "price": 1073,
+      "change": "-2.5%",
+      "change_pct": -2.45,
       "up": false
     },
     "014530.KS": {
       "ticker": "014530.KS",
-      "price": 3060,
-      "change": "+1.0%",
-      "change_pct": 0.99,
+      "price": 3045,
+      "change": "+0.5%",
+      "change_pct": 0.5,
       "up": true
     },
     "014710.KS": {
       "ticker": "014710.KS",
-      "price": 9640,
-      "change": "-1.0%",
-      "change_pct": -1.03,
-      "up": false
+      "price": 9800,
+      "change": "+0.6%",
+      "change_pct": 0.62,
+      "up": true
     },
     "014790.KS": {
       "ticker": "014790.KS",
-      "price": 2425,
-      "change": "+1.7%",
-      "change_pct": 1.68,
+      "price": 2435,
+      "change": "+2.1%",
+      "change_pct": 2.1,
       "up": true
     },
     "016740.KS": {
       "ticker": "016740.KS",
-      "price": 4035,
-      "change": "+0.4%",
-      "change_pct": 0.37,
+      "price": 4050,
+      "change": "+0.7%",
+      "change_pct": 0.75,
       "up": true
     },
     "036420.KS": {
       "ticker": "036420.KS",
-      "price": 1439,
-      "change": "-3.8%",
-      "change_pct": -3.81,
+      "price": 1453,
+      "change": "-2.9%",
+      "change_pct": -2.87,
       "up": false
     },
     "036580.KS": {
       "ticker": "036580.KS",
-      "price": 2285,
-      "change": "+1.1%",
-      "change_pct": 1.11,
+      "price": 2280,
+      "change": "+0.9%",
+      "change_pct": 0.88,
       "up": true
     },
     "067830.KS": {
       "ticker": "067830.KS",
-      "price": 2200,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 2190,
+      "change": "-0.5%",
+      "change_pct": -0.45,
+      "up": false
     },
     "083420.KS": {
       "ticker": "083420.KS",
-      "price": 4260,
-      "change": "-0.9%",
-      "change_pct": -0.93,
+      "price": 4240,
+      "change": "-1.4%",
+      "change_pct": -1.4,
       "up": false
     },
     "084670.KS": {
       "ticker": "084670.KS",
-      "price": 36350,
-      "change": "-2.5%",
-      "change_pct": -2.55,
+      "price": 36300,
+      "change": "-2.7%",
+      "change_pct": -2.68,
       "up": false
     },
     "120030.KS": {
       "ticker": "120030.KS",
-      "price": 70000,
-      "change": "-0.6%",
-      "change_pct": -0.57,
-      "up": false
+      "price": 70500,
+      "change": "+0.1%",
+      "change_pct": 0.14,
+      "up": true
     },
     "123690.KS": {
       "ticker": "123690.KS",
-      "price": 6460,
-      "change": "-1.7%",
-      "change_pct": -1.67,
+      "price": 6500,
+      "change": "-1.1%",
+      "change_pct": -1.07,
       "up": false
     },
     "248170.KS": {
       "ticker": "248170.KS",
-      "price": 23100,
-      "change": "+0.4%",
-      "change_pct": 0.43,
-      "up": true
+      "price": 22950,
+      "change": "-0.2%",
+      "change_pct": -0.22,
+      "up": false
     },
     "267290.KS": {
       "ticker": "267290.KS",
@@ -4482,17 +4482,17 @@
     },
     "000230.KS": {
       "ticker": "000230.KS",
-      "price": 5150,
-      "change": "+1.4%",
-      "change_pct": 1.38,
+      "price": 5170,
+      "change": "+1.8%",
+      "change_pct": 1.77,
       "up": true
     },
     "001020.KS": {
       "ticker": "001020.KS",
-      "price": 1667,
-      "change": "+0.5%",
-      "change_pct": 0.54,
-      "up": true
+      "price": 1640,
+      "change": "-1.1%",
+      "change_pct": -1.09,
+      "up": false
     },
     "001275.KS": {
       "ticker": "001275.KS",
@@ -4503,93 +4503,93 @@
     },
     "002200.KS": {
       "ticker": "002200.KS",
-      "price": 2645,
-      "change": "-0.2%",
-      "change_pct": -0.19,
-      "up": false
-    },
-    "004100.KS": {
-      "ticker": "004100.KS",
-      "price": 3990,
-      "change": "+4.9%",
-      "change_pct": 4.86,
-      "up": true
-    },
-    "004840.KS": {
-      "ticker": "004840.KS",
-      "price": 3940,
-      "change": "-0.6%",
-      "change_pct": -0.63,
-      "up": false
-    },
-    "005870.KS": {
-      "ticker": "005870.KS",
-      "price": 3990,
-      "change": "-0.3%",
-      "change_pct": -0.25,
-      "up": false
-    },
-    "007110.KS": {
-      "ticker": "007110.KS",
-      "price": 1991,
-      "change": "+1.6%",
-      "change_pct": 1.58,
-      "up": true
-    },
-    "007460.KS": {
-      "ticker": "007460.KS",
-      "price": 1338,
-      "change": "+2.4%",
-      "change_pct": 2.37,
-      "up": true
-    },
-    "012800.KS": {
-      "ticker": "012800.KS",
-      "price": 978,
-      "change": "-0.7%",
-      "change_pct": -0.71,
-      "up": false
-    },
-    "014160.KS": {
-      "ticker": "014160.KS",
-      "price": 2620,
-      "change": "+1.6%",
-      "change_pct": 1.55,
-      "up": true
-    },
-    "014580.KS": {
-      "ticker": "014580.KS",
-      "price": 3240,
+      "price": 2650,
       "change": "+0.0%",
       "change_pct": 0,
       "up": true
     },
-    "015590.KS": {
-      "ticker": "015590.KS",
-      "price": 1949,
+    "004100.KS": {
+      "ticker": "004100.KS",
+      "price": 3975,
+      "change": "+4.5%",
+      "change_pct": 4.47,
+      "up": true
+    },
+    "004840.KS": {
+      "ticker": "004840.KS",
+      "price": 3980,
+      "change": "+0.4%",
+      "change_pct": 0.38,
+      "up": true
+    },
+    "005870.KS": {
+      "ticker": "005870.KS",
+      "price": 3985,
+      "change": "-0.4%",
+      "change_pct": -0.37,
+      "up": false
+    },
+    "007110.KS": {
+      "ticker": "007110.KS",
+      "price": 1977,
+      "change": "+0.9%",
+      "change_pct": 0.87,
+      "up": true
+    },
+    "007460.KS": {
+      "ticker": "007460.KS",
+      "price": 1317,
+      "change": "+0.8%",
+      "change_pct": 0.77,
+      "up": true
+    },
+    "012800.KS": {
+      "ticker": "012800.KS",
+      "price": 951,
+      "change": "-3.5%",
+      "change_pct": -3.45,
+      "up": false
+    },
+    "014160.KS": {
+      "ticker": "014160.KS",
+      "price": 2605,
+      "change": "+1.0%",
+      "change_pct": 0.97,
+      "up": true
+    },
+    "014580.KS": {
+      "ticker": "014580.KS",
+      "price": 3225,
       "change": "-0.5%",
       "change_pct": -0.46,
       "up": false
     },
+    "015590.KS": {
+      "ticker": "015590.KS",
+      "price": 1945,
+      "change": "-0.7%",
+      "change_pct": -0.66,
+      "up": false
+    },
     "017550.KS": {
       "ticker": "017550.KS",
-      "price": 1601,
-      "change": "-0.4%",
-      "change_pct": -0.44,
-      "up": false
+      "price": 1610,
+      "change": "+0.1%",
+      "change_pct": 0.12,
+      "up": true
     },
     "017900.KS": {
       "ticker": "017900.KS",
-      "price": 7030,
-      "change": "+1.9%",
-      "change_pct": 1.88,
+      "price": 7080,
+      "change": "+2.6%",
+      "change_pct": 2.61,
       "up": true
     },
     "020120.KS": {
       "ticker": "020120.KS",
-      "price": 4210,
-      "change": "+8.4%",
-      "change_pct": 8.37,
+      "price": 4180,
+      "change": "+7.6%",
+      "change_pct": 7.59,
       "up": true
     },
     "034590.KS": {
@@ -4601,9 +4601,9 @@
     },
     "139990.KS": {
       "ticker": "139990.KS",
-      "price": 2010,
-      "change": "+0.0%",
-      "change_pct": 0,
+      "price": 2020,
+      "change": "+0.5%",
+      "change_pct": 0.5,
       "up": true
     },
     "227840.KS": {
@@ -4615,30 +4615,30 @@
     },
     "267850.KS": {
       "ticker": "267850.KS",
-      "price": 11540,
-      "change": "-0.1%",
-      "change_pct": -0.09,
+      "price": 11400,
+      "change": "-1.3%",
+      "change_pct": -1.3,
       "up": false
     },
     "000105.KS": {
       "ticker": "000105.KS",
-      "price": 65100,
-      "change": "+0.9%",
-      "change_pct": 0.93,
+      "price": 65200,
+      "change": "+1.1%",
+      "change_pct": 1.09,
       "up": true
     },
     "000180.KS": {
       "ticker": "000180.KS",
-      "price": 5650,
-      "change": "-0.5%",
-      "change_pct": -0.53,
+      "price": 5630,
+      "change": "-0.9%",
+      "change_pct": -0.88,
       "up": false
     },
     "001560.KS": {
       "ticker": "001560.KS",
-      "price": 8970,
-      "change": "+0.9%",
-      "change_pct": 0.9,
+      "price": 8930,
+      "change": "+0.4%",
+      "change_pct": 0.45,
       "up": true
     },
     "002220.KS": {
@@ -4650,9 +4650,9 @@
     },
     "002450.KS": {
       "ticker": "002450.KS",
-      "price": 1072,
-      "change": "+2.4%",
-      "change_pct": 2.39,
+      "price": 1071,
+      "change": "+2.3%",
+      "change_pct": 2.29,
       "up": true
     },
     "002720.KS": {
@@ -4664,37 +4664,37 @@
     },
     "003580.KS": {
       "ticker": "003580.KS",
-      "price": 1161,
-      "change": "+2.2%",
-      "change_pct": 2.2,
+      "price": 1160,
+      "change": "+2.1%",
+      "change_pct": 2.11,
       "up": true
     },
     "004060.KS": {
       "ticker": "004060.KS",
-      "price": 1770,
-      "change": "+0.7%",
-      "change_pct": 0.74,
+      "price": 1760,
+      "change": "+0.2%",
+      "change_pct": 0.17,
       "up": true
     },
     "005740.KS": {
       "ticker": "005740.KS",
-      "price": 5170,
-      "change": "-1.3%",
-      "change_pct": -1.34,
+      "price": 5230,
+      "change": "-0.2%",
+      "change_pct": -0.19,
       "up": false
     },
     "006840.KS": {
       "ticker": "006840.KS",
-      "price": 8260,
-      "change": "-1.0%",
-      "change_pct": -0.96,
+      "price": 8240,
+      "change": "-1.2%",
+      "change_pct": -1.2,
       "up": false
     },
     "008260.KS": {
       "ticker": "008260.KS",
-      "price": 3255,
-      "change": "+0.0%",
-      "change_pct": 0,
+      "price": 3260,
+      "change": "+0.2%",
+      "change_pct": 0.15,
       "up": true
     },
     "011810.KS": {
@@ -4706,44 +4706,44 @@
     },
     "013360.KS": {
       "ticker": "013360.KS",
-      "price": 1217,
-      "change": "+0.6%",
-      "change_pct": 0.58,
-      "up": true
+      "price": 1209,
+      "change": "-0.1%",
+      "change_pct": -0.08,
+      "up": false
     },
     "013870.KS": {
       "ticker": "013870.KS",
-      "price": 3845,
-      "change": "+1.2%",
-      "change_pct": 1.18,
+      "price": 3830,
+      "change": "+0.8%",
+      "change_pct": 0.79,
       "up": true
     },
     "017370.KS": {
       "ticker": "017370.KS",
-      "price": 3650,
-      "change": "+0.6%",
-      "change_pct": 0.55,
+      "price": 3665,
+      "change": "+1.0%",
+      "change_pct": 0.96,
       "up": true
     },
     "023450.KS": {
       "ticker": "023450.KS",
-      "price": 30600,
-      "change": "+1.0%",
-      "change_pct": 0.99,
+      "price": 30350,
+      "change": "+0.2%",
+      "change_pct": 0.17,
       "up": true
     },
     "023800.KS": {
       "ticker": "023800.KS",
-      "price": 4610,
-      "change": "+0.3%",
-      "change_pct": 0.33,
+      "price": 4600,
+      "change": "+0.1%",
+      "change_pct": 0.11,
       "up": true
     },
     "058850.KS": {
       "ticker": "058850.KS",
-      "price": 2525,
-      "change": "+0.2%",
-      "change_pct": 0.2,
+      "price": 2520,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "063160.KS": {
@@ -4755,23 +4755,23 @@
     },
     "264900.KS": {
       "ticker": "264900.KS",
-      "price": 6920,
-      "change": "-1.1%",
-      "change_pct": -1.14,
+      "price": 6800,
+      "change": "-2.9%",
+      "change_pct": -2.86,
       "up": false
     },
     "000590.KS": {
       "ticker": "000590.KS",
-      "price": 73600,
-      "change": "+0.1%",
-      "change_pct": 0.14,
+      "price": 74200,
+      "change": "+1.0%",
+      "change_pct": 0.95,
       "up": true
     },
     "002700.KS": {
       "ticker": "002700.KS",
-      "price": 974,
-      "change": "+0.3%",
-      "change_pct": 0.31,
+      "price": 972,
+      "change": "+0.1%",
+      "change_pct": 0.1,
       "up": true
     },
     "004890.KS": {
@@ -4783,23 +4783,23 @@
     },
     "005750.KS": {
       "ticker": "005750.KS",
-      "price": 4170,
-      "change": "+0.6%",
-      "change_pct": 0.6,
-      "up": true
+      "price": 4120,
+      "change": "-0.6%",
+      "change_pct": -0.6,
+      "up": false
     },
     "006660.KS": {
       "ticker": "006660.KS",
-      "price": 10870,
-      "change": "+0.6%",
-      "change_pct": 0.65,
-      "up": true
+      "price": 10760,
+      "change": "-0.4%",
+      "change_pct": -0.37,
+      "up": false
     },
     "006890.KS": {
       "ticker": "006890.KS",
-      "price": 4575,
-      "change": "+0.8%",
-      "change_pct": 0.77,
+      "price": 4560,
+      "change": "+0.4%",
+      "change_pct": 0.44,
       "up": true
     },
     "007980.KS": {
@@ -4811,16 +4811,16 @@
     },
     "010960.KS": {
       "ticker": "010960.KS",
-      "price": 3110,
-      "change": "+1.5%",
-      "change_pct": 1.47,
+      "price": 3065,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "011150.KS": {
       "ticker": "011150.KS",
-      "price": 1767,
-      "change": "+0.7%",
-      "change_pct": 0.74,
+      "price": 1762,
+      "change": "+0.5%",
+      "change_pct": 0.46,
       "up": true
     },
     "023000.KS": {
@@ -4839,24 +4839,24 @@
     },
     "058860.KS": {
       "ticker": "058860.KS",
-      "price": 2700,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 2685,
+      "change": "-0.6%",
+      "change_pct": -0.56,
+      "up": false
     },
     "078935.KS": {
       "ticker": "078935.KS",
-      "price": 49850,
-      "change": "-0.1%",
-      "change_pct": -0.1,
+      "price": 49150,
+      "change": "-1.5%",
+      "change_pct": -1.5,
       "up": false
     },
     "101140.KS": {
       "ticker": "101140.KS",
-      "price": 4550,
-      "change": "-0.7%",
-      "change_pct": -0.66,
-      "up": false
+      "price": 4585,
+      "change": "+0.1%",
+      "change_pct": 0.11,
+      "up": true
     },
     "119650.KS": {
       "ticker": "119650.KS",
@@ -4867,58 +4867,58 @@
     },
     "163560.KS": {
       "ticker": "163560.KS",
-      "price": 5110,
-      "change": "+0.8%",
-      "change_pct": 0.79,
+      "price": 5080,
+      "change": "+0.2%",
+      "change_pct": 0.2,
       "up": true
     },
     "214330.KS": {
       "ticker": "214330.KS",
-      "price": 8370,
-      "change": "+1.1%",
-      "change_pct": 1.09,
+      "price": 8360,
+      "change": "+1.0%",
+      "change_pct": 0.97,
       "up": true
     },
     "33626K.KS": {
       "ticker": "33626K.KS",
-      "price": 4520,
-      "change": "+2.0%",
-      "change_pct": 2.03,
+      "price": 4530,
+      "change": "+2.3%",
+      "change_pct": 2.26,
       "up": true
     },
     "37550L.KS": {
       "ticker": "37550L.KS",
-      "price": 32800,
-      "change": "-0.9%",
-      "change_pct": -0.91,
-      "up": false
+      "price": 33150,
+      "change": "+0.2%",
+      "change_pct": 0.15,
+      "up": true
     },
     "396690.KS": {
       "ticker": "396690.KS",
-      "price": 705,
-      "change": "+2.2%",
-      "change_pct": 2.17,
+      "price": 704,
+      "change": "+2.0%",
+      "change_pct": 2.03,
       "up": true
     },
     "000850.KS": {
       "ticker": "000850.KS",
-      "price": 31100,
-      "change": "+0.2%",
-      "change_pct": 0.16,
+      "price": 31050,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "001260.KS": {
       "ticker": "001260.KS",
-      "price": 7510,
-      "change": "+0.3%",
-      "change_pct": 0.27,
+      "price": 7540,
+      "change": "+0.7%",
+      "change_pct": 0.67,
       "up": true
     },
     "001550.KS": {
       "ticker": "001550.KS",
-      "price": 9240,
-      "change": "+0.9%",
-      "change_pct": 0.87,
+      "price": 9220,
+      "change": "+0.7%",
+      "change_pct": 0.66,
       "up": true
     },
     "002600.KS": {
@@ -4930,16 +4930,16 @@
     },
     "003925.KS": {
       "ticker": "003925.KS",
-      "price": 26200,
-      "change": "+1.7%",
-      "change_pct": 1.75,
+      "price": 25850,
+      "change": "+0.4%",
+      "change_pct": 0.39,
       "up": true
     },
     "004440.KS": {
       "ticker": "004440.KS",
-      "price": 4270,
-      "change": "+0.5%",
-      "change_pct": 0.47,
+      "price": 4320,
+      "change": "+1.6%",
+      "change_pct": 1.65,
       "up": true
     },
     "004720.KS": {
@@ -4951,30 +4951,30 @@
     },
     "006880.KS": {
       "ticker": "006880.KS",
-      "price": 5000,
-      "change": "+0.4%",
-      "change_pct": 0.4,
+      "price": 5070,
+      "change": "+1.8%",
+      "change_pct": 1.81,
       "up": true
     },
     "007280.KS": {
       "ticker": "007280.KS",
-      "price": 1667,
-      "change": "-1.4%",
-      "change_pct": -1.42,
+      "price": 1680,
+      "change": "-0.7%",
+      "change_pct": -0.65,
       "up": false
     },
     "009180.KS": {
       "ticker": "009180.KS",
-      "price": 2875,
-      "change": "-0.5%",
-      "change_pct": -0.52,
+      "price": 2885,
+      "change": "-0.2%",
+      "change_pct": -0.17,
       "up": false
     },
     "009200.KS": {
       "ticker": "009200.KS",
-      "price": 1422,
-      "change": "+2.4%",
-      "change_pct": 2.45,
+      "price": 1417,
+      "change": "+2.1%",
+      "change_pct": 2.09,
       "up": true
     },
     "011000.KS": {
@@ -4986,51 +4986,51 @@
     },
     "014440.KS": {
       "ticker": "014440.KS",
-      "price": 4650,
-      "change": "+0.1%",
-      "change_pct": 0.11,
+      "price": 4685,
+      "change": "+0.9%",
+      "change_pct": 0.86,
       "up": true
     },
     "031820.KS": {
       "ticker": "031820.KS",
-      "price": 5870,
-      "change": "+0.3%",
-      "change_pct": 0.34,
-      "up": true
+      "price": 5840,
+      "change": "-0.2%",
+      "change_pct": -0.17,
+      "up": false
     },
     "068290.KS": {
       "ticker": "068290.KS",
-      "price": 6680,
-      "change": "-0.3%",
-      "change_pct": -0.3,
+      "price": 6470,
+      "change": "-3.4%",
+      "change_pct": -3.43,
       "up": false
     },
     "079980.KS": {
       "ticker": "079980.KS",
-      "price": 1532,
-      "change": "+1.5%",
-      "change_pct": 1.46,
+      "price": 1530,
+      "change": "+1.3%",
+      "change_pct": 1.32,
       "up": true
     },
     "085310.KS": {
       "ticker": "085310.KS",
-      "price": 9080,
-      "change": "+0.7%",
-      "change_pct": 0.67,
-      "up": true
+      "price": 9010,
+      "change": "-0.1%",
+      "change_pct": -0.11,
+      "up": false
     },
     "096775.KS": {
       "ticker": "096775.KS",
-      "price": 51700,
-      "change": "+1.6%",
-      "change_pct": 1.57,
+      "price": 51500,
+      "change": "+1.2%",
+      "change_pct": 1.18,
       "up": true
     },
     "111380.KS": {
       "ticker": "111380.KS",
-      "price": 10890,
-      "change": "-1.7%",
-      "change_pct": -1.71,
+      "price": 10950,
+      "change": "-1.2%",
+      "change_pct": -1.17,
       "up": false
     },
     "338100.KS": {
@@ -5042,9 +5042,9 @@
     },
     "000725.KS": {
       "ticker": "000725.KS",
-      "price": 42200,
-      "change": "+1.9%",
-      "change_pct": 1.93,
+      "price": 42350,
+      "change": "+2.3%",
+      "change_pct": 2.29,
       "up": true
     },
     "001470.KS": {
@@ -5056,44 +5056,44 @@
     },
     "002795.KS": {
       "ticker": "002795.KS",
-      "price": 11020,
-      "change": "-0.5%",
-      "change_pct": -0.45,
+      "price": 11060,
+      "change": "-0.1%",
+      "change_pct": -0.09,
       "up": false
     },
     "004410.KS": {
       "ticker": "004410.KS",
-      "price": 1255,
-      "change": "+0.2%",
-      "change_pct": 0.16,
+      "price": 1262,
+      "change": "+0.7%",
+      "change_pct": 0.72,
       "up": true
     },
     "006090.KS": {
       "ticker": "006090.KS",
-      "price": 8010,
-      "change": "-0.9%",
-      "change_pct": -0.87,
+      "price": 7980,
+      "change": "-1.2%",
+      "change_pct": -1.24,
       "up": false
     },
     "007590.KS": {
       "ticker": "007590.KS",
-      "price": 5590,
-      "change": "+0.4%",
-      "change_pct": 0.36,
+      "price": 5610,
+      "change": "+0.7%",
+      "change_pct": 0.72,
       "up": true
     },
     "009770.KS": {
       "ticker": "009770.KS",
-      "price": 23950,
-      "change": "+0.4%",
-      "change_pct": 0.42,
+      "price": 24000,
+      "change": "+0.6%",
+      "change_pct": 0.63,
       "up": true
     },
     "009835.KS": {
       "ticker": "009835.KS",
-      "price": 13800,
-      "change": "-0.7%",
-      "change_pct": -0.72,
+      "price": 13770,
+      "change": "-0.9%",
+      "change_pct": -0.94,
       "up": false
     },
     "010040.KS": {
@@ -5105,65 +5105,65 @@
     },
     "011330.KS": {
       "ticker": "011330.KS",
-      "price": 6940,
-      "change": "-2.9%",
-      "change_pct": -2.94,
+      "price": 6900,
+      "change": "-3.5%",
+      "change_pct": -3.5,
       "up": false
     },
     "011390.KS": {
       "ticker": "011390.KS",
-      "price": 47100,
-      "change": "-2.0%",
-      "change_pct": -1.98,
+      "price": 47000,
+      "change": "-2.2%",
+      "change_pct": -2.19,
       "up": false
     },
     "012690.KS": {
       "ticker": "012690.KS",
-      "price": 1303,
-      "change": "+0.3%",
-      "change_pct": 0.31,
-      "up": true
+      "price": 1292,
+      "change": "-0.5%",
+      "change_pct": -0.54,
+      "up": false
     },
     "013700.KS": {
       "ticker": "013700.KS",
-      "price": 1316,
-      "change": "-0.1%",
-      "change_pct": -0.08,
-      "up": false
+      "price": 1317,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
     },
     "016090.KS": {
       "ticker": "016090.KS",
-      "price": 1751,
-      "change": "-1.1%",
-      "change_pct": -1.13,
+      "price": 1735,
+      "change": "-2.0%",
+      "change_pct": -2.03,
       "up": false
     },
     "018500.KS": {
       "ticker": "018500.KS",
-      "price": 1301,
-      "change": "-0.2%",
-      "change_pct": -0.23,
-      "up": false
+      "price": 1304,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
     },
     "023810.KS": {
       "ticker": "023810.KS",
-      "price": 5710,
-      "change": "+8.8%",
-      "change_pct": 8.76,
+      "price": 5640,
+      "change": "+7.4%",
+      "change_pct": 7.43,
       "up": true
     },
     "058730.KS": {
       "ticker": "058730.KS",
-      "price": 2900,
-      "change": "+1.6%",
-      "change_pct": 1.58,
+      "price": 2880,
+      "change": "+0.9%",
+      "change_pct": 0.88,
       "up": true
     },
     "071090.KS": {
       "ticker": "071090.KS",
-      "price": 3120,
-      "change": "+1.8%",
-      "change_pct": 1.79,
+      "price": 3115,
+      "change": "+1.6%",
+      "change_pct": 1.63,
       "up": true
     },
     "120115.KS": {
@@ -5175,23 +5175,23 @@
     },
     "129260.KS": {
       "ticker": "129260.KS",
-      "price": 1908,
-      "change": "+0.7%",
-      "change_pct": 0.74,
+      "price": 1909,
+      "change": "+0.8%",
+      "change_pct": 0.79,
       "up": true
     },
     "000220.KS": {
       "ticker": "000220.KS",
-      "price": 3775,
-      "change": "-0.3%",
-      "change_pct": -0.26,
+      "price": 3780,
+      "change": "-0.1%",
+      "change_pct": -0.13,
       "up": false
     },
     "000910.KS": {
       "ticker": "000910.KS",
-      "price": 2430,
-      "change": "+1.9%",
-      "change_pct": 1.89,
+      "price": 2415,
+      "change": "+1.3%",
+      "change_pct": 1.26,
       "up": true
     },
     "001620.KS": {
@@ -5203,93 +5203,93 @@
     },
     "002140.KS": {
       "ticker": "002140.KS",
-      "price": 1754,
-      "change": "-0.1%",
-      "change_pct": -0.06,
+      "price": 1744,
+      "change": "-0.6%",
+      "change_pct": -0.63,
       "up": false
     },
     "002760.KS": {
       "ticker": "002760.KS",
-      "price": 972,
-      "change": "-0.7%",
-      "change_pct": -0.72,
+      "price": 975,
+      "change": "-0.4%",
+      "change_pct": -0.41,
       "up": false
     },
     "003010.KS": {
       "ticker": "003010.KS",
-      "price": 6900,
-      "change": "+3.3%",
-      "change_pct": 3.29,
+      "price": 6750,
+      "change": "+1.0%",
+      "change_pct": 1.05,
       "up": true
     },
     "003780.KS": {
       "ticker": "003780.KS",
-      "price": 9210,
-      "change": "+1.4%",
-      "change_pct": 1.43,
+      "price": 9100,
+      "change": "+0.2%",
+      "change_pct": 0.22,
       "up": true
     },
     "004540.KS": {
       "ticker": "004540.KS",
-      "price": 1739,
-      "change": "+2.1%",
-      "change_pct": 2.05,
-      "up": true
+      "price": 1697,
+      "change": "-0.4%",
+      "change_pct": -0.41,
+      "up": false
     },
     "004830.KS": {
       "ticker": "004830.KS",
-      "price": 4215,
-      "change": "+2.3%",
-      "change_pct": 2.31,
+      "price": 4180,
+      "change": "+1.5%",
+      "change_pct": 1.46,
       "up": true
     },
     "006980.KS": {
       "ticker": "006980.KS",
-      "price": 18990,
-      "change": "-0.5%",
-      "change_pct": -0.47,
+      "price": 18930,
+      "change": "-0.8%",
+      "change_pct": -0.79,
       "up": false
     },
     "047400.KS": {
       "ticker": "047400.KS",
-      "price": 2750,
-      "change": "+2.6%",
-      "change_pct": 2.61,
+      "price": 2735,
+      "change": "+2.1%",
+      "change_pct": 2.05,
       "up": true
     },
     "055490.KS": {
       "ticker": "055490.KS",
-      "price": 17990,
-      "change": "-0.8%",
-      "change_pct": -0.83,
+      "price": 18050,
+      "change": "-0.5%",
+      "change_pct": -0.5,
       "up": false
     },
     "069730.KS": {
       "ticker": "069730.KS",
-      "price": 4930,
-      "change": "+1.3%",
-      "change_pct": 1.34,
+      "price": 4875,
+      "change": "+0.2%",
+      "change_pct": 0.21,
       "up": true
     },
     "072130.KS": {
       "ticker": "072130.KS",
-      "price": 4025,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 4000,
+      "change": "-0.6%",
+      "change_pct": -0.62,
+      "up": false
     },
     "092440.KS": {
       "ticker": "092440.KS",
-      "price": 1708,
-      "change": "-1.0%",
-      "change_pct": -1.04,
-      "up": false
+      "price": 1750,
+      "change": "+1.4%",
+      "change_pct": 1.39,
+      "up": true
     },
     "100220.KS": {
       "ticker": "100220.KS",
-      "price": 5330,
-      "change": "+1.9%",
-      "change_pct": 1.91,
+      "price": 5320,
+      "change": "+1.7%",
+      "change_pct": 1.72,
       "up": true
     },
     "111110.KS": {
@@ -5301,45 +5301,45 @@
     },
     "155660.KS": {
       "ticker": "155660.KS",
-      "price": 3980,
-      "change": "+0.0%",
-      "change_pct": 0,
+      "price": 3995,
+      "change": "+0.4%",
+      "change_pct": 0.38,
       "up": true
     },
     "372910.KS": {
       "ticker": "372910.KS",
-      "price": 1460,
-      "change": "+0.7%",
-      "change_pct": 0.69,
-      "up": true
+      "price": 1444,
+      "change": "-0.4%",
+      "change_pct": -0.41,
+      "up": false
     },
     "378850.KS": {
       "ticker": "378850.KS",
-      "price": 2235,
-      "change": "+0.2%",
-      "change_pct": 0.22,
-      "up": true
+      "price": 2200,
+      "change": "-1.3%",
+      "change_pct": -1.35,
+      "up": false
     },
     "000950.KS": {
       "ticker": "000950.KS",
-      "price": 31850,
-      "change": "+1.9%",
-      "change_pct": 1.92,
+      "price": 31950,
+      "change": "+2.2%",
+      "change_pct": 2.24,
       "up": true
     },
     "001380.KS": {
       "ticker": "001380.KS",
-      "price": 896,
-      "change": "+2.9%",
-      "change_pct": 2.87,
+      "price": 890,
+      "change": "+2.2%",
+      "change_pct": 2.18,
       "up": true
     },
     "001465.KS": {
       "ticker": "001465.KS",
-      "price": 23650,
-      "change": "-1.3%",
-      "change_pct": -1.25,
-      "up": false
+      "price": 23950,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
     },
     "002630.KS": {
       "ticker": "002630.KS",
@@ -5350,9 +5350,9 @@
     },
     "003060.KS": {
       "ticker": "003060.KS",
-      "price": 1031,
-      "change": "+3.5%",
-      "change_pct": 3.51,
+      "price": 1033,
+      "change": "+3.7%",
+      "change_pct": 3.71,
       "up": true
     },
     "003465.KS": {
@@ -5378,94 +5378,94 @@
     },
     "004910.KS": {
       "ticker": "004910.KS",
-      "price": 2890,
-      "change": "-0.3%",
-      "change_pct": -0.34,
+      "price": 2895,
+      "change": "-0.2%",
+      "change_pct": -0.17,
       "up": false
     },
     "005305.KS": {
       "ticker": "005305.KS",
-      "price": 63500,
-      "change": "-0.2%",
-      "change_pct": -0.16,
-      "up": false
-    },
-    "007120.KS": {
-      "ticker": "007120.KS",
-      "price": 849,
-      "change": "-2.1%",
-      "change_pct": -2.08,
-      "up": false
-    },
-    "017180.KS": {
-      "ticker": "017180.KS",
-      "price": 1059,
-      "change": "+1.0%",
-      "change_pct": 1.05,
-      "up": true
-    },
-    "021050.KS": {
-      "ticker": "021050.KS",
-      "price": 993,
-      "change": "-0.7%",
-      "change_pct": -0.7,
-      "up": false
-    },
-    "024900.KS": {
-      "ticker": "024900.KS",
-      "price": 1811,
-      "change": "-0.9%",
-      "change_pct": -0.88,
-      "up": false
-    },
-    "025560.KS": {
-      "ticker": "025560.KS",
-      "price": 6270,
+      "price": 63700,
       "change": "+0.2%",
       "change_pct": 0.16,
       "up": true
     },
+    "007120.KS": {
+      "ticker": "007120.KS",
+      "price": 867,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
+    },
+    "017180.KS": {
+      "ticker": "017180.KS",
+      "price": 1053,
+      "change": "+0.5%",
+      "change_pct": 0.48,
+      "up": true
+    },
+    "021050.KS": {
+      "ticker": "021050.KS",
+      "price": 995,
+      "change": "-0.5%",
+      "change_pct": -0.5,
+      "up": false
+    },
+    "024900.KS": {
+      "ticker": "024900.KS",
+      "price": 1809,
+      "change": "-1.0%",
+      "change_pct": -0.99,
+      "up": false
+    },
+    "025560.KS": {
+      "ticker": "025560.KS",
+      "price": 6330,
+      "change": "+1.1%",
+      "change_pct": 1.12,
+      "up": true
+    },
     "092780.KS": {
       "ticker": "092780.KS",
-      "price": 2975,
-      "change": "+0.3%",
-      "change_pct": 0.34,
-      "up": true
+      "price": 2925,
+      "change": "-1.3%",
+      "change_pct": -1.35,
+      "up": false
     },
     "093240.KS": {
       "ticker": "093240.KS",
-      "price": 1726,
-      "change": "+0.6%",
-      "change_pct": 0.58,
+      "price": 1739,
+      "change": "+1.3%",
+      "change_pct": 1.34,
       "up": true
     },
     "109070.KS": {
       "ticker": "109070.KS",
-      "price": 4210,
-      "change": "-3.2%",
-      "change_pct": -3.22,
+      "price": 4165,
+      "change": "-4.3%",
+      "change_pct": -4.25,
       "up": false
     },
     "357250.KS": {
       "ticker": "357250.KS",
-      "price": 1437,
-      "change": "+0.2%",
-      "change_pct": 0.21,
+      "price": 1436,
+      "change": "+0.1%",
+      "change_pct": 0.14,
       "up": true
     },
     "37550K.KS": {
       "ticker": "37550K.KS",
-      "price": 18900,
-      "change": "+0.2%",
-      "change_pct": 0.21,
+      "price": 18860,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "000890.KS": {
       "ticker": "000890.KS",
-      "price": 1249,
-      "change": "+0.1%",
-      "change_pct": 0.08,
-      "up": true
+      "price": 1240,
+      "change": "-0.6%",
+      "change_pct": -0.64,
+      "up": false
     },
     "002410.KS": {
       "ticker": "002410.KS",
@@ -5476,45 +5476,45 @@
     },
     "002920.KS": {
       "ticker": "002920.KS",
-      "price": 1508,
-      "change": "+0.1%",
-      "change_pct": 0.07,
-      "up": true
-    },
-    "003080.KS": {
-      "ticker": "003080.KS",
-      "price": 2070,
-      "change": "-0.2%",
-      "change_pct": -0.24,
-      "up": false
-    },
-    "004770.KS": {
-      "ticker": "004770.KS",
-      "price": 1410,
-      "change": "+0.4%",
-      "change_pct": 0.43,
-      "up": true
-    },
-    "004920.KS": {
-      "ticker": "004920.KS",
-      "price": 4590,
-      "change": "-3.4%",
-      "change_pct": -3.37,
-      "up": false
-    },
-    "007610.KS": {
-      "ticker": "007610.KS",
-      "price": 3495,
+      "price": 1507,
       "change": "+0.0%",
       "change_pct": 0,
       "up": true
     },
+    "003080.KS": {
+      "ticker": "003080.KS",
+      "price": 2075,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
+    },
+    "004770.KS": {
+      "ticker": "004770.KS",
+      "price": 1406,
+      "change": "+0.1%",
+      "change_pct": 0.14,
+      "up": true
+    },
+    "004920.KS": {
+      "ticker": "004920.KS",
+      "price": 4560,
+      "change": "-4.0%",
+      "change_pct": -4,
+      "up": false
+    },
+    "007610.KS": {
+      "ticker": "007610.KS",
+      "price": 3460,
+      "change": "-1.0%",
+      "change_pct": -1,
+      "up": false
+    },
     "007815.KS": {
       "ticker": "007815.KS",
-      "price": 11850,
-      "change": "-0.8%",
-      "change_pct": -0.84,
-      "up": false
+      "price": 12010,
+      "change": "+0.5%",
+      "change_pct": 0.5,
+      "up": true
     },
     "009190.KS": {
       "ticker": "009190.KS",
@@ -5525,150 +5525,150 @@
     },
     "010770.KS": {
       "ticker": "010770.KS",
-      "price": 3155,
-      "change": "-0.9%",
-      "change_pct": -0.94,
-      "up": false
+      "price": 3195,
+      "change": "+0.3%",
+      "change_pct": 0.31,
+      "up": true
     },
     "012160.KS": {
       "ticker": "012160.KS",
-      "price": 1713,
-      "change": "+1.4%",
-      "change_pct": 1.42,
+      "price": 1720,
+      "change": "+1.8%",
+      "change_pct": 1.84,
       "up": true
     },
     "012280.KS": {
       "ticker": "012280.KS",
-      "price": 3345,
-      "change": "+0.9%",
-      "change_pct": 0.9,
+      "price": 3360,
+      "change": "+1.4%",
+      "change_pct": 1.36,
       "up": true
     },
     "014990.KS": {
       "ticker": "014990.KS",
-      "price": 3050,
-      "change": "-3.5%",
-      "change_pct": -3.48,
+      "price": 3055,
+      "change": "-3.3%",
+      "change_pct": -3.32,
       "up": false
     },
     "023960.KS": {
       "ticker": "023960.KS",
-      "price": 973,
-      "change": "-0.3%",
-      "change_pct": -0.31,
+      "price": 970,
+      "change": "-0.6%",
+      "change_pct": -0.61,
       "up": false
     },
     "025530.KS": {
       "ticker": "025530.KS",
-      "price": 3500,
-      "change": "+0.6%",
-      "change_pct": 0.57,
+      "price": 3485,
+      "change": "+0.1%",
+      "change_pct": 0.14,
       "up": true
     },
     "027740.KS": {
       "ticker": "027740.KS",
-      "price": 1095,
-      "change": "+1.4%",
-      "change_pct": 1.39,
-      "up": true
+      "price": 1079,
+      "change": "-0.1%",
+      "change_pct": -0.09,
+      "up": false
     },
     "041650.KS": {
       "ticker": "041650.KS",
-      "price": 1699,
-      "change": "+0.1%",
-      "change_pct": 0.12,
-      "up": true
+      "price": 1696,
+      "change": "-0.1%",
+      "change_pct": -0.06,
+      "up": false
     },
     "075180.KS": {
       "ticker": "075180.KS",
-      "price": 2830,
-      "change": "-0.7%",
-      "change_pct": -0.7,
+      "price": 2835,
+      "change": "-0.5%",
+      "change_pct": -0.53,
       "up": false
     },
     "123700.KS": {
       "ticker": "123700.KS",
-      "price": 3175,
-      "change": "+0.6%",
-      "change_pct": 0.63,
+      "price": 3210,
+      "change": "+1.7%",
+      "change_pct": 1.74,
       "up": true
     },
     "28513K.KS": {
       "ticker": "28513K.KS",
-      "price": 24800,
-      "change": "-0.4%",
-      "change_pct": -0.4,
+      "price": 24750,
+      "change": "-0.6%",
+      "change_pct": -0.6,
       "up": false
     },
     "000215.KS": {
       "ticker": "000215.KS",
-      "price": 20900,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 20550,
+      "change": "-1.7%",
+      "change_pct": -1.67,
+      "up": false
     },
     "001210.KS": {
       "ticker": "001210.KS",
-      "price": 6730,
-      "change": "-0.6%",
-      "change_pct": -0.59,
+      "price": 6690,
+      "change": "-1.2%",
+      "change_pct": -1.18,
       "up": false
     },
     "006125.KS": {
       "ticker": "006125.KS",
-      "price": 42300,
-      "change": "+2.8%",
-      "change_pct": 2.79,
+      "price": 42100,
+      "change": "+2.3%",
+      "change_pct": 2.31,
       "up": true
     },
     "006370.KS": {
       "ticker": "006370.KS",
-      "price": 2450,
-      "change": "-0.8%",
-      "change_pct": -0.81,
+      "price": 2400,
+      "change": "-2.8%",
+      "change_pct": -2.83,
       "up": false
     },
     "008420.KS": {
       "ticker": "008420.KS",
-      "price": 1920,
-      "change": "+0.2%",
-      "change_pct": 0.21,
+      "price": 1922,
+      "change": "+0.3%",
+      "change_pct": 0.31,
       "up": true
     },
     "008870.KS": {
       "ticker": "008870.KS",
-      "price": 37950,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 37250,
+      "change": "-1.8%",
+      "change_pct": -1.84,
+      "up": false
     },
     "009320.KS": {
       "ticker": "009320.KS",
-      "price": 987,
-      "change": "+1.2%",
-      "change_pct": 1.23,
+      "price": 979,
+      "change": "+0.4%",
+      "change_pct": 0.41,
       "up": true
     },
     "011230.KS": {
       "ticker": "011230.KS",
-      "price": 1873,
-      "change": "+2.1%",
-      "change_pct": 2.13,
+      "price": 1866,
+      "change": "+1.7%",
+      "change_pct": 1.74,
       "up": true
     },
     "011300.KS": {
       "ticker": "011300.KS",
-      "price": 1506,
-      "change": "+0.5%",
-      "change_pct": 0.53,
-      "up": true
+      "price": 1485,
+      "change": "-0.9%",
+      "change_pct": -0.87,
+      "up": false
     },
     "011420.KS": {
       "ticker": "011420.KS",
-      "price": 1192,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 1190,
+      "change": "-0.2%",
+      "change_pct": -0.17,
+      "up": false
     },
     "017040.KS": {
       "ticker": "017040.KS",
@@ -5686,23 +5686,23 @@
     },
     "023350.KS": {
       "ticker": "023350.KS",
-      "price": 3400,
-      "change": "-0.4%",
-      "change_pct": -0.44,
-      "up": false
+      "price": 3420,
+      "change": "+0.1%",
+      "change_pct": 0.15,
+      "up": true
     },
     "049800.KS": {
       "ticker": "049800.KS",
-      "price": 1800,
-      "change": "+2.3%",
-      "change_pct": 2.27,
+      "price": 1805,
+      "change": "+2.6%",
+      "change_pct": 2.56,
       "up": true
     },
     "051630.KS": {
       "ticker": "051630.KS",
-      "price": 7600,
-      "change": "-0.1%",
-      "change_pct": -0.13,
+      "price": 7580,
+      "change": "-0.4%",
+      "change_pct": -0.39,
       "up": false
     },
     "069460.KS": {
@@ -5714,24 +5714,24 @@
     },
     "090080.KS": {
       "ticker": "090080.KS",
-      "price": 657,
-      "change": "+2.7%",
-      "change_pct": 2.66,
+      "price": 640,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "133820.KS": {
       "ticker": "133820.KS",
-      "price": 772,
-      "change": "+1.2%",
-      "change_pct": 1.18,
+      "price": 785,
+      "change": "+2.9%",
+      "change_pct": 2.88,
       "up": true
     },
     "465770.KS": {
       "ticker": "465770.KS",
-      "price": 1680,
-      "change": "+1.6%",
-      "change_pct": 1.63,
-      "up": true
+      "price": 1650,
+      "change": "-0.2%",
+      "change_pct": -0.18,
+      "up": false
     },
     "481850.KS": {
       "ticker": "481850.KS",
@@ -5742,37 +5742,37 @@
     },
     "000760.KS": {
       "ticker": "000760.KS",
-      "price": 11080,
-      "change": "-0.2%",
-      "change_pct": -0.18,
+      "price": 11070,
+      "change": "-0.3%",
+      "change_pct": -0.27,
       "up": false
     },
     "002360.KS": {
       "ticker": "002360.KS",
-      "price": 3780,
-      "change": "+0.5%",
-      "change_pct": 0.53,
-      "up": true
+      "price": 3680,
+      "change": "-2.1%",
+      "change_pct": -2.13,
+      "up": false
     },
     "002870.KS": {
       "ticker": "002870.KS",
-      "price": 966,
-      "change": "+2.5%",
-      "change_pct": 2.55,
+      "price": 979,
+      "change": "+3.9%",
+      "change_pct": 3.93,
       "up": true
     },
     "002880.KS": {
       "ticker": "002880.KS",
-      "price": 3095,
-      "change": "+0.0%",
-      "change_pct": 0,
-      "up": true
+      "price": 3080,
+      "change": "-0.5%",
+      "change_pct": -0.48,
+      "up": false
     },
     "003535.KS": {
       "ticker": "003535.KS",
-      "price": 5210,
-      "change": "-2.3%",
-      "change_pct": -2.25,
+      "price": 5280,
+      "change": "-0.9%",
+      "change_pct": -0.94,
       "up": false
     },
     "004870.KS": {
@@ -5791,16 +5791,16 @@
     },
     "006490.KS": {
       "ticker": "006490.KS",
-      "price": 2710,
-      "change": "+5.4%",
-      "change_pct": 5.45,
+      "price": 2730,
+      "change": "+6.2%",
+      "change_pct": 6.23,
       "up": true
     },
     "008250.KS": {
       "ticker": "008250.KS",
-      "price": 2750,
-      "change": "-0.9%",
-      "change_pct": -0.9,
+      "price": 2715,
+      "change": "-2.2%",
+      "change_pct": -2.16,
       "up": false
     },
     "019490.KS": {
@@ -5812,16 +5812,16 @@
     },
     "025750.KS": {
       "ticker": "025750.KS",
-      "price": 869,
-      "change": "+2.4%",
-      "change_pct": 2.36,
+      "price": 882,
+      "change": "+3.9%",
+      "change_pct": 3.89,
       "up": true
     },
     "026940.KS": {
       "ticker": "026940.KS",
-      "price": 1773,
-      "change": "+1.0%",
-      "change_pct": 0.97,
+      "price": 1770,
+      "change": "+0.8%",
+      "change_pct": 0.8,
       "up": true
     },
     "074610.KS": {
@@ -5833,150 +5833,150 @@
     },
     "084870.KS": {
       "ticker": "084870.KS",
-      "price": 2205,
-      "change": "+0.0%",
-      "change_pct": 0,
+      "price": 2210,
+      "change": "+0.2%",
+      "change_pct": 0.23,
       "up": true
     },
     "118000.KS": {
       "ticker": "118000.KS",
-      "price": 1024,
-      "change": "-4.2%",
-      "change_pct": -4.21,
+      "price": 1010,
+      "change": "-5.5%",
+      "change_pct": -5.52,
       "up": false
     },
     "134790.KS": {
       "ticker": "134790.KS",
-      "price": 19890,
-      "change": "+0.9%",
-      "change_pct": 0.91,
+      "price": 19710,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "145270.KS": {
       "ticker": "145270.KS",
-      "price": 813,
-      "change": "-1.1%",
-      "change_pct": -1.09,
-      "up": false
+      "price": 829,
+      "change": "+0.9%",
+      "change_pct": 0.85,
+      "up": true
     },
     "308170.KS": {
       "ticker": "308170.KS",
-      "price": 2580,
-      "change": "-11.6%",
-      "change_pct": -11.64,
+      "price": 2415,
+      "change": "-17.3%",
+      "change_pct": -17.29,
       "up": false
     },
     "35320K.KS": {
       "ticker": "35320K.KS",
-      "price": 17500,
-      "change": "-0.6%",
-      "change_pct": -0.62,
+      "price": 17440,
+      "change": "-1.0%",
+      "change_pct": -0.97,
       "up": false
     },
     "357430.KS": {
       "ticker": "357430.KS",
-      "price": 500,
-      "change": "-0.4%",
-      "change_pct": -0.4,
-      "up": false
+      "price": 502,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
     },
     "000040.KS": {
       "ticker": "000040.KS",
-      "price": 1142,
-      "change": "-0.4%",
-      "change_pct": -0.44,
-      "up": false
+      "price": 1174,
+      "change": "+2.4%",
+      "change_pct": 2.35,
+      "up": true
     },
     "001070.KS": {
       "ticker": "001070.KS",
-      "price": 6030,
-      "change": "-0.3%",
-      "change_pct": -0.33,
-      "up": false
+      "price": 6080,
+      "change": "+0.5%",
+      "change_pct": 0.5,
+      "up": true
     },
     "002420.KS": {
       "ticker": "002420.KS",
-      "price": 4075,
-      "change": "-2.0%",
-      "change_pct": -2.04,
+      "price": 4090,
+      "change": "-1.7%",
+      "change_pct": -1.68,
       "up": false
     },
     "002690.KS": {
       "ticker": "002690.KS",
-      "price": 979,
-      "change": "-0.4%",
-      "change_pct": -0.41,
-      "up": false
+      "price": 987,
+      "change": "+0.4%",
+      "change_pct": 0.41,
+      "up": true
     },
     "004365.KS": {
       "ticker": "004365.KS",
-      "price": 8330,
-      "change": "+0.4%",
-      "change_pct": 0.36,
+      "price": 8320,
+      "change": "+0.2%",
+      "change_pct": 0.24,
       "up": true
     },
     "005320.KS": {
       "ticker": "005320.KS",
-      "price": 940,
-      "change": "+3.1%",
-      "change_pct": 3.07,
+      "price": 935,
+      "change": "+2.5%",
+      "change_pct": 2.52,
       "up": true
     },
     "005360.KS": {
       "ticker": "005360.KS",
-      "price": 1003,
-      "change": "+0.8%",
-      "change_pct": 0.8,
+      "price": 1021,
+      "change": "+2.6%",
+      "change_pct": 2.61,
       "up": true
     },
     "005820.KS": {
       "ticker": "005820.KS",
-      "price": 13750,
-      "change": "-0.8%",
-      "change_pct": -0.79,
-      "up": false
+      "price": 13860,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
     },
     "006200.KS": {
       "ticker": "006200.KS",
-      "price": 1377,
-      "change": "-0.9%",
-      "change_pct": -0.94,
-      "up": false
+      "price": 1397,
+      "change": "+0.5%",
+      "change_pct": 0.5,
+      "up": true
     },
     "009140.KS": {
       "ticker": "009140.KS",
-      "price": 7070,
-      "change": "+1.1%",
-      "change_pct": 1.14,
+      "price": 7060,
+      "change": "+1.0%",
+      "change_pct": 1,
       "up": true
     },
     "009810.KS": {
       "ticker": "009810.KS",
-      "price": 1747,
-      "change": "-0.7%",
-      "change_pct": -0.68,
+      "price": 1745,
+      "change": "-0.8%",
+      "change_pct": -0.8,
       "up": false
     },
     "013000.KS": {
       "ticker": "013000.KS",
-      "price": 1189,
+      "price": 1190,
       "change": "-0.3%",
-      "change_pct": -0.34,
+      "change_pct": -0.25,
       "up": false
     },
     "014130.KS": {
       "ticker": "014130.KS",
-      "price": 1990,
-      "change": "+0.4%",
-      "change_pct": 0.35,
+      "price": 1998,
+      "change": "+0.8%",
+      "change_pct": 0.76,
       "up": true
     },
     "014910.KS": {
       "ticker": "014910.KS",
-      "price": 1335,
-      "change": "+0.2%",
-      "change_pct": 0.15,
-      "up": true
+      "price": 1331,
+      "change": "-0.2%",
+      "change_pct": -0.15,
+      "up": false
     },
     "019175.KS": {
       "ticker": "019175.KS",
@@ -5987,24 +5987,24 @@
     },
     "024890.KS": {
       "ticker": "024890.KS",
-      "price": 1307,
-      "change": "+1.2%",
-      "change_pct": 1.16,
+      "price": 1303,
+      "change": "+0.9%",
+      "change_pct": 0.85,
       "up": true
     },
     "088790.KS": {
       "ticker": "088790.KS",
-      "price": 2975,
-      "change": "+5.1%",
-      "change_pct": 5.12,
+      "price": 3000,
+      "change": "+6.0%",
+      "change_pct": 6.01,
       "up": true
     },
     "090370.KS": {
       "ticker": "090370.KS",
-      "price": 1007,
-      "change": "-1.1%",
-      "change_pct": -1.08,
-      "up": false
+      "price": 1018,
+      "change": "+0.0%",
+      "change_pct": 0,
+      "up": true
     },
     "33637K.KS": {
       "ticker": "33637K.KS",
@@ -6015,16 +6015,16 @@
     },
     "446070.KS": {
       "ticker": "446070.KS",
-      "price": 3505,
-      "change": "-0.1%",
-      "change_pct": -0.14,
+      "price": 3500,
+      "change": "-0.3%",
+      "change_pct": -0.28,
       "up": false
     },
     "002025.KS": {
       "ticker": "002025.KS",
-      "price": 10810,
-      "change": "+0.1%",
-      "change_pct": 0.09,
+      "price": 10930,
+      "change": "+1.2%",
+      "change_pct": 1.2,
       "up": true
     },
     "002355.KS": {
@@ -6036,66 +6036,66 @@
     },
     "002820.KS": {
       "ticker": "002820.KS",
-      "price": 961,
-      "change": "+0.3%",
-      "change_pct": 0.31,
+      "price": 997,
+      "change": "+4.1%",
+      "change_pct": 4.07,
       "up": true
     },
     "003495.KS": {
       "ticker": "003495.KS",
-      "price": 24100,
-      "change": "-1.2%",
-      "change_pct": -1.23,
+      "price": 24000,
+      "change": "-1.6%",
+      "change_pct": -1.64,
       "up": false
     },
     "003680.KS": {
       "ticker": "003680.KS",
-      "price": 3810,
-      "change": "+2.0%",
-      "change_pct": 2.01,
+      "price": 3800,
+      "change": "+1.7%",
+      "change_pct": 1.74,
       "up": true
     },
     "004270.KS": {
       "ticker": "004270.KS",
-      "price": 3540,
-      "change": "-2.1%",
-      "change_pct": -2.07,
+      "price": 3565,
+      "change": "-1.4%",
+      "change_pct": -1.38,
       "up": false
     },
     "006570.KS": {
       "ticker": "006570.KS",
-      "price": 1704,
-      "change": "+0.5%",
-      "change_pct": 0.47,
+      "price": 1730,
+      "change": "+2.0%",
+      "change_pct": 2,
       "up": true
     },
     "006740.KS": {
       "ticker": "006740.KS",
-      "price": 3205,
-      "change": "-2.0%",
-      "change_pct": -1.99,
+      "price": 3220,
+      "change": "-1.5%",
+      "change_pct": -1.53,
       "up": false
     },
     "009460.KS": {
       "ticker": "009460.KS",
-      "price": 2210,
-      "change": "-0.5%",
-      "change_pct": -0.45,
+      "price": 2180,
+      "change": "-1.8%",
+      "change_pct": -1.8,
       "up": false
     },
     "010400.KS": {
       "ticker": "010400.KS",
-      "price": 3677,
-      "change": "-2.2%",
-      "change_pct": -2.21,
+      "price": 3655,
+      "change": "-2.8%",
+      "change_pct": -2.79,
       "up": false
     },
     "011090.KS": {
       "ticker": "011090.KS",
-      "price": 1719,
-      "change": "-0.1%",
-      "change_pct": -0.06,
-      "up": false
+      "price": 1727,
+      "change": "+0.4%",
+      "change_pct": 0.41,
+      "up": true
     },
     "015260.KS": {
       "ticker": "015260.KS",
@@ -6106,10 +6106,10 @@
     },
     "023150.KS": {
       "ticker": "023150.KS",
-      "price": 1970,
-      "change": "+3.0%",
-      "change_pct": 3.03,
-      "up": true
+      "price": 1901,
+      "change": "-0.6%",
+      "change_pct": -0.58,
+      "up": false
     },
     "024070.KS": {
       "ticker": "024070.KS",
@@ -6120,30 +6120,30 @@
     },
     "030720.KS": {
       "ticker": "030720.KS",
-      "price": 5520,
-      "change": "-0.2%",
-      "change_pct": -0.18,
+      "price": 5510,
+      "change": "-0.4%",
+      "change_pct": -0.36,
       "up": false
     },
     "033250.KS": {
       "ticker": "033250.KS",
-      "price": 4855,
-      "change": "-1.7%",
-      "change_pct": -1.72,
+      "price": 4920,
+      "change": "-0.4%",
+      "change_pct": -0.4,
       "up": false
     },
     "069640.KS": {
       "ticker": "069640.KS",
-      "price": 1372,
-      "change": "+3.6%",
-      "change_pct": 3.63,
+      "price": 1376,
+      "change": "+3.9%",
+      "change_pct": 3.93,
       "up": true
     },
     "071950.KS": {
       "ticker": "071950.KS",
-      "price": 725,
-      "change": "+0.3%",
-      "change_pct": 0.28,
+      "price": 737,
+      "change": "+1.9%",
+      "change_pct": 1.94,
       "up": true
     },
     "33626L.KS": {
@@ -6155,24 +6155,24 @@
     },
     "480370.KS": {
       "ticker": "480370.KS",
-      "price": 1693,
-      "change": "+0.7%",
-      "change_pct": 0.71,
-      "up": true
+      "price": 1662,
+      "change": "-1.1%",
+      "change_pct": -1.13,
+      "up": false
     },
     "001420.KS": {
       "ticker": "001420.KS",
-      "price": 2115,
-      "change": "-1.4%",
-      "change_pct": -1.4,
-      "up": false
+      "price": 2180,
+      "change": "+1.6%",
+      "change_pct": 1.63,
+      "up": true
     },
     "001685.KS": {
       "ticker": "001685.KS",
-      "price": 13950,
-      "change": "+0.4%",
-      "change_pct": 0.43,
-      "up": true
+      "price": 13880,
+      "change": "-0.1%",
+      "change_pct": -0.07,
+      "up": false
     },
     "001770.KS": {
       "ticker": "001770.KS",
@@ -6183,17 +6183,17 @@
     },
     "002210.KS": {
       "ticker": "002210.KS",
-      "price": 1000,
-      "change": "+0.9%",
-      "change_pct": 0.91,
+      "price": 997,
+      "change": "+0.6%",
+      "change_pct": 0.61,
       "up": true
     },
     "00499K.KS": {
       "ticker": "00499K.KS",
-      "price": 24750,
-      "change": "-0.2%",
-      "change_pct": -0.2,
-      "up": false
+      "price": 25000,
+      "change": "+0.8%",
+      "change_pct": 0.81,
+      "up": true
     },
     "005110.KS": {
       "ticker": "005110.KS",
@@ -6204,9 +6204,9 @@
     },
     "005257.KS": {
       "ticker": "005257.KS",
-      "price": 16000,
-      "change": "+3.1%",
-      "change_pct": 3.09,
+      "price": 15610,
+      "change": "+0.6%",
+      "change_pct": 0.58,
       "up": true
     },
     "008600.KS": {
@@ -6239,16 +6239,16 @@
     },
     "010640.KS": {
       "ticker": "010640.KS",
-      "price": 5370,
-      "change": "-1.3%",
-      "change_pct": -1.29,
+      "price": 5280,
+      "change": "-2.9%",
+      "change_pct": -2.94,
       "up": false
     },
     "012170.KS": {
       "ticker": "012170.KS",
-      "price": 3040,
-      "change": "-4.1%",
-      "change_pct": -4.1,
+      "price": 3100,
+      "change": "-2.2%",
+      "change_pct": -2.21,
       "up": false
     },
     "015020.KS": {
@@ -6260,16 +6260,16 @@
     },
     "019685.KS": {
       "ticker": "019685.KS",
-      "price": 964,
-      "change": "-2.6%",
-      "change_pct": -2.63,
-      "up": false
+      "price": 991,
+      "change": "+0.1%",
+      "change_pct": 0.1,
+      "up": true
     },
     "025890.KS": {
       "ticker": "025890.KS",
-      "price": 2415,
-      "change": "-3.2%",
-      "change_pct": -3.21,
+      "price": 2425,
+      "change": "-2.8%",
+      "change_pct": -2.81,
       "up": false
     },
     "044380.KS": {
@@ -6288,80 +6288,80 @@
     },
     "18064K.KS": {
       "ticker": "18064K.KS",
-      "price": 65300,
-      "change": "+1.1%",
-      "change_pct": 1.08,
-      "up": true
+      "price": 64100,
+      "change": "-0.8%",
+      "change_pct": -0.77,
+      "up": false
     },
     "45226K.KS": {
       "ticker": "45226K.KS",
-      "price": 3910,
-      "change": "+1.3%",
-      "change_pct": 1.3,
+      "price": 3950,
+      "change": "+2.3%",
+      "change_pct": 2.33,
       "up": true
     },
     "000087.KS": {
       "ticker": "000087.KS",
-      "price": 12180,
-      "change": "+0.4%",
-      "change_pct": 0.41,
+      "price": 12160,
+      "change": "+0.2%",
+      "change_pct": 0.25,
       "up": true
     },
     "001067.KS": {
       "ticker": "001067.KS",
-      "price": 47700,
-      "change": "-0.1%",
-      "change_pct": -0.1,
-      "up": false
+      "price": 47900,
+      "change": "+0.3%",
+      "change_pct": 0.31,
+      "up": true
     },
     "001515.KS": {
       "ticker": "001515.KS",
-      "price": 3720,
-      "change": "+0.1%",
-      "change_pct": 0.13,
+      "price": 3770,
+      "change": "+1.5%",
+      "change_pct": 1.48,
       "up": true
     },
     "001755.KS": {
       "ticker": "001755.KS",
-      "price": 19560,
-      "change": "+1.5%",
-      "change_pct": 1.45,
+      "price": 19510,
+      "change": "+1.2%",
+      "change_pct": 1.19,
       "up": true
     },
     "001795.KS": {
       "ticker": "001795.KS",
-      "price": 2150,
-      "change": "+0.7%",
-      "change_pct": 0.7,
-      "up": true
-    },
-    "002070.KS": {
-      "ticker": "002070.KS",
-      "price": 2800,
-      "change": "+0.9%",
-      "change_pct": 0.9,
-      "up": true
-    },
-    "003075.KS": {
-      "ticker": "003075.KS",
-      "price": 10690,
+      "price": 2135,
       "change": "+0.0%",
       "change_pct": 0,
       "up": true
     },
+    "002070.KS": {
+      "ticker": "002070.KS",
+      "price": 2805,
+      "change": "+1.1%",
+      "change_pct": 1.08,
+      "up": true
+    },
+    "003075.KS": {
+      "ticker": "003075.KS",
+      "price": 10750,
+      "change": "+0.6%",
+      "change_pct": 0.56,
+      "up": true
+    },
     "004105.KS": {
       "ticker": "004105.KS",
-      "price": 4560,
-      "change": "+2.2%",
-      "change_pct": 2.24,
+      "price": 4550,
+      "change": "+2.0%",
+      "change_pct": 2.02,
       "up": true
     },
     "004255.KS": {
       "ticker": "004255.KS",
-      "price": 1915,
-      "change": "-0.5%",
-      "change_pct": -0.52,
-      "up": false
+      "price": 1939,
+      "change": "+0.7%",
+      "change_pct": 0.73,
+      "up": true
     },
     "005725.KS": {
       "ticker": "005725.KS",
@@ -6372,9 +6372,9 @@
     },
     "00806K.KS": {
       "ticker": "00806K.KS",
-      "price": 10590,
-      "change": "-0.4%",
-      "change_pct": -0.38,
+      "price": 10580,
+      "change": "-0.5%",
+      "change_pct": -0.47,
       "up": false
     },
     "008500.KS": {
@@ -6386,16 +6386,16 @@
     },
     "084695.KS": {
       "ticker": "084695.KS",
-      "price": 13460,
-      "change": "-0.3%",
-      "change_pct": -0.3,
-      "up": false
+      "price": 13630,
+      "change": "+1.0%",
+      "change_pct": 0.96,
+      "up": true
     },
     "108675.KS": {
       "ticker": "108675.KS",
-      "price": 15030,
-      "change": "+0.8%",
-      "change_pct": 0.8,
+      "price": 15100,
+      "change": "+1.3%",
+      "change_pct": 1.27,
       "up": true
     },
     "140910.KS": {
@@ -6407,10 +6407,10 @@
     },
     "145995.KS": {
       "ticker": "145995.KS",
-      "price": 30550,
-      "change": "+1.3%",
-      "change_pct": 1.33,
-      "up": true
+      "price": 30050,
+      "change": "-0.3%",
+      "change_pct": -0.33,
+      "up": false
     },
     "152550.KS": {
       "ticker": "152550.KS",
@@ -6428,16 +6428,16 @@
     },
     "33637L.KS": {
       "ticker": "33637L.KS",
-      "price": 1771,
-      "change": "-2.5%",
-      "change_pct": -2.48,
+      "price": 1792,
+      "change": "-1.3%",
+      "change_pct": -1.32,
       "up": false
     },
     "38380K.KS": {
       "ticker": "38380K.KS",
-      "price": 7240,
-      "change": "-0.5%",
-      "change_pct": -0.55,
+      "price": 7200,
+      "change": "-1.1%",
+      "change_pct": -1.1,
       "up": false
     },
     "000145.KS": {
@@ -6449,10 +6449,10 @@
     },
     "000225.KS": {
       "ticker": "000225.KS",
-      "price": 3445,
-      "change": "-0.9%",
-      "change_pct": -0.86,
-      "up": false
+      "price": 3550,
+      "change": "+2.2%",
+      "change_pct": 2.16,
+      "up": true
     },
     "000325.KS": {
       "ticker": "000325.KS",
@@ -6470,24 +6470,24 @@
     },
     "001065.KS": {
       "ticker": "001065.KS",
-      "price": 20450,
-      "change": "+1.0%",
-      "change_pct": 0.99,
+      "price": 20250,
+      "change": "+0.0%",
+      "change_pct": 0,
       "up": true
     },
     "002995.KS": {
       "ticker": "002995.KS",
-      "price": 16900,
-      "change": "-0.6%",
-      "change_pct": -0.59,
+      "price": 16670,
+      "change": "-1.9%",
+      "change_pct": -1.94,
       "up": false
     },
     "004835.KS": {
       "ticker": "004835.KS",
-      "price": 6520,
-      "change": "+0.3%",
-      "change_pct": 0.31,
-      "up": true
+      "price": 6480,
+      "change": "-0.3%",
+      "change_pct": -0.31,
+      "up": false
     },
     "004985.KS": {
       "ticker": "004985.KS",
@@ -6498,9 +6498,9 @@
     },
     "005745.KS": {
       "ticker": "005745.KS",
-      "price": 7830,
-      "change": "-4.6%",
-      "change_pct": -4.63,
+      "price": 7590,
+      "change": "-7.6%",
+      "change_pct": -7.55,
       "up": false
     },
     "005965.KS": {
@@ -6512,37 +6512,37 @@
     },
     "006345.KS": {
       "ticker": "006345.KS",
-      "price": 9480,
-      "change": "+0.1%",
-      "change_pct": 0.11,
+      "price": 9530,
+      "change": "+0.6%",
+      "change_pct": 0.63,
       "up": true
     },
     "007575.KS": {
       "ticker": "007575.KS",
-      "price": 6200,
-      "change": "+0.0%",
-      "change_pct": 0,
+      "price": 6240,
+      "change": "+0.6%",
+      "change_pct": 0.65,
       "up": true
     },
     "00781K.KS": {
       "ticker": "00781K.KS",
-      "price": 11800,
-      "change": "+0.4%",
-      "change_pct": 0.43,
+      "price": 11980,
+      "change": "+2.0%",
+      "change_pct": 1.96,
       "up": true
     },
     "009415.KS": {
       "ticker": "009415.KS",
-      "price": 6300,
-      "change": "+1.4%",
-      "change_pct": 1.45,
-      "up": true
+      "price": 6110,
+      "change": "-1.6%",
+      "change_pct": -1.61,
+      "up": false
     },
     "012205.KS": {
       "ticker": "012205.KS",
-      "price": 5170,
-      "change": "+0.6%",
-      "change_pct": 0.58,
+      "price": 5160,
+      "change": "+0.4%",
+      "change_pct": 0.39,
       "up": true
     },
     "014825.KS": {
@@ -6568,9 +6568,9 @@
     },
     "26490K.KS": {
       "ticker": "26490K.KS",
-      "price": 7950,
-      "change": "+2.6%",
-      "change_pct": 2.58,
+      "price": 7770,
+      "change": "+0.3%",
+      "change_pct": 0.26,
       "up": true
     },
     "36328K.KS": {
@@ -6582,9 +6582,9 @@
     },
     "000227.KS": {
       "ticker": "000227.KS",
-      "price": 7390,
-      "change": "-1.1%",
-      "change_pct": -1.07,
+      "price": 7320,
+      "change": "-2.0%",
+      "change_pct": -2.01,
       "up": false
     },
     "001525.KS": {
@@ -6624,17 +6624,17 @@
     },
     "004545.KS": {
       "ticker": "004545.KS",
-      "price": 7440,
-      "change": "+6.3%",
-      "change_pct": 6.29,
+      "price": 7110,
+      "change": "+1.6%",
+      "change_pct": 1.57,
       "up": true
     },
     "008355.KS": {
       "ticker": "008355.KS",
-      "price": 6900,
-      "change": "-3.1%",
-      "change_pct": -3.09,
-      "up": false
+      "price": 7600,
+      "change": "+6.7%",
+      "change_pct": 6.74,
+      "up": true
     },
     "011155.KS": {
       "ticker": "011155.KS",
@@ -6652,11 +6652,11 @@
     },
     "014915.KS": {
       "ticker": "014915.KS",
-      "price": 3735,
-      "change": "+0.1%",
-      "change_pct": 0.13,
+      "price": 3930,
+      "change": "+5.4%",
+      "change_pct": 5.36,
       "up": true
     }
   },
-  "updated_at": "2026-12-18T04:46:00.570Z"
+  "updated_at": "2026-12-18T11:01:12.773Z"
 }
