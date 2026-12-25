@@ -17,9 +17,9 @@
     {
       "key": "usdkrw",
       "label": "원/달러 환율",
-      "value": "1,333.47",
-      "change": "-3.42 (-0.26%)",
-      "up": false
+      "value": "1,332.99",
+      "change": "+0.01 (+0.00%)",
+      "up": true
     },
     {
       "key": "nasdaq",
@@ -29,5 +29,5 @@
       "up": true
     }
   ],
-  "updated_at": "2026-12-24T20:19:34.116Z"
+  "updated_at": "2026-12-25T00:26:02.421Z"
 }
