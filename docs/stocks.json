@@ -6617,10 +6617,10 @@
     },
     "004415.KS": {
       "ticker": "004415.KS",
-      "price": 120,
-      "change": "-62.6%",
-      "change_pct": -62.62,
-      "up": false
+      "price": 0,
+      "change": "-",
+      "change_pct": 0,
+      "up": true
     },
     "004545.KS": {
       "ticker": "004545.KS",
@@ -6658,5 +6658,5 @@
       "up": false
     }
   },
-  "updated_at": "2026-12-31T13:31:00.122Z"
+  "updated_at": "2027-01-01T06:04:41.261Z"
 }
